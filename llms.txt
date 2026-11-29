@@ -1,0 +1,24 @@
+# GaussPilot
+
+> GaussPilot ist ein Programm für kleine Betriebe in Deutschland (Handwerk, Service, Verleih): Angebote und Rechnungen, E-Rechnung (ZUGFeRD und XRechnung, geprüft nach EN 16931), Kassenbuch, Handy-App für Mitarbeiter, Lager und Geräteverleih in einem. Es läuft lokal auf dem eigenen PC (Windows oder Linux), ohne Cloud – die Daten bleiben im Betrieb. Entwickelt von Pierre Zwanziger, Brandenburg. Derzeit in der Testphase.
+
+## Wichtige Seiten
+
+- [Startseite mit allen Modulen](https://gausspilot.de/): Überblick, Zielgruppe („Passt GaussPilot zu mir?“), Support, Lizenz und Preise
+- [Lizenz und Preise](https://gausspilot.de/lizenzinfo.html): kostenlose Start-Version ohne Laufzeit; Pro, Lager, Verleih & Service als Jahreslizenz ohne automatische Verlängerung
+- [Handbuch](https://gausspilot.de/handbuch.html): vollständige Anleitung (auch als [PDF](https://gausspilot.de/Handbuch_GaussPilot.pdf))
+- [Installation unter Linux](https://gausspilot.de/linux.html)
+
+## Kurz zusammengefasst
+
+- Start (kostenlos): Angebote, Rechnungen, E-Rechnung mit Prüfung, Kassenbuch, Sicherung per Klick
+- Pro: Bankabgleich, Mahnwesen, Werte für die Umsatzsteuer-Voranmeldung, DATEV-Export, automatische Sicherung
+- Lager: Lagerorte und Fahrzeuge, Etiketten, Scannen mit dem Handy, Inventur, Lieferscheine
+- Verleih & Service: Mietkalender, Sets mit Zubehör, Mietvertrag, Kaution, Reparatur- und Prüftermine
+- Handy-App: Stundenzettel, Material, Spesen, Aufmaß, Angebote unterwegs – auch offline
+- Nicht gedacht für: Shop-Betrieb und Versand, Bilanz, Lohnabrechnung, Registrierkasse mit TSE, Mac
+
+## Kontakt
+
+- Erfahrungsaustausch: https://github.com/hack-guru/gausspilot/discussions
+- E-Mail: info@gausspilot.de

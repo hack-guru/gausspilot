@@ -3,16 +3,93 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GaussPilot – Rechnung, Lager und Verleih für kleine und mittlere Betriebe</title>
-<meta name="description" content="GaussPilot: Bürosoftware für Handwerk und kleine und mittlere Betriebe. E-Rechnung nach EN 16931 kostenlos, dazu Module für Finanzen, Handy-App, Lager und Geräteverleih. Läuft lokal unter Windows und Linux.">
+<title>GaussPilot – Rechnung, Lager und Verleih für kleine Betriebe</title>
+<meta name="description" content="Bürosoftware für Handwerk und kleine Betriebe: E-Rechnung kostenlos, dazu Finanzen, Handy-App, Lager und Verleih. Lokal unter Windows und Linux, ohne Cloud.">
 <meta name="theme-color" content="#1d3461">
 <link rel="canonical" href="https://gausspilot.de/">
+<meta name="author" content="Pierre Zwanziger">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gausspilot.de/">
+<meta property="og:locale" content="de_DE">
 <meta property="og:title" content="GaussPilot – Rechnung, Lager und Verleih">
 <meta property="og:description" content="Ein Programm für Ihren Betrieb: E-Rechnung kostenlos, dazu Pro, Handy-App, Lager und Verleih &amp; Service.">
 <meta property="og:image" content="https://gausspilot.de/bilder/uebersicht.webp">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#1d3461"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://gausspilot.de/#org",
+   "name": "GaussPilot",
+   "url": "https://gausspilot.de/",
+   "logo": "https://gausspilot.de/icon-192.png",
+   "founder": {
+    "@type": "Person",
+    "name": "Pierre Zwanziger"
+   },
+   "areaServed": "DE"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://gausspilot.de/#web",
+   "url": "https://gausspilot.de/",
+   "name": "GaussPilot",
+   "inLanguage": "de-DE",
+   "publisher": {
+    "@id": "https://gausspilot.de/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "GaussPilot",
+   "url": "https://gausspilot.de/",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Windows, Linux",
+   "description": "Rechnung, E-Rechnung (ZUGFeRD, XRechnung), Kassenbuch, Handy-App, Lager und Verleih in einem Programm – läuft lokal auf dem eigenen PC, ohne Cloud.",
+   "publisher": {
+    "@id": "https://gausspilot.de/#org"
+   },
+   "inLanguage": "de-DE",
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Start",
+     "price": "0",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Pro (1 Jahr)",
+     "price": "99",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Lager (1 Jahr)",
+     "price": "99",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Verleih & Service (1 Jahr)",
+     "price": "129",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
+     "name": "Komplett (1 Jahr)",
+     "price": "249",
+     "priceCurrency": "EUR"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -46,15 +123,15 @@
     <rect width="100%" height="100%" fill="url(#p)"/>
   </svg>
   <div class="blick">
-    <img data-bild="uebersicht" src="bilder/uebersicht.webp" width="1600" height="1000" alt="">
-    <img data-bild="rechnung" src="bilder/rechnung.webp" width="720" height="744" alt="" class="hoch">
-    <img data-bild="festgeschrieben" src="bilder/rechnung-festgeschrieben.webp" width="1600" height="1000" alt="">
-    <img data-bild="kassenbuch" src="bilder/kassenbuch.webp" width="1600" height="1000" alt="">
-    <img data-bild="kassenbericht" src="bilder/kassenbericht.webp" width="1600" height="1000" alt="">
-    <img data-bild="lager" src="bilder/lager.webp" width="1600" height="1000" alt="">
-    <img data-bild="lager-auswertung" src="bilder/lager-auswertung.webp" width="1600" height="1000" alt="">
-    <img data-bild="verleih" src="bilder/verleih-kalender.webp" width="1600" height="1000" alt="">
-    <img data-bild="steuer" src="bilder/steuer-abschluss.webp" width="1600" height="1000" alt="">
+    <img data-bild="uebersicht" src="bilder/uebersicht.webp" width="1600" height="1000" alt="Die Übersicht: Umsatz, offene Rechnungen, Ausgaben und was zu erledigen ist">
+    <img fetchpriority="low" decoding="async" data-bild="rechnung" src="bilder/rechnung.webp" width="720" height="744" alt="So kommt sie beim Kunden an: Ihre Rechnung mit QR-Code zum Bezahlen" class="hoch">
+    <img fetchpriority="low" decoding="async" data-bild="festgeschrieben" src="bilder/rechnung-festgeschrieben.webp" width="1600" height="1000" alt="Geprüft und festgeschrieben: ZUGFeRD, XML und XRechnung, archiviert mit Prüfsumme">
+    <img fetchpriority="low" decoding="async" data-bild="kassenbuch" src="bilder/kassenbuch.webp" width="1600" height="1000" alt="Das Kassenbuch: Bestand, Monatsumsatz und jeder Tag mit fortlaufender Nummer">
+    <img fetchpriority="low" decoding="async" data-bild="kassenbericht" src="bilder/kassenbericht.webp" width="1600" height="1000" alt="Der Kassenbericht: zählen, abschließen – Bareinnahme und Endbestand rechnet GaussPilot">
+    <img fetchpriority="low" decoding="async" data-bild="lager" src="bilder/lager.webp" width="1600" height="1000" alt="Der Bestand: Artikel, Lagerorte, Geräte und Lagerwert auf einen Blick">
+    <img fetchpriority="low" decoding="async" data-bild="lager-auswertung" src="bilder/lager-auswertung.webp" width="1600" height="1000" alt="Die Lager-Auswertung: Lagerwert, Ladenhüter, Schwund und was bald knapp wird">
+    <img fetchpriority="low" decoding="async" data-bild="verleih" src="bilder/verleih-kalender.webp" width="1600" height="1000" alt="Der Verleih-Kalender: welches Gerät wann reserviert oder beim Kunden ist">
+    <img fetchpriority="low" decoding="async" data-bild="steuer" src="bilder/steuer-abschluss.webp" width="1600" height="1000" alt="Der Steuer-Abschluss: Kennzahlen 81, 66, 83 – fertig für Mein ELSTER">
   </div>
 </div>
 
@@ -69,32 +146,6 @@
   <div class="wrap">
     <img class="held-bild" src="bilder/uebersicht.webp" width="1600" height="1000" alt="GaussPilot-Übersicht mit Umsatz, offenen Rechnungen und Verleih" fetchpriority="high">
     <button type="button" class="status status-knopf" id="test-auf" aria-haspopup="dialog">Version 0.27 · Testphase läuft <span aria-hidden="true">›</span></button>
-    <dialog class="testinfo" id="testinfo" aria-labelledby="testinfo-titel">
-      <button type="button" class="ti-zu" id="test-zu" aria-label="Schließen">×</button>
-      <span class="ti-marke">✦ Testphase</span>
-      <h3 id="testinfo-titel">Die Testphase hat begonnen</h3>
-      <p>Mit <b>Version 0.25.0</b> startet die Testphase von GaussPilot. Aktuell ist <b>0.27.0</b>. Wir suchen Betriebe, die GaussPilot im Alltag ausprobieren und uns sagen, was gut läuft und was fehlt.</p>
-      <div class="ti-dank">
-        <b>Ihr Dankeschön: 3 Jahre Komplettpaket kostenlos</b>
-        <p>Die <b>ersten 20 Betriebe</b>, die GaussPilot 2–4 Wochen testen und uns eine Rückmeldung geben, erhalten <b>Pro und alle Module</b> (Team, Lager, Verleih &amp; Service) für 3 Jahre kostenlos.</p>
-        <a class="knopf" href="#kontakt" data-tester>Als Tester melden</a>
-        <p class="ti-check"><a href="GaussPilot_Tester-Checkliste.pdf">📋 Die Tester-Checkliste für 2 Wochen (PDF)</a></p>
-      </div>
-      <p class="ti-hinweis">Zum Ausprobieren gibt es eine eigene Testumgebung mit Beispieldaten – dort kann nichts kaputtgehen. Für den Echtbetrieb gilt in der Testphase: regelmäßig sichern und das alte System 2–3 Wochen mitlaufen lassen. Fehler und Wünsche gern per E-Mail oder im <a href="https://github.com/hack-guru/gausspilot/discussions">Erfahrungsaustausch</a>.</p>
-      <h4>Bisheriger Verlauf</h4>
-      <ol class="ti-verlauf">
-        <li><span>0.27</span><div>Neue Lizenzschlüssel (stellen sich mit Internet automatisch um), übersichtlichere Seitenleiste, „Artikel wählen“ in der Handy-App, neue PDF-Schrift „Sora“</div></li>
-        <li><span>0.26</span><div>Lizenz mit Laufzeit, Technik-Sets und Teilrückgabe im Verleih, Sicherung zur Probe öffnen, Handy-App in der Testumgebung</div></li>
-        <li><span>0.25</span><div><b>Testphase beginnt</b> · Kassenbuch für Bargeld, Suche in langen Listen, Jahresinventur, Wiederherstellen unter Windows verbessert</div></li>
-        <li><span>0.24</span><div>Verleih in der Handy-App, eigene Bestellmengen, Datensicherung per Klick</div></li>
-        <li><span>0.23</span><div>Modul Verleih &amp; Service: Kalender, Mietvertrag, Kaution, Prüftermine</div></li>
-        <li><span>0.21–0.22</span><div>Bestellungen beim Lieferanten, Wareneingang aus der E-Rechnung, Lager-Auswertung</div></li>
-        <li><span>0.19–0.20</span><div>Lieferscheine, Zugriffsstufen für Mitarbeiter, Arbeitsbereiche ein- und ausblenden</div></li>
-        <li><span>0.15–0.18</span><div>Modul Lager: Bestand, Etiketten, Scanner in der Handy-App, Material bis in die Rechnung</div></li>
-        <li><span>0.14</span><div>GaussPilot wird eine Produktfamilie, Daten aus dem alten Programm übernehmen</div></li>
-        <li><span>bis 0.13</span><div>Die Grundlage: Angebote, Rechnungen, geprüfte E-Rechnung, E-Mail-Versand, Handy-App</div></li>
-      </ol>
-    </dialog>
     <h1>Rechnung, Lager und Verleih – ein Programm für Ihren Betrieb.</h1>
     <p class="gross">GaussPilot ist die Bürosoftware für das Handwerk und kleine und mittlere Betriebe. Die geprüfte E&#8209;Rechnung ist kostenlos – dazu nehmen Sie nur die Module, die Ihr Betrieb braucht. Alles läuft auf Ihrem eigenen PC, ohne Cloud.</p>
     <div class="chips" aria-label="Module">
@@ -412,11 +463,37 @@
   </div>
   <footer><div class="wrap">
     <span>© 2026 Pierre Zwanziger · GaussPilot</span>
-    <span><a href="handbuch.html">Handbuch</a><a href="https://github.com/hack-guru/gausspilot/discussions">Austausch</a><a href="#support">Support</a><a href="lizenzinfo.html">Lizenz</a><a href="linux.html">Linux</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
+    <span><a href="handbuch.html">Handbuch</a><a href="https://github.com/hack-guru/gausspilot/discussions">Austausch</a><a href="#support">Support</a><a href="lizenzinfo.html">Lizenz</a><a href="linux.html">Linux</a><a href="impressum.html">Impressum</a><a href="impressum.html#barrierefreiheit">Barrierefreiheit</a><a href="datenschutz.html">Datenschutz</a></span>
   </div></footer>
 </section>
 
 </main>
+    <dialog class="testinfo" id="testinfo" aria-labelledby="testinfo-titel">
+      <button type="button" class="ti-zu" id="test-zu" aria-label="Schließen">×</button>
+      <span class="ti-marke">✦ Testphase</span>
+      <h3 id="testinfo-titel">Die Testphase hat begonnen</h3>
+      <p>Mit <b>Version 0.25.0</b> startet die Testphase von GaussPilot. Aktuell ist <b>0.27.0</b>. Wir suchen Betriebe, die GaussPilot im Alltag ausprobieren und uns sagen, was gut läuft und was fehlt.</p>
+      <div class="ti-dank">
+        <b>Ihr Dankeschön: 3 Jahre Komplettpaket kostenlos</b>
+        <p>Die <b>ersten 20 Betriebe</b>, die GaussPilot 2–4 Wochen testen und uns eine Rückmeldung geben, erhalten <b>Pro und alle Module</b> (Team, Lager, Verleih &amp; Service) für 3 Jahre kostenlos.</p>
+        <a class="knopf" href="#kontakt" data-tester>Als Tester melden</a>
+        <p class="ti-check"><a href="GaussPilot_Tester-Checkliste.pdf">📋 Die Tester-Checkliste für 2 Wochen (PDF)</a></p>
+      </div>
+      <p class="ti-hinweis">Zum Ausprobieren gibt es eine eigene Testumgebung mit Beispieldaten – dort kann nichts kaputtgehen. Für den Echtbetrieb gilt in der Testphase: regelmäßig sichern und das alte System 2–3 Wochen mitlaufen lassen. Fehler und Wünsche gern per E-Mail oder im <a href="https://github.com/hack-guru/gausspilot/discussions">Erfahrungsaustausch</a>.</p>
+      <h4>Bisheriger Verlauf</h4>
+      <ol class="ti-verlauf">
+        <li><span>0.27</span><div>Neue Lizenzschlüssel (stellen sich mit Internet automatisch um), übersichtlichere Seitenleiste, „Artikel wählen“ in der Handy-App, neue PDF-Schrift „Sora“</div></li>
+        <li><span>0.26</span><div>Lizenz mit Laufzeit, Technik-Sets und Teilrückgabe im Verleih, Sicherung zur Probe öffnen, Handy-App in der Testumgebung</div></li>
+        <li><span>0.25</span><div><b>Testphase beginnt</b> · Kassenbuch für Bargeld, Suche in langen Listen, Jahresinventur, Wiederherstellen unter Windows verbessert</div></li>
+        <li><span>0.24</span><div>Verleih in der Handy-App, eigene Bestellmengen, Datensicherung per Klick</div></li>
+        <li><span>0.23</span><div>Modul Verleih &amp; Service: Kalender, Mietvertrag, Kaution, Prüftermine</div></li>
+        <li><span>0.21–0.22</span><div>Bestellungen beim Lieferanten, Wareneingang aus der E-Rechnung, Lager-Auswertung</div></li>
+        <li><span>0.19–0.20</span><div>Lieferscheine, Zugriffsstufen für Mitarbeiter, Arbeitsbereiche ein- und ausblenden</div></li>
+        <li><span>0.15–0.18</span><div>Modul Lager: Bestand, Etiketten, Scanner in der Handy-App, Material bis in die Rechnung</div></li>
+        <li><span>0.14</span><div>GaussPilot wird eine Produktfamilie, Daten aus dem alten Programm übernehmen</div></li>
+        <li><span>bis 0.13</span><div>Die Grundlage: Angebote, Rechnungen, geprüfte E-Rechnung, E-Mail-Versand, Handy-App</div></li>
+      </ol>
+    </dialog>
 
 <script>
 (function(){

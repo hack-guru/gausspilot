@@ -3,5 +3,7 @@
   "datum": "2026-11-28",
   "download": "https://gausspilot.de/#kontakt",
   "hinweis": "Testphase: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Support-Bericht mit Fehlercode, je bezahltem Modul 1 Handy inklusive, ELSTER-Übermittlung vorbereitet.",
-  "gesperrte_lizenzen": []
+  "gesperrte_lizenzen": [
+    "GP-2026-0003"
+  ]
 }

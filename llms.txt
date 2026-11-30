@@ -12,7 +12,8 @@
 ## Kurz zusammengefasst
 
 - Start (kostenlos): Angebote, Rechnungen, E-Rechnung mit Prüfung, Kassenbuch, Sicherung per Klick
-- Pro: Bankabgleich, Mahnwesen, Werte für die Umsatzsteuer-Voranmeldung, DATEV-Export, automatische Sicherung
+- Pro: Bankabgleich, Überweisungen per SEPA-Datei, Mahnwesen, Werte für die Umsatzsteuer-Voranmeldung, EÜR-Übersicht, Verträge & Fristen, DATEV-Export, automatische Sicherung
+- Für alle: Warnung bei IBAN-Wechsel eines Lieferanten (Schutz vor Rechnungsbetrug), Support-Bericht mit Fehlercode
 - Lager: Lagerorte und Fahrzeuge, Etiketten, Scannen mit dem Handy, Inventur, Lieferscheine
 - Verleih & Service: Mietkalender, Sets mit Zubehör, Mietvertrag, Kaution, Reparatur- und Prüftermine
 - Handy-App: Stundenzettel, Material, Spesen, Aufmaß, Angebote unterwegs – auch offline

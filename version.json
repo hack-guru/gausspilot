@@ -1,8 +1,8 @@
 {
-  "version": "0.30.0",
-  "datum": "2026-12-01",
+  "version": "0.31.0",
+  "datum": "2026-12-02",
   "download": "https://gausspilot.de/#kontakt",
-  "hinweis": "Testphase: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Paket Kasse (Kassenbuch mit dem Handy, Verfahrensdokumentation, Prüfer-Paket), Kaution bar oder per Überweisung ohne Umsatz, Rechnungen „bar kassiert“, Lager und Verleih greifen ineinander.",
+  "hinweis": "Testphase: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Modul Projekte & Planung (Projektakte mit Nachkalkulation, Plantafel, Personal & Urlaub, Kalkulation im Angebot, § 35a auf Rechnungen), Fertigung im Lager, Übersicht mit Kacheln, bar bezahlte Rechnung sofort bezahlt.",
   "gesperrte_lizenzen": [
     "GP-2026-0003"
   ]

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GaussPilot – das Betriebsleitwerk: Rechnung, Kasse, Lager, Verleih</title>
-<meta name="description" content="Das Betriebsleitwerk für Handwerk und kleine Betriebe: E-Rechnung kostenlos, dazu Finanzen, Kasse, Handy-App, Lager und Verleih. Lokal, ohne Cloud.">
+<title>GaussPilot – das Betriebsleitwerk: Rechnung, Kasse, Lager, Verleih, Projekte</title>
+<meta name="description" content="Das Betriebsleitwerk für Handwerk und kleine Betriebe: E-Rechnung kostenlos, dazu Finanzen, Kasse, Handy-App, Lager, Verleih und Projekte. Lokal, ohne Cloud.">
 <meta name="theme-color" content="#1d3461">
 <link rel="canonical" href="https://gausspilot.de/">
 <meta name="author" content="Pierre Zwanziger">
@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://gausspilot.de/">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="GaussPilot – das Betriebsleitwerk">
-<meta property="og:description" content="Ein Programm für Ihren Betrieb: E-Rechnung kostenlos, dazu Pro, Handy-App, Lager und Verleih &amp; Service.">
+<meta property="og:description" content="Ein Programm für Ihren Betrieb: E-Rechnung kostenlos, dazu Pro, Handy-App, Lager, Verleih &amp; Service, Kasse und Projekte.">
 <meta property="og:image" content="https://gausspilot.de/bilder/uebersicht.webp">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add("js")</script>
@@ -52,7 +52,7 @@
    "operatingSystem": "Windows 10, Windows 11, Linux (64 Bit)",
    "memoryRequirements": "4 GB",
    "storageRequirements": "300 MB",
-   "description": "Das Betriebsleitwerk: Rechnung, E-Rechnung (ZUGFeRD, XRechnung), Kasse, Handy-App, Lager und Verleih in einem Programm – läuft lokal auf dem eigenen PC, ohne Cloud.",
+   "description": "Das Betriebsleitwerk: Rechnung, E-Rechnung (ZUGFeRD, XRechnung), Kasse, Handy-App, Lager, Verleih und Projekte mit Plantafel in einem Programm – läuft lokal auf dem eigenen PC, ohne Cloud.",
    "publisher": {
     "@id": "https://gausspilot.de/#org"
    },
@@ -90,8 +90,14 @@
     },
     {
      "@type": "Offer",
+     "name": "Projekte & Planung (1 Jahr)",
+     "price": "99",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
      "name": "Komplett (1 Jahr)",
-     "price": "259",
+     "price": "299",
      "priceCurrency": "EUR"
     }
    ]
@@ -132,7 +138,7 @@
     <rect width="100%" height="100%" fill="url(#p)"/>
   </svg>
   <div class="blick">
-    <img data-bild="uebersicht" src="bilder/uebersicht.webp" width="1600" height="1000" alt="Die Übersicht: Umsatz, offene Rechnungen, Ausgaben und was zu erledigen ist">
+    <img data-bild="uebersicht" src="bilder/uebersicht.webp" width="1400" height="1000" alt="Die Übersicht: Umsatz, offene Rechnungen, Ausgaben und was zu erledigen ist">
     <img fetchpriority="low" decoding="async" data-bild="rechnung" src="bilder/rechnung.webp" width="720" height="744" alt="So kommt sie beim Kunden an: Ihre Rechnung mit QR-Code zum Bezahlen" class="hoch">
     <img fetchpriority="low" decoding="async" data-bild="festgeschrieben" src="bilder/rechnung-festgeschrieben.webp" width="1600" height="1000" alt="Geprüft und festgeschrieben: ZUGFeRD, XML und XRechnung, archiviert mit Prüfsumme">
     <img fetchpriority="low" decoding="async" data-bild="kassenbuch" src="bilder/kassenbuch.webp" width="1600" height="1000" alt="Das Kassenbuch: Bestand, Monatsumsatz und jeder Tag mit fortlaufender Nummer">
@@ -141,24 +147,29 @@
     <img fetchpriority="low" decoding="async" data-bild="lager-auswertung" src="bilder/lager-auswertung.webp" width="1600" height="1000" alt="Die Lager-Auswertung: Lagerwert, Ladenhüter, Schwund und was bald knapp wird">
     <img fetchpriority="low" decoding="async" data-bild="verleih" src="bilder/verleih-kalender.webp" width="1600" height="1000" alt="Der Verleih-Kalender: welches Gerät wann reserviert oder beim Kunden ist">
     <img fetchpriority="low" decoding="async" data-bild="steuer" src="bilder/steuer-abschluss.webp" width="1600" height="1000" alt="Der Steuer-Abschluss: Kennzahlen 81, 66, 83 – fertig für Mein ELSTER">
+    <img fetchpriority="low" decoding="async" data-bild="plantafel" src="bilder/plantafel.webp" width="1400" height="1000" alt="Die Plantafel: wer arbeitet wann auf welcher Baustelle – mit Urlaub und Berufsschule">
+    <img fetchpriority="low" decoding="async" data-bild="projekt" src="bilder/projekt.webp" width="1400" height="1000" alt="Die Projektakte: Auftragswert, Kosten bisher und die Nachkalkulation Soll gegen Ist">
+    <img fetchpriority="low" decoding="async" data-bild="kalkulation" src="bilder/kalkulation.webp" width="1400" height="1000" alt="Kalkulation im Angebot: Zeit, Stundensatz, Material und Zuschlag je Position – mit Rohertrag">
+    <img fetchpriority="low" decoding="async" data-bild="personal" src="bilder/personal.webp" width="1400" height="1000" alt="Personal &amp; Urlaub: Soll- und Ist-Stunden, Überstunden und Urlaubskonto je Mitarbeiter">
+    <img fetchpriority="low" decoding="async" data-bild="fertigung" src="bilder/fertigung.webp" width="1400" height="1000" alt="Fertigung im Lager: Stückliste, Fertigungsauftrag und Herstellkosten">
   </div>
 </div>
 
 <header class="top"><div class="wrap">
   <a class="marke" href="./"><span class="zeichen"><svg viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#1d3461"/><g transform="translate(14.0 14.0) scale(0.72)"><path d="M80 28 A34 34 0 1 0 84 56 L60 56" fill="none" stroke="#e9edf6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 42 H46 M8 58 H40" stroke="#d4a24c" stroke-width="6" stroke-linecap="round"/></g></svg></span><span>Gauss<span class="pilot">Pilot</span></span></a>
-  <nav><a class="opt" href="#familie">Module</a><a class="opt" href="#rechnung">Rechnung</a><a class="opt" href="#kasse">Kasse</a><a class="opt" href="#app">Handy-App</a><a class="opt" href="#lager">Lager</a><a class="opt" href="#verleih">Verleih</a><a href="handbuch.html">Handbuch</a><a href="#kontakt">Kontakt</a></nav>
+  <nav><a class="opt" href="#familie">Module</a><a class="opt" href="#passt">Beispiele</a><a class="opt" href="#lizenz">Preise</a><a class="opt" href="#support">Support</a><a class="opt" href="#download">Download</a><a href="handbuch.html">Handbuch</a><a href="#kontakt">Kontakt</a></nav>
 </div></header>
 
 <main>
 
 <section class="karte-gross held">
   <div class="wrap">
-    <img class="held-bild" src="bilder/uebersicht.webp" width="1600" height="1000" alt="GaussPilot-Übersicht mit Umsatz, offenen Rechnungen und Verleih" fetchpriority="high">
-    <button type="button" class="status status-knopf" id="test-auf" aria-haspopup="dialog">Version 0.30 · Testphase läuft <span aria-hidden="true">›</span></button>
-    <h1>GaussPilot – das Betriebsleitwerk<span class="h1-unter">Rechnung · Kasse · Lager · Verleih – auf Ihrem PC</span></h1>
-    <p class="gross">GaussPilot ist die Bürosoftware für das Handwerk und kleine und mittlere Betriebe. Die geprüfte E&#8209;Rechnung ist kostenlos – dazu nehmen Sie nur die Module, die Ihr Betrieb braucht. Alles läuft auf Ihrem eigenen PC, ohne Cloud.</p>
+    <img class="held-bild" src="bilder/uebersicht.webp" width="1400" height="1000" alt="GaussPilot-Übersicht mit Umsatz, offenen Rechnungen und Verleih" fetchpriority="high">
+    <button type="button" class="status status-knopf" id="test-auf" aria-haspopup="dialog">Version 0.31 · Testphase läuft <span aria-hidden="true">›</span></button>
+    <h1>GaussPilot – das Betriebsleitwerk<span class="h1-unter">Rechnung · Kasse · Lager · Verleih · Projekte – auf Ihrem PC</span></h1>
+    <p class="gross">GaussPilot ist die Bürosoftware für Handwerk, kleine und mittlere Betriebe. Die geprüfte E&#8209;Rechnung ist kostenlos – dazu nehmen Sie nur die Module, die Ihr Betrieb braucht. Alles läuft auf Ihrem eigenen PC, ohne Cloud.</p>
     <div class="chips" aria-label="Module">
-      <a href="#familie" class="chip c-start">Start · kostenlos</a><a href="#rechnung" class="chip c-pro">Pro</a><a href="#app" class="chip c-team">Team</a><a href="#lager" class="chip c-lager">Lager</a><a href="#verleih" class="chip c-verleih">Verleih &amp; Service</a><a href="#kasse" class="chip c-kasse">Kasse</a>
+      <a href="#rechnung" class="chip c-start">Start · kostenlos</a><a href="#steuer" class="chip c-pro">Pro</a><a href="#app" class="chip c-team">Team</a><a href="#lager" class="chip c-lager">Lager</a><a href="#verleih" class="chip c-verleih">Verleih &amp; Service</a><a href="#kasse" class="chip c-kasse">Kasse</a><a href="#projekte" class="chip c-projekte">Projekte &amp; Planung</a>
     </div>
     <a class="knopf" href="#kontakt">Testversion anfragen</a><a class="knopf zwei" href="#familie">Module ansehen</a>
     <p class="scroll-hinweis">Weiterscrollen ↓</p>
@@ -170,39 +181,46 @@
 <section id="familie" class="karte-gross">
   <div class="wrap">
     <h2>Die GaussPilot-Familie</h2>
-    <p class="lead">Ein Programm, eine Installation, eine Handy-App. Sie starten kostenlos und schalten dazu, was Sie brauchen – jedes Modul auch einzeln.</p>
+    <p class="lead">Ein Programm, eine Installation, eine Handy-App. Sie starten kostenlos und schalten dazu, was Sie brauchen – jedes Modul auch einzeln. <b>Tippen Sie auf ein Modul</b>, um mehr zu erfahren.</p>
     <div class="module">
-      <article class="modul m-start">
+      <button type="button" class="modul m-start" data-pop="rechnung" aria-haspopup="dialog">
         <span class="tag">START</span><h3>E-Rechnung</h3><p class="preis">kostenlos</p>
-        <ul><li>Angebote und Rechnungen im eigenen Design</li><li>ZUGFeRD und XRechnung, geprüft nach EN 16931</li><li>Versand per E-Mail aus dem Programm</li><li>Kassenbuch für Bargeld – abends zählen, abschließen</li>
-          <li>Kunden, Artikel, Ausgaben, Sicherung per Klick auf dem PC</li></ul>
-      </article>
-      <article class="modul m-pro">
+        <p class="satz">Angebote, Rechnungen und die geprüfte E-Rechnung – dazu Kassenbuch und Sicherung per Klick.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
+      </button>
+      <button type="button" class="modul m-pro" data-pop="steuer" aria-haspopup="dialog">
         <span class="tag">PRO</span><h3>Finanzen</h3><p class="preis"><b>99 €</b> im Jahr · 1 Handy inklusive</p>
-        <ul><li>Kontoauszug einlesen, Zahlungen zuordnen</li><li>Mahnwesen mit Verzugszinsen</li><li>Werte für die Umsatzsteuer-Voranmeldung</li><li>Überweisungen per SEPA-Datei, EÜR-Übersicht</li><li>Verträge &amp; Kündigungsfristen im Blick</li><li>DATEV-Export, Abschlags- und Schlussrechnungen</li><li>Automatische tägliche Sicherung, auch auf NAS, Server oder Cloud</li></ul>
-      </article>
-      <article class="modul m-team">
+        <p class="satz">Bank und Zahlungen, Mahnwesen, Umsatzsteuer, EÜR, DATEV und automatische Sicherung.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
+      </button>
+      <button type="button" class="modul m-team" data-pop="app" aria-haspopup="dialog">
         <span class="tag">TEAM</span><h3>Handy-App</h3><p class="preis"><b>29 €</b> je weiteres Gerät im Jahr</p>
-        <ul><li>Stundenzettel mit Stempeluhr</li><li>Material, Spesen, Aufmaß – auch offline</li><li>Angebote unterwegs schreiben und senden</li><li>Zugriffsstufen vom Azubi bis zum Admin</li></ul>
-      </article>
-      <article class="modul m-lager">
+        <p class="satz">Stundenzettel, Material, Spesen und Angebote mit dem Handy – auch ohne Netz.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
+      </button>
+      <button type="button" class="modul m-lager" data-pop="lager" aria-haspopup="dialog">
         <span class="tag">LAGER</span><h3>Material &amp; Geräte</h3><p class="preis"><b>99 €</b> im Jahr · 1 Handy inklusive</p>
-        <ul><li>Lagerorte, Regale, Transporter, Baustellen</li><li>Etiketten selbst drucken – das Handy ist der Scanner</li><li>Lieferscheine, Bestellungen, Inventur</li><li>Material vom Scan bis zur Rechnung</li></ul>
-      </article>
-      <article class="modul m-verleih">
+        <p class="satz">Lagerorte und Fahrzeuge, Etiketten, das Handy als Scanner, Inventur und Fertigung.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
+      </button>
+      <button type="button" class="modul m-verleih" data-pop="verleih" aria-haspopup="dialog">
         <span class="tag">VERLEIH</span><h3>Verleih &amp; Service</h3><p class="preis"><b>129 €</b> im Jahr · 1 Handy inklusive</p>
-        <ul><li>Kalender ohne Doppelbuchungen</li><li>Ausgabe und Rücknahme per Scan – am PC oder mit dem Handy</li><li>Technik-Sets mit Zubehör und Packliste</li><li>Mietvertrag, Kaution, Mietrechnung</li><li>Reparaturen und Prüftermine (z.&nbsp;B. DGUV V3)</li></ul>
-      </article>
-      <article class="modul m-kasse">
+        <p class="satz">Mietkalender, Ausgabe per Scan, Kaution, Mietvertrag und Prüftermine.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
+      </button>
+      <button type="button" class="modul m-kasse" data-pop="kasse" aria-haspopup="dialog">
         <span class="tag">KASSE</span><h3>Kasse mit dem Handy</h3><p class="preis"><b>49 €</b> im Jahr · 1 Handy inklusive</p>
-        <ul><li>Ausgaben und Entnahmen mit Belegfoto</li><li>Abends zählen und den Tag abschließen – am Handy</li><li>Verfahrensdokumentation auf Knopfdruck</li><li>Prüfer-Paket und Hilfe für die Kassennachschau</li></ul>
-      </article>
+        <p class="satz">Kassenbuch mit dem Handy, Verfahrensdokumentation und Prüfer-Paket.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
+      </button>
+      <button type="button" class="modul m-projekte" data-pop="projekte" aria-haspopup="dialog">
+        <span class="tag">PROJEKTE</span><h3>Projekte &amp; Planung</h3><p class="preis"><b>99 €</b> im Jahr · 1 Handy inklusive</p>
+        <p class="satz">Baustellen-Akte mit Nachkalkulation, Plantafel, Personal &amp; Urlaub.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
+      </button>
+      <button type="button" class="modul m-komplett" data-pop="ineinander" aria-haspopup="dialog">
+        <span class="tag">KOMPLETT</span><h3>Alles zusammen</h3><p class="preis"><b>299 €</b> im Jahr statt 475 € · 5 Handys inklusive</p>
+        <p class="satz">Alle fünf Module, die ineinandergreifen – nichts wird doppelt gezählt oder vergessen.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
+      </button>
     </div>
     <div class="hinweis-blau"><b>Nur Lager? Nur Verleih?</b> Geht auch. Unter „Arbeitsbereiche“ blenden Sie aus, was Sie nicht nutzen – ein reiner Lager- oder Verleihbetrieb sieht nur sein Modul. Ausgeblendetes wird nicht gelöscht.</div>
   </div>
 </section>
 
-<div class="luecke"></div>
+<div class="fenster" data-zeige="uebersicht"><span class="schild">Die Übersicht: Umsatz, offene Rechnungen, Ausgaben und was zu erledigen ist</span></div>
 
 <section id="passt" class="karte-gross">
   <div class="wrap">
@@ -212,24 +230,134 @@
       <div class="beispiel"><h3>🎨 Malerbetrieb, 4 Leute</h3><p>Angebote und Rechnungen, Stundenzettel und Material per Handy, Mahnwesen und DATEV für die Steuerberatung.</p><div class="mini"><span class="c-start">Start</span><span class="c-pro">Pro</span><span class="c-team">Team</span></div></div>
       <div class="beispiel"><h3>⚡ Elektro mit Transportern</h3><p>Material im Lager und in den Fahrzeugen, Entnahme per Scan auf der Baustelle, direkt in die Rechnung.</p><div class="mini"><span class="c-start">Start</span><span class="c-pro">Pro</span><span class="c-team">Team</span><span class="c-lager">Lager</span></div></div>
       <div class="beispiel"><h3>🔧 Werkzeug- und Geräteverleih</h3><p>Kalender, Ausgabe und Rücknahme, Kaution, Prüftermine – und die Mietrechnung als E-Rechnung.</p><div class="mini"><span class="c-start">Start</span><span class="c-verleih">Verleih &amp; Service</span></div></div>
-      <div class="beispiel"><h3>✂️ Friseursalon mit Barkasse</h3><p>Kassenbuch jeden Abend, Rechnungen für Firmenkunden – auch als Kleinunternehmer nach § 19 UStG. Alles in der kostenlosen Version. Wer Belege mit dem Handy erfassen und die Kassenprüfung vorbereiten will, nimmt das Paket Kasse dazu.</p><div class="mini"><span class="c-start">Start</span><span class="c-kasse">Kasse (optional)</span></div></div>
+      <div class="beispiel"><h3>✂️ Friseursalon mit Barkasse</h3><p>Kassenbuch jeden Abend und Rechnungen für Firmenkunden – kostenlos, auch als Kleinunternehmer. Belege per Handy und Prüfer-Paket: Paket Kasse dazu.</p><div class="mini"><span class="c-start">Start</span><span class="c-kasse">Kasse (optional)</span></div></div>
+      <div class="beispiel"><h3>🏗️ Bau mit mehreren Baustellen</h3><p>Plantafel für die Woche, Stunden und Material je Baustelle – und am Ende die Nachkalkulation: Hat sich der Auftrag gelohnt?</p><div class="mini"><span class="c-start">Start</span><span class="c-pro">Pro</span><span class="c-team">Team</span><span class="c-projekte">Projekte</span></div></div>
     </div>
-    <div class="hinweis-blau wechsel"><b>🔄 Sie nutzen schon lexoffice, sevdesk oder WISO MeinBüro?</b> Wechseln geht auch mitten im Jahr: Kunden und Artikel aus CSV oder Excel übernehmen – Rechnungs- und Kundennummern zählen nahtlos weiter.</div>
-    <div class="nicht-gedacht"><h3>Wofür GaussPilot (noch) nicht gedacht ist</h3><ul><li>kein Shop-Betrieb und kein Versand (keine Shop-Anbindung, keine Versandetiketten)</li><li>keine Bilanz</li><li>keine Lohnabrechnung</li><li>keine Registrierkasse mit TSE (geplant, sobald das neue Kassengesetz feststeht)</li><li>kein Mac</li><li>nicht mehrere Büro-PCs gleichzeitig – Ihre Mitarbeiter arbeiten über die Handy-App, auch unterwegs</li></ul></div>
+    
+    <div class="kpop-raster zwei"><button type="button" class="kpop" data-pop="wechsel" aria-haspopup="dialog"><span class="ic">🔄</span><b>Wechsel von lexoffice, sevdesk oder WISO</b><span class="teaser">Auch mitten im Jahr – Nummern zählen weiter.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="nicht-gedacht" aria-haspopup="dialog"><span class="ic">🚧</span><b>Wofür GaussPilot (noch) nicht gedacht ist</b><span class="teaser">Ehrlich gesagt: Was es (noch) nicht kann.</span><span class="mehr" aria-hidden="true">›</span></button></div>
     <p class="weiter">Unsicher? Im <a href="https://github.com/hack-guru/gausspilot/discussions">Erfahrungsaustausch</a> erzählen Betriebe, wie sie GaussPilot einsetzen – oder schreiben Sie uns. Der Austausch läuft auf GitHub und ist auf Englisch beschriftet; lesen geht ohne Anmeldung.</p>
   </div>
 </section>
 
-<div class="fenster" data-zeige="uebersicht"><span class="schild">Die Übersicht: Umsatz, offene Rechnungen, Ausgaben und was zu erledigen ist</span></div>
+<div class="fenster" data-zeige="rechnung"><span class="schild">So kommt sie beim Kunden an: Ihre Rechnung mit QR-Code zum Bezahlen</span></div>
 
-<section id="rechnung" class="karte-gross klapp-modul">
-  <details class="modul-klapp">
-    <summary><div class="wrap klapp-kopf">
-      <span class="tag-klein c-start">START</span> <span class="tag-klein c-pro">PRO</span>
-      <h2>Schreiben, prüfen, versenden – ohne Programmwechsel</h2>
-      <p class="lead">Jede Rechnung wird vor dem Festschreiben nach EN 16931 geprüft. Fehler stehen auf Deutsch da, mit „So beheben Sie das“. Was nicht stimmt, geht gar nicht erst raus.</p>
-      <span class="mehr-knopf"><span class="zu">Mehr erfahren</span><span class="auf">Weniger anzeigen</span></span>
-    </div></summary>
+<div class="fenster" data-zeige="festgeschrieben"><span class="schild">Geprüft und festgeschrieben: ZUGFeRD, XML und XRechnung, archiviert mit Prüfsumme</span></div>
+
+<div class="fenster" data-zeige="kassenbuch"><span class="schild">Das Kassenbuch: Bestand, Monatsumsatz und jeder Tag mit fortlaufender Nummer</span></div>
+
+<section id="besonderes" class="karte-gross">
+  <div class="wrap">
+    <h2>Was GaussPilot besonders macht</h2>
+    <p class="lead">Dinge, die Sie bei vielen Programmen vergeblich suchen. Tippen Sie auf eine Kachel:</p>
+    <div class="kpop-raster"><button type="button" class="kpop" data-pop="besonders-1" aria-haspopup="dialog"><span class="ic">🏠</span><b>Ihre Daten bleiben bei Ihnen</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-2" aria-haspopup="dialog"><span class="ic">📱</span><b>Eine Handy-App, die ohne Netz funktioniert</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-3" aria-haspopup="dialog"><span class="ic">🖥️</span><b>Können mehrere Büro-PCs gleichzeitig arbeiten?</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-4" aria-haspopup="dialog"><span class="ic">🛟</span><b>Was passiert, wenn es GaussPilot nicht mehr gibt?</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-5" aria-haspopup="dialog"><span class="ic">🚨</span><b>Schutz vor Rechnungsbetrug</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-6" aria-haspopup="dialog"><span class="ic">💶</span><b>Kassenbuch schon in der kostenlosen Version</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-7" aria-haspopup="dialog"><span class="ic">📷</span><b>Das Handy ist der Barcode-Scanner</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-8" aria-haspopup="dialog"><span class="ic">🛡️</span><b>Fehlerhafte E-Rechnungen können gar nicht erst raus</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-10" aria-haspopup="dialog"><span class="ic">💾</span><b>PC kaputt? Daten schnell zurück</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-11" aria-haspopup="dialog"><span class="ic">🧪</span><b>Testumgebung zum gefahrlosen Ausprobieren</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-12" aria-haspopup="dialog"><span class="ic">📑</span><b>GoBD-Grundlagen eingebaut</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="besonders-13" aria-haspopup="dialog"><span class="ic">🤖</span><b>KI-Assistent mit der KI Ihrer Wahl</b><span class="teaser"></span><span class="mehr" aria-hidden="true">›</span></button></div>
+  </div>
+</section>
+
+<div class="fenster" data-zeige="plantafel"><span class="schild">Die Plantafel: wer arbeitet wann auf welcher Baustelle – mit Urlaub und Berufsschule</span></div>
+
+<div class="fenster" data-zeige="projekt"><span class="schild">Die Projektakte: Auftragswert, Kosten bisher und die Nachkalkulation Soll gegen Ist</span></div>
+
+<div class="fenster" data-zeige="lager"><span class="schild">Der Bestand: Artikel, Lagerorte, Geräte und Lagerwert auf einen Blick</span></div>
+
+<section id="lizenz" class="karte-gross">
+  <div class="wrap">
+    <span class="tag-klein c-pro">LIZENZ</span>
+    <h2>Preise &amp; Lizenz</h2>
+    <p class="lead"><b>Start ist kostenlos und läuft ohne Laufzeit.</b> Pro und die Module gibt es als Jahreslizenz – inklusive aller Updates, ohne automatische Verlängerung.</p>
+    
+    
+    
+    
+    <details class="preis-klapp"><summary><span>💶 Alle Preise im Überblick</span><span class="pk-kurz">Start 0 € · Module ab 49 € · Komplett 299 € im Jahr</span></summary>
+<table class="lz-tabelle preise">
+<thead><tr><th>Paket</th><th>Preis je Jahr</th><th>Was enthalten ist</th></tr></thead>
+<tbody>
+<tr><td><b>Start</b></td><td><b>0 €</b> · ohne Laufzeit</td><td>Angebote, Rechnungen, E-Rechnung mit Prüfung, Kassenbuch, Sicherung per Klick</td></tr>
+<tr><td><b>Pro</b></td><td><b>99 €</b></td><td>Bank &amp; Zahlungen, Überweisungen (SEPA), Mahnwesen, Steuer-Abschluss, EÜR, Verträge &amp; Fristen, DATEV, automatische Sicherung · <b>1 Handy inklusive</b></td></tr>
+<tr><td><b>Lager</b></td><td><b>99 €</b></td><td>Lager mit Scanner, Etiketten, Inventur, Lieferscheine · <b>1 Handy inklusive</b></td></tr>
+<tr><td><b>Verleih &amp; Service</b></td><td><b>129 €</b></td><td>Verleih mit Kalender, Sets, Reparatur und Prüftermine · <b>1 Handy inklusive</b></td></tr>
+<tr><td><b>Kasse</b></td><td><b>49 €</b></td><td>Kassenbuch mit dem Handy, Verfahrensdokumentation, Prüfer-Paket, Kassennachschau · <b>1 Handy inklusive</b></td></tr>
+<tr><td><b>Projekte &amp; Planung</b><br><small>neu</small></td><td><b>99 €</b></td><td>Projektakte mit Nachkalkulation, Plantafel, Personal &amp; Urlaub, Kalkulation im Angebot, § 35a · <b>1 Handy inklusive</b></td></tr>
+<tr class="komplett"><td><b>Komplett</b><br><small>Pro + Lager + Verleih + Kasse + Projekte</small></td><td><b>299 €</b><br><small>statt 475 €</small></td><td>Alles zusammen · <b>5 Handys inklusive</b></td></tr>
+<tr><td><b>Weiteres Handy</b></td><td><b>29 €</b> je Gerät</td><td>Handy-App für weitere Mitarbeiter</td></tr>
+</tbody></table>
+<p class="preis-info"><b>Einführungspreise</b> je Jahr – Endpreise, gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung). Keine automatische Verlängerung, kein Abo-Zwang – Sie verlängern nur, wenn Sie möchten. Mehrjahresrabatt: ab 3 Jahren Laufzeit 10 %, ab 5 Jahren 15 %.</p>
+</details>
+    
+  <div class="kpop-raster drei"><button type="button" class="kpop" data-pop="lizenz-laufzeit" aria-haspopup="dialog"><span class="ic">⏳</span><b>So funktioniert die Lizenz</b><span class="teaser">Laufzeit, Erinnerung, 14 Tage Kulanz.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="lizenz-versprechen" aria-haspopup="dialog"><span class="ic">🛟</span><b>Unser Versprechen</b><span class="teaser">Falls es GaussPilot einmal nicht mehr gibt.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-oeffne="testinfo" aria-haspopup="dialog"><span class="ic">✦</span><b>Dankeschön für Testbetriebe</b><span class="teaser">3 Jahre Komplettpaket für die ersten 20.</span><span class="mehr" aria-hidden="true">›</span></button></div>
+    <p class="weiter"><a href="lizenzinfo.html">Alles zur Lizenz im Überblick →</a></p>
+  </div>
+</section>
+
+<div class="fenster" data-zeige="verleih"><span class="schild">Der Verleih-Kalender: welches Gerät wann reserviert oder beim Kunden ist</span></div>
+
+<div class="fenster" data-zeige="kassenbericht"><span class="schild">Der Kassenbericht: zählen, abschließen – Bareinnahme und Endbestand rechnet GaussPilot</span></div>
+
+<section id="support" class="karte-gross">
+  <div class="wrap">
+    <div class="support-kopf">
+      <div>
+        <span class="tag-klein c-team">SUPPORT</span>
+        <h2>Persönlicher Support – kein Ticketsystem</h2>
+        <p class="lead">Bei GaussPilot schreiben Sie nicht in eine anonyme Warteschlange, sondern direkt an den Menschen, der das Programm baut.</p>
+      </div>
+      <figure class="portrait"><img src="bilder/pierre-zwanziger.webp" width="281" height="403" alt="Pierre Zwanziger" loading="lazy"><figcaption><b>Pierre Zwanziger</b>entwickelt GaussPilot und beantwortet Ihre Fragen</figcaption></figure>
+    </div>
+    <div class="kpop-raster"><button type="button" class="kpop" data-pop="support-1" aria-haspopup="dialog"><span class="ic">✉️</span><b>E-Mail-Support</b><span class="teaser">Direkt an den Entwickler – mit Antwort zum nächsten Schritt.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="support-2" aria-haspopup="dialog"><span class="ic">🖥️</span><b>Hilfe aus der Ferne</b><span class="teaser">Per RustDesk nach Terminabsprache.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="support-3" aria-haspopup="dialog"><span class="ic">📍</span><b>Vor Ort in Brandenburg</b><span class="teaser">Im Umkreis nach Absprache.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="support-4" aria-haspopup="dialog"><span class="ic">🤖</span><b>KI-Assistent im Programm</b><span class="teaser">Hilfe zur Bedienung rund um die Uhr.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="support-5" aria-haspopup="dialog"><span class="ic">🧾</span><b>Support-Bericht mit einem Klick</b><span class="teaser">Technische Angaben ohne Kundendaten.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="support-6" aria-haspopup="dialog"><span class="ic">📘</span><b>Selbst nachlesen</b><span class="teaser">Handbuch und Erfahrungsaustausch.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="support-7" aria-haspopup="dialog"><span class="ic">🔒</span><b>Ihre Sicherheit</b><span class="teaser">Wir rufen nie unaufgefordert an.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop tester" data-pop="support-8" aria-haspopup="dialog"><span class="ic">✦</span><b>Für Tester</b><span class="teaser">Der direkte Draht in der Testphase.</span><span class="mehr" aria-hidden="true">›</span></button></div>
+    <p class="hinweis">Für Ihre eigene Technik – Server, Netzwerk, Router oder Firewall – ist Ihr IT-Betreuer der richtige Ansprechpartner. Hinweise, was GaussPilot dafür braucht, geben wir gern. <button type="button" class="link-knopf mail-zeigen" data-m="ed.tolipssuag@ofni">E-Mail-Adresse anzeigen</button></p>
+  </div>
+</section>
+
+<div class="fenster" data-zeige="steuer"><span class="schild">Der Steuer-Abschluss: Kennzahlen 81, 66, 83 – fertig für Mein ELSTER</span></div>
+
+<div class="fenster" data-zeige="lager-auswertung"><span class="schild">Die Lager-Auswertung: Lagerwert, Ladenhüter, Schwund und was bald knapp wird</span></div>
+
+<section id="download" class="karte-gross">
+  <div class="wrap">
+    <span class="tag-klein c-team">DOWNLOAD &amp; TECHNIK</span>
+    <h2>Herunterladen, nachlesen, loslegen</h2>
+    <p class="lead">Ein Programm für Windows und Linux, eine Handy-App ohne App-Store – und alles zum Nachlesen.</p>
+    <div class="kpop-raster"><button type="button" class="kpop" data-pop="dl-windows" aria-haspopup="dialog"><span class="ic">🪟</span><b>GaussPilot für Windows</b><span class="teaser">Setup für Windows 10/11 (64 Bit), ca. 63 MB.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="dl-linux" aria-haspopup="dialog"><span class="ic">🐧</span><b>GaussPilot für Linux</b><span class="teaser">Archiv für Linux (64 Bit), ca. 71 MB.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="dl-system" aria-haspopup="dialog"><span class="ic">💻</span><b>Systemanforderungen</b><span class="teaser">Windows 10/11 oder Linux, 4 GB RAM, 300 MB.</span><span class="mehr" aria-hidden="true">›</span></button><button type="button" class="kpop" data-pop="dl-app" aria-haspopup="dialog"><span class="ic">📱</span><b>Handy-App</b><span class="teaser">Kein App-Store: QR-Code scannen, fertig.</span><span class="mehr" aria-hidden="true">›</span></button><a class="kpop link" href="handbuch.html"><span class="ic">📘</span><b>Handbuch online</b><span class="teaser">Alles Schritt für Schritt, mit Suche.</span><span class="mehr" aria-hidden="true">›</span></a><a class="kpop link" href="Handbuch_GaussPilot.pdf"><span class="ic">📄</span><b>Handbuch als PDF</b><span class="teaser">Zum Ausdrucken oder Speichern.</span><span class="mehr" aria-hidden="true">↓</span></a><a class="kpop link" href="GaussPilot_Tester-Checkliste.pdf"><span class="ic">📋</span><b>Tester-Checkliste</b><span class="teaser">Zwei Wochen GaussPilot im Alltag (PDF).</span><span class="mehr" aria-hidden="true">↓</span></a><a class="kpop link" href="https://github.com/hack-guru/gausspilot/discussions"><span class="ic">💬</span><b>Erfahrungsaustausch</b><span class="teaser">Fragen und Erfahrungen anderer Betriebe.</span><span class="mehr" aria-hidden="true">›</span></a></div>
+  </div>
+</section>
+
+<div class="luecke"></div>
+
+<section id="kontakt" class="karte-gross dunkel">
+  <div class="wrap">
+    <h2>Neugierig geworden?</h2>
+    <p class="lead">Sie möchten GaussPilot ausprobieren oder haben Fragen? Schreiben Sie uns – Sie bekommen eine Testversion mit Beispieldaten – alle Module und die Handy-App zum Ausprobieren.</p>
+    <p class="lead" style="font-size:16px;margin-top:-4px">Läuft unter Windows 10/11 und Linux · <a href="technik.html" style="color:#d4a24c">Technik &amp; Systemvoraussetzungen</a> · <a href="linux.html" style="color:#d4a24c">Installation unter Linux</a></p>
+    <form class="anfrage" id="anfrage" data-m="ed.tolipssuag@ofni">
+      <h3>In 2 Minuten zur Testversion</h3>
+      <label>Ihr Name und Betrieb<input name="name" required autocomplete="organization" placeholder="z. B. Malerbetrieb Muster, Anna Muster"></label>
+      <fieldset><legend>Betriebssystem im Büro</legend><label class="wahl"><input type="radio" name="os" value="Windows" checked> Windows</label><label class="wahl"><input type="radio" name="os" value="Linux"> Linux</label></fieldset>
+      <fieldset><legend>Was interessiert Sie besonders?</legend><label class="wahl"><input type="checkbox" name="int" value="E-Rechnung / Kassenbuch"> E-Rechnung / Kassenbuch</label><label class="wahl"><input type="checkbox" name="int" value="Lager & Scannen"> Lager &amp; Scannen</label><label class="wahl"><input type="checkbox" name="int" value="Verleih & Service"> Verleih &amp; Service</label><label class="wahl"><input type="checkbox" name="int" value="Projekte & Plantafel"> Projekte &amp; Plantafel</label><label class="wahl"><input type="checkbox" name="int" value="Handy-App für Mitarbeiter"> Handy-App für Mitarbeiter</label></fieldset>
+      <label class="wahl tester"><input type="checkbox" name="tester" id="als-tester"> Ich möchte Testbetrieb werden (2–4 Wochen testen und Rückmeldung geben)</label>
+      <label>Ihre Nachricht (freiwillig)<textarea name="text" rows="3" placeholder="z. B. Gewerk, Anzahl Mitarbeiter, Fragen …"></textarea></label>
+      <button type="submit" class="knopf">Testversion per E-Mail anfragen</button>
+      <p class="anfrage-info">Öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht – Sie prüfen sie und senden selbst. Über diese Webseite wird nichts übertragen. Kein E-Mail-Programm? <button type="button" class="link-knopf mail-zeigen" data-m="ed.tolipssuag@ofni">E-Mail-Adresse anzeigen</button></p>
+    </form>
+    <noscript><p class="lead" style="margin-top:12px">info [at] gausspilot [Punkt] de</p></noscript>
+  </div>
+  <footer><div class="wrap">
+    <span>© 2026 Pierre Zwanziger · GaussPilot – das Betriebsleitwerk</span>
+    <span><a href="handbuch.html">Handbuch</a><a href="https://github.com/hack-guru/gausspilot/discussions">Austausch</a><a href="#support">Support</a><a href="lizenzinfo.html">Lizenz</a><a href="technik.html">Technik</a><a href="linux.html">Linux</a><a href="impressum.html">Impressum</a><a href="impressum.html#barrierefreiheit">Barrierefreiheit</a><a href="datenschutz.html">Datenschutz</a></span>
+  </div></footer>
+</section>
+
+</main>
+<dialog class="pop pop-modul m-start" id="rechnung" aria-labelledby="rechnung-t">
+  <div class="pop-kopf">
+    <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+    <span class="tag-klein c-start">START</span> <span class="tag-klein c-pro">PRO</span> <span class="pop-preis">kostenlos</span>
+    <h2 id="rechnung-t">Schreiben, prüfen, versenden – ohne Programmwechsel</h2>
+    <p class="lead">Jede Rechnung wird vor dem Festschreiben nach EN 16931 geprüft. Fehler stehen auf Deutsch da, mit „So beheben Sie das“. Was nicht stimmt, geht gar nicht erst raus.</p>
+    <ul class="pop-kurz"><li>Angebote und Rechnungen im eigenen Design</li><li>ZUGFeRD und XRechnung, geprüft nach EN 16931</li><li>Versand per E-Mail aus dem Programm</li><li>Kassenbuch für Bargeld – abends zählen, abschließen</li>
+          <li>Kunden, Artikel, Ausgaben, Sicherung per Klick auf dem PC</li></ul>
+    <div class="pop-bilder"><button type="button" class="pop-bild" data-bild="uebersicht">📷 Übersicht ansehen</button><button type="button" class="pop-bild" data-bild="rechnung">📷 Rechnung beim Kunden</button><button type="button" class="pop-bild" data-bild="festgeschrieben">📷 Festgeschriebene Rechnung</button></div>
+  </div>
+  <div class="pop-inhalt">
   <div class="wrap zwei-spalten">
     <div>
       
@@ -244,21 +372,141 @@
       <li><b>Zahlung verfolgen</b><span>Mit Pro: Kontoauszug einlesen, bezahlte Rechnungen werden erkannt, offene erinnert und gemahnt.</span></li>
     </ol>
   </div>
-  </details>
-</section>
-
-<div class="fenster" data-zeige="rechnung"><span class="schild">So kommt sie beim Kunden an: Ihre Rechnung mit QR-Code zum Bezahlen</span></div>
-
-<div class="fenster" data-zeige="festgeschrieben"><span class="schild">Geprüft und festgeschrieben: ZUGFeRD, XML und XRechnung, archiviert mit Prüfsumme</span></div>
-
-<section id="kasse" class="karte-gross klapp-modul">
-  <details class="modul-klapp">
-    <summary><div class="wrap klapp-kopf">
-      <span class="tag-klein c-start">START · KOSTENLOS</span>
-      <h2>Kassenbuch für Bargeld – abends zählen, fertig</h2>
-      <p class="lead">Für Friseur, Bäckerei, Hofladen, Imbiss oder Werkstatt mit Barkasse: Sie tragen einmal am Tag ein, was in der Kasse passiert ist. GaussPilot rechnet die Bareinnahme aus und bereitet alles für Finanzamt und Steuerberatung auf.</p>
-      <span class="mehr-knopf"><span class="zu">Mehr erfahren</span><span class="auf">Weniger anzeigen</span></span>
-    </div></summary>
+  </div>
+</dialog>
+<dialog class="pop pop-modul m-pro" id="steuer" aria-labelledby="steuer-t">
+  <div class="pop-kopf">
+    <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+    <span class="tag-klein c-pro">PRO</span> <span class="pop-preis"><b>99 €</b> im Jahr · 1 Handy inklusive</span>
+    <h2 id="steuer-t">Steuer &amp; ELSTER</h2>
+    <p class="lead">GaussPilot ermittelt aus Ihren Belegen die Werte für die Umsatzsteuer-Voranmeldung – monatlich oder vierteljährlich, Soll- oder Ist-Versteuerung.</p>
+    <ul class="pop-kurz"><li>Kontoauszug einlesen, Zahlungen zuordnen</li><li>Mahnwesen mit Verzugszinsen</li><li>Werte für die Umsatzsteuer-Voranmeldung</li><li>Überweisungen per SEPA-Datei, EÜR-Übersicht</li><li>Verträge &amp; Kündigungsfristen im Blick</li><li>DATEV-Export, Abschlags- und Schlussrechnungen</li><li>Automatische tägliche Sicherung, auch auf NAS, Server oder Cloud</li></ul>
+    <div class="pop-bilder"><button type="button" class="pop-bild" data-bild="steuer">📷 Steuer-Abschluss ansehen</button></div>
+  </div>
+  <div class="pop-inhalt">
+  <div class="wrap">
+    
+    
+    <ul class="liste">
+      <li>Kennzahlen der Umsatzsteuer-Voranmeldung als PDF und CSV</li>
+      <li>Regelbesteuerung, Kleinunternehmer, Reverse Charge, innergemeinschaftliche Lieferung</li>
+      <li>Ausgabenbuch und Auswertung mit Einnahmen, Ausgaben und Ergebnis</li>
+      <li>EÜR-Übersicht fürs Jahr, gegliedert wie die Anlage EÜR – als PDF und CSV für die Steuerberatung</li>
+      <li>Dauerfristverlängerung und Fälligkeiten im Blick</li>
+      <li>DATEV-Buchungsstapel für die Steuerberatung</li>
+      <li>In Vorbereitung: direkte Übermittlung an ELSTER – wird freigeschaltet, sobald die Zulassung vorliegt</li>
+    </ul>
+    <p class="hinweis">GaussPilot ist eine rechnerische Hilfe und ersetzt keine Steuerberatung. Bitte stimmen Sie den Einsatz vorab mit Ihrer Steuerberatung ab.</p>
+  </div>
+  </div>
+</dialog>
+<dialog class="pop pop-modul m-team" id="app" aria-labelledby="app-t">
+  <div class="pop-kopf">
+    <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+    <span class="tag-klein c-team">TEAM</span> <span class="pop-preis"><b>29 €</b> je weiteres Gerät im Jahr</span>
+    <h2 id="app-t">Die Handy-App für Ihre Leute</h2>
+    <p class="lead">Ihre Mitarbeiter erfassen auf der Baustelle, im Lager oder beim Kunden – auch ohne Netz. Im Firmen-WLAN gleicht die App verschlüsselt mit dem Büro-PC ab, von unterwegs über einen Fernzugang: kostenlos per FRITZ!Box-VPN (WireGuard) oder bequemer per Tailscale. Es ist eine App – sie findet den Weg selbst. <a href="technik.html#unterwegs">Mehr zum Fernzugang</a></p>
+    <ul class="pop-kurz"><li>Stundenzettel mit Stempeluhr</li><li>Material, Spesen, Aufmaß – auch offline</li><li>Angebote unterwegs schreiben und senden</li><li>Zugriffsstufen vom Azubi bis zum Admin</li></ul>
+    
+  </div>
+  <div class="pop-inhalt">
+  <div class="wrap">
+    
+    
+    <div class="handys">
+      <figure><img src="bilder/app-start.webp" width="390" height="844" alt="Handy-App: Startseite mit Stundenzettel, Angebot, Stunden, Material, Spesen, Aufmaß, Lager und Verleih" loading="lazy"><figcaption>Alles erfassen</figcaption></figure>
+      <figure><img src="bilder/app-zeit.webp" width="390" height="844" alt="Handy-App: Stundenzettel mit Kommen und Gehen" loading="lazy"><figcaption>Stundenzettel</figcaption></figure>
+      <figure><img src="bilder/app-lager.webp" width="390" height="844" alt="Handy-App: Lager scannen und buchen" loading="lazy"><figcaption>Lager scannen</figcaption></figure>
+      <figure><img src="bilder/app-verleih.webp" width="390" height="844" alt="Handy-App: Verleih – Gerät scannen, ausgeben und zurücknehmen" loading="lazy"><figcaption>Mietgeräte ausgeben</figcaption></figure>
+    </div>
+    <ul class="liste">
+      <li>Stunden, Material, Spesen mit Belegfoto, Aufmaß und Notizen</li>
+      <li>Kommen, Pause, Gehen stempeln, Woche einreichen, Freigabe am PC</li>
+      <li>Mit Projekte &amp; Planung: eigene Einsätze aus der Plantafel sehen, Projekt beim Stempeln vorgewählt, Urlaub beantragen</li>
+      <li>Angebote anlegen, als PDF teilen oder über die Firmen-E-Mail senden</li>
+      <li>Am PC mit einem Klick in Rechnung oder Angebot übernehmen</li>
+      <li>Zugriffsstufen: Admin, Geselle, Mitarbeiter, Lager, Azubi – Rechte auch einzeln</li>
+      <li><b>Eingebauter QR- und Barcode-Scanner:</b> Lager buchen und Mietgeräte ausgeben mit der Handy-Kamera – kein Scanner-Gerät nötig (mit den Modulen Lager und Verleih)</li>
+      <li><b>Erste Tests auf Android erfolgreich</b> (Xiaomi 14T Pro, Xiaomi 15T, Huawei P20 Pro) – iPhone (iOS) folgt. Die App aktualisiert sich selbst.</li>
+    </ul>
+  </div>
+  </div>
+</dialog>
+<dialog class="pop pop-modul m-lager" id="lager" aria-labelledby="lager-t">
+  <div class="pop-kopf">
+    <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+    <span class="tag-klein c-lager">LAGER</span> <span class="pop-preis"><b>99 €</b> im Jahr · 1 Handy inklusive</span>
+    <h2 id="lager-t">Wissen, was wo liegt</h2>
+    <p class="lead">Material im Regal, im Transporter oder auf der Baustelle, Geräte mit Seriennummer und Garantie – der Bestand ergibt sich aus jeder Buchung und ist jederzeit nachvollziehbar.</p>
+    <ul class="pop-kurz"><li>Lagerorte, Regale, Transporter, Baustellen</li><li>Etiketten selbst drucken – das Handy ist der Scanner</li><li>Lieferscheine, Bestellungen, Inventur</li><li>Material vom Scan bis zur Rechnung</li></ul>
+    <div class="pop-bilder"><button type="button" class="pop-bild" data-bild="lager">📷 Bestand ansehen</button><button type="button" class="pop-bild" data-bild="lager-auswertung">📷 Lager-Auswertung</button><button type="button" class="pop-bild" data-bild="fertigung">📷 Fertigung</button></div>
+  </div>
+  <div class="pop-inhalt">
+  <div class="wrap">
+    
+    
+    <div class="raster">
+      <div class="kachel"><div class="ic">🗄️</div><h3>Lagerorte &amp; Fahrzeuge</h3><p>Lager, Regal, Fach, Transporter, Mitarbeiter und Baustellen – beliebig verschachtelt, mit Farben für die Etiketten.</p></div>
+      <div class="kachel"><div class="ic">🏷️</div><h3>Etiketten &amp; Scanner</h3><p>QR- und Barcode-Etiketten selbst drucken. Gebucht wird mit der Handy-Kamera – oder mit einem vorhandenen Handscanner.</p></div>
+      <div class="kachel"><div class="ic">🧾</div><h3>Lager trifft Rechnung</h3><p>Was auf der Rechnung steht, geht beim Festschreiben vom Lager ab. Ohne doppeltes Abtippen, ohne doppelte Buchung.</p></div>
+      <div class="kachel"><div class="ic">🚚</div><h3>Lieferscheine</h3><p>Ohne Preise ausliefern, Ware zurücknehmen, mehrere Lieferscheine in eine Sammelrechnung.</p></div>
+      <div class="kachel"><div class="ic">🛒</div><h3>Bestellen &amp; Wareneingang</h3><p>Was fehlt, mit einem Klick beim Lieferanten bestellen. Die Eingangs-E-Rechnung bucht den Wareneingang gleich mit.</p></div>
+      <div class="kachel"><div class="ic">📊</div><h3>Inventur &amp; Auswertung</h3><p>Inventurliste zum Stichtag, Lagerwert im Verlauf, Ladenhüter, Schwund und was bald knapp wird.</p></div>
+    </div>
+    <p class="lead klein"><b>Neu: Fertigung.</b> Aus Lagerteilen ein Produkt bauen – mit Stückliste und Fertigungsauftrag. Fertig melden bucht die Teile aus und das Produkt ein, die Herstellkosten rechnet GaussPilot mit.</p>
+    <div class="scanbox">
+      <div class="scan-kopf">
+        <div class="scan-ic">📷</div>
+        <div>
+          <h3>Ihr Handy ist der Scanner – kein teures Extra-Gerät</h3>
+          <p>Die Handy-App liest mit der Kamera <b>QR-Codes, Strichcodes (Code 128) und Hersteller-Barcodes (<span style="white-space:nowrap">EAN-13</span>)</b> – auch offline im Keller oder auf der Baustelle. Kein Spezial-Scanner, keine teure Hardware, kein Rätseln, ob das Gerät zum Programm passt.</p>
+        </div>
+      </div>
+      <div class="scan-raster">
+        <div><h4>🏷️ Etiketten selbst erstellen</h4><p>Für jeden Artikel, jedes Gerät und jeden Lagerort: QR-Code, Code 128 oder EAN-13 in genormten Formaten – auf Wunsch mit Ihrem Logo im QR-Code und der Farbe des Lagerorts.</p></div>
+        <div><h4>🖨️ Drucken mit dem, was da ist</h4><p>A4-Etikettenbögen im normalen Bürodrucker (z. B. Zweckform, Avery) oder Rollen für Etikettendrucker (z. B. Brother, Dymo, Zebra) – fertig eingestellt.</p></div>
+        <div><h4>🔌 Handscanner? Geht auch</h4><p>Wer schon einen USB- oder Bluetooth-Scanner hat, scannt am PC direkt in Lager, Angebot oder Rechnung – der Artikel kommt mit Preis als Position dazu.</p></div>
+      </div>
+    </div>
+  </div>
+  </div>
+</dialog>
+<dialog class="pop pop-modul m-verleih" id="verleih" aria-labelledby="verleih-t">
+  <div class="pop-kopf">
+    <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+    <span class="tag-klein c-verleih">VERLEIH</span> <span class="pop-preis"><b>129 €</b> im Jahr · 1 Handy inklusive</span>
+    <h2 id="verleih-t">Geräte vermieten – und im Blick behalten</h2>
+    <p class="lead">Für Werkzeugverleih, Gerüstbau, Event- und Maschinenvermietung: vom Kalender bis zur Mietrechnung in einem Ablauf. Reparaturen, Wartungen und wiederkehrende Prüfungen gleich mit.</p>
+    <ul class="pop-kurz"><li>Kalender ohne Doppelbuchungen</li><li>Ausgabe und Rücknahme per Scan – am PC oder mit dem Handy</li><li>Technik-Sets mit Zubehör und Packliste</li><li>Mietvertrag, Kaution, Mietrechnung</li><li>Reparaturen und Prüftermine (z.&nbsp;B. DGUV V3)</li></ul>
+    <div class="pop-bilder"><button type="button" class="pop-bild" data-bild="verleih">📷 Verleih-Kalender ansehen</button></div>
+  </div>
+  <div class="pop-inhalt">
+  <div class="wrap zwei-spalten">
+    <div>
+      
+      
+      <p class="lead klein"><b>Technik-Sets:</b> Kamera, Objektiv, 2× Akku und Tasche als ein Set – nur das Set anhaken, alles wird reserviert und auf Verfügbarkeit geprüft, auf Wunsch mit eigenem Set-Preis.</p>
+      <p class="lead klein">Läuft auch ohne Lager und ohne Pro – die Geräteverwaltung ist dabei.</p>
+    </div>
+    <ol class="schritte">
+      <li><b>Reservieren</b><span>Im Kalender über vier Wochen – Doppelbuchungen sind ausgeschlossen, defekte Geräte gesperrt.</span></li>
+      <li><b>Ausgeben</b><span>Gerät oder ganzes Set scannen – am PC oder mit dem Handy –, Zustand und Kaution festhalten. Mietvertrag mit Übergabeprotokoll und Packliste zum Abhaken als PDF.</span></li>
+      <li><b>Zurücknehmen</b><span>Zustand prüfen, Zubehör zählen – fehlende Teile werden angezeigt. Auch Teilrückgaben: Was zurück ist, ist sofort wieder frei. Auf Wunsch entsteht gleich ein Reparatur-Auftrag.</span></li>
+      <li><b>Abrechnen</b><span>Der günstigste Preis aus Tagen und Wochen wird automatisch ermittelt, als E-Rechnung wie gewohnt.</span></li>
+    </ol>
+  </div>
+  </div>
+</dialog>
+<dialog class="pop pop-modul m-kasse" id="kasse" aria-labelledby="kasse-t">
+  <div class="pop-kopf">
+    <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+    <span class="tag-klein c-start">START · KOSTENLOS</span> <span class="pop-preis"><b>49 €</b> im Jahr · 1 Handy inklusive</span>
+    <h2 id="kasse-t">Kassenbuch für Bargeld – abends zählen, fertig</h2>
+    <p class="lead">Für Friseur, Bäckerei, Hofladen, Imbiss oder Werkstatt mit Barkasse: Sie tragen einmal am Tag ein, was in der Kasse passiert ist. GaussPilot rechnet die Bareinnahme aus und bereitet alles für Finanzamt und Steuerberatung auf.</p>
+    <ul class="pop-kurz"><li>Ausgaben und Entnahmen mit Belegfoto</li><li>Abends zählen und den Tag abschließen – am Handy</li><li>Verfahrensdokumentation auf Knopfdruck</li><li>Prüfer-Paket und Hilfe für die Kassennachschau</li></ul>
+    <div class="pop-bilder"><button type="button" class="pop-bild" data-bild="kassenbuch">📷 Kassenbuch ansehen</button><button type="button" class="pop-bild" data-bild="kassenbericht">📷 Kassenbericht</button></div>
+  </div>
+  <div class="pop-inhalt">
   <div class="wrap zwei-spalten">
     <div>
       
@@ -290,285 +538,219 @@
     <p class="hinweis">Das Kassenbuch am PC bleibt kostenlos. Die Verfahrensdokumentation ist eine Vorlage – stimmen Sie sie mit Ihrer Steuerberatung ab. Eine Registrierkasse mit TSE ist für später geplant, sobald das neue Kassengesetz feststeht.</p>
   </div>
   <div class="wrap"><p class="hinweis">GaussPilot ist keine Registrierkasse: kein Verkauf, kein Bon, keine TSE. Das Kassenbuch ist Teil Ihrer Buchhaltung. Wer eine elektronische Kasse nutzt, braucht dafür weiterhin eine zertifizierte Kasse – GaussPilot übernimmt deren Tageswerte.</p></div>
-  </details>
-</section>
-
-<div class="fenster" data-zeige="kassenbuch"><span class="schild">Das Kassenbuch: Bestand, Monatsumsatz und jeder Tag mit fortlaufender Nummer</span></div>
-
-<div class="fenster" data-zeige="kassenbericht"><span class="schild">Der Kassenbericht: zählen, abschließen – Bareinnahme und Endbestand rechnet GaussPilot</span></div>
-
-<section id="app" class="karte-gross klapp-modul">
-  <details class="modul-klapp">
-    <summary><div class="wrap klapp-kopf">
-      <span class="tag-klein c-team">TEAM</span>
-      <h2>Die Handy-App für Ihre Leute</h2>
-      <p class="lead">Ihre Mitarbeiter erfassen auf der Baustelle, im Lager oder beim Kunden – auch ohne Netz. Im Firmen-WLAN gleicht die App verschlüsselt mit dem Büro-PC ab, von unterwegs über einen Fernzugang: kostenlos per FRITZ!Box-VPN (WireGuard) oder bequemer per Tailscale. Es ist eine App – sie findet den Weg selbst. <a href="technik.html#unterwegs">Mehr zum Fernzugang</a></p>
-      <span class="mehr-knopf"><span class="zu">Mehr erfahren</span><span class="auf">Weniger anzeigen</span></span>
-    </div></summary>
-  <div class="wrap">
-    
-    
-    <div class="handys">
-      <figure><img src="bilder/app-start.webp" width="390" height="844" alt="Handy-App: Startseite mit Stundenzettel, Angebot, Stunden, Material, Spesen, Aufmaß, Lager und Verleih" loading="lazy"><figcaption>Alles erfassen</figcaption></figure>
-      <figure><img src="bilder/app-zeit.webp" width="390" height="844" alt="Handy-App: Stundenzettel mit Kommen und Gehen" loading="lazy"><figcaption>Stundenzettel</figcaption></figure>
-      <figure><img src="bilder/app-lager.webp" width="390" height="844" alt="Handy-App: Lager scannen und buchen" loading="lazy"><figcaption>Lager scannen</figcaption></figure>
-      <figure><img src="bilder/app-verleih.webp" width="390" height="844" alt="Handy-App: Verleih – Gerät scannen, ausgeben und zurücknehmen" loading="lazy"><figcaption>Mietgeräte ausgeben</figcaption></figure>
-    </div>
-    <ul class="liste">
-      <li>Stunden, Material, Spesen mit Belegfoto, Aufmaß und Notizen</li>
-      <li>Kommen, Pause, Gehen stempeln, Woche einreichen, Freigabe am PC</li>
-      <li>Angebote anlegen, als PDF teilen oder über die Firmen-E-Mail senden</li>
-      <li>Am PC mit einem Klick in Rechnung oder Angebot übernehmen</li>
-      <li>Zugriffsstufen: Admin, Geselle, Mitarbeiter, Lager, Azubi – Rechte auch einzeln</li>
-      <li><b>Eingebauter QR- und Barcode-Scanner:</b> Lager buchen und Mietgeräte ausgeben mit der Handy-Kamera – kein Scanner-Gerät nötig (mit den Modulen Lager und Verleih)</li>
-      <li><b>Erste Tests auf Android erfolgreich</b> (Xiaomi 14T Pro, Xiaomi 15T, Huawei P20 Pro) – iPhone (iOS) folgt. Die App aktualisiert sich selbst.</li>
-    </ul>
   </div>
-  </details>
-</section>
-
-<div class="luecke"></div>
-
-<section id="lager" class="karte-gross klapp-modul">
-  <details class="modul-klapp">
-    <summary><div class="wrap klapp-kopf">
-      <span class="tag-klein c-lager">LAGER</span>
-      <h2>Wissen, was wo liegt</h2>
-      <p class="lead">Material im Regal, im Transporter oder auf der Baustelle, Geräte mit Seriennummer und Garantie – der Bestand ergibt sich aus jeder Buchung und ist jederzeit nachvollziehbar.</p>
-      <span class="mehr-knopf"><span class="zu">Mehr erfahren</span><span class="auf">Weniger anzeigen</span></span>
-    </div></summary>
+</dialog>
+<dialog class="pop pop-modul m-projekte" id="projekte" aria-labelledby="projekte-t">
+  <div class="pop-kopf">
+    <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+    <span class="tag-klein c-projekte">PROJEKTE</span> <span class="tag-klein c-projekte">NEU</span> <span class="pop-preis"><b>99 €</b> im Jahr · 1 Handy inklusive</span>
+    <h2 id="projekte-t">Baustellen im Griff – und wissen, ob es sich gelohnt hat</h2>
+    <p class="lead">Alles zu einem Auftrag an einem Ort: Angebot, Abschläge, Rechnungen, Stunden, Material, Kosten, Fotos und Bautagebuch. Dazu die Plantafel – wer arbeitet wann wo.</p>
+    <ul class="pop-kurz"><li>Baustellen-Akte mit Belegen, Stunden, Material und Fotos</li><li>Nachkalkulation: Hat sich der Auftrag gelohnt?</li><li>Plantafel für die Woche – Einsätze auf dem Handy</li><li>Personal, Urlaub und Überstunden</li><li>Kalkulation im Angebot, § 35a auf Rechnungen</li></ul>
+    <div class="pop-bilder"><button type="button" class="pop-bild" data-bild="projekt">📷 Projektakte ansehen</button><button type="button" class="pop-bild" data-bild="plantafel">📷 Plantafel</button><button type="button" class="pop-bild" data-bild="kalkulation">📷 Kalkulation im Angebot</button><button type="button" class="pop-bild" data-bild="personal">📷 Personal &amp; Urlaub</button></div>
+  </div>
+  <div class="pop-inhalt">
   <div class="wrap">
-    
-    
     <div class="raster">
-      <div class="kachel"><div class="ic">🗄️</div><h3>Lagerorte &amp; Fahrzeuge</h3><p>Lager, Regal, Fach, Transporter, Mitarbeiter und Baustellen – beliebig verschachtelt, mit Farben für die Etiketten.</p></div>
-      <div class="kachel"><div class="ic">🏷️</div><h3>Etiketten &amp; Scanner</h3><p>QR- und Barcode-Etiketten selbst drucken. Gebucht wird mit der Handy-Kamera – oder mit einem vorhandenen Handscanner.</p></div>
-      <div class="kachel"><div class="ic">🧾</div><h3>Lager trifft Rechnung</h3><p>Was auf der Rechnung steht, geht beim Festschreiben vom Lager ab. Ohne doppeltes Abtippen, ohne doppelte Buchung.</p></div>
-      <div class="kachel"><div class="ic">🚚</div><h3>Lieferscheine</h3><p>Ohne Preise ausliefern, Ware zurücknehmen, mehrere Lieferscheine in eine Sammelrechnung.</p></div>
-      <div class="kachel"><div class="ic">🛒</div><h3>Bestellen &amp; Wareneingang</h3><p>Was fehlt, mit einem Klick beim Lieferanten bestellen. Die Eingangs-E-Rechnung bucht den Wareneingang gleich mit.</p></div>
-      <div class="kachel"><div class="ic">📊</div><h3>Inventur &amp; Auswertung</h3><p>Inventurliste zum Stichtag, Lagerwert im Verlauf, Ladenhüter, Schwund und was bald knapp wird.</p></div>
+      <div class="kachel"><div class="ic">📁</div><h3>Projektakte</h3><p>Aus dem Angebot mit einem Klick angelegt. Rechnung, Abschläge und Schlussrechnung gehören automatisch dazu – Stunden aus dem Stundenzettel, Fotos aus der Handy-App ebenso.</p></div>
+      <div class="kachel"><div class="ic">📈</div><h3>Nachkalkulation</h3><p>Soll aus dem Angebot gegen Ist: Lohnkosten, Material zum Einkaufspreis, Fremdleistungen und Erlös. Der Balken wird gelb ab 80 % und rot über 100 % des Auftragswerts.</p></div>
+      <div class="kachel"><div class="ic">🗓️</div><h3>Plantafel</h3><p>Die Woche auf einen Blick: Einsätze anlegen, mit der Maus verschieben oder kopieren. Urlaub, Krankheit und Feiertage stehen mit drin, Doppelplanungen werden angezeigt.</p></div>
+      <div class="kachel"><div class="ic">👷</div><h3>Personal &amp; Urlaub</h3><p>Urlaubskonto, Abwesenheiten und Überstunden aus dem Stundenzettel. Urlaubsanträge kommen vom Handy, Sie genehmigen am PC.</p></div>
+      <div class="kachel"><div class="ic">🧮</div><h3>Kalkulation im Angebot</h3><p>Je Position Zeit, Stundensatz, Material und Zuschlag – GaussPilot rechnet den Preis und zeigt den erwarteten Rohertrag. Der Kunde sieht nur den Preis.</p></div>
+      <div class="kachel"><div class="ic">🏠</div><h3>§ 35a auf der Rechnung</h3><p>Bei Privatkunden weist GaussPilot die enthaltenen Arbeitskosten automatisch aus – Ihre Kunden können einen Teil davon von der Steuer absetzen.</p></div>
     </div>
-    <div class="scanbox">
-      <div class="scan-kopf">
-        <div class="scan-ic">📷</div>
-        <div>
-          <h3>Ihr Handy ist der Scanner – kein teures Extra-Gerät</h3>
-          <p>Die Handy-App liest mit der Kamera <b>QR-Codes, Strichcodes (Code 128) und Hersteller-Barcodes (<span style="white-space:nowrap">EAN-13</span>)</b> – auch offline im Keller oder auf der Baustelle. Kein Spezial-Scanner, keine teure Hardware, kein Rätseln, ob das Gerät zum Programm passt.</p>
-        </div>
-      </div>
-      <div class="scan-raster">
-        <div><h4>🏷️ Etiketten selbst erstellen</h4><p>Für jeden Artikel, jedes Gerät und jeden Lagerort: QR-Code, Code 128 oder EAN-13 in genormten Formaten – auf Wunsch mit Ihrem Logo im QR-Code und der Farbe des Lagerorts.</p></div>
-        <div><h4>🖨️ Drucken mit dem, was da ist</h4><p>A4-Etikettenbögen im normalen Bürodrucker (z. B. Zweckform, Avery) oder Rollen für Etikettendrucker (z. B. Brother, Dymo, Zebra) – fertig eingestellt.</p></div>
-        <div><h4>🔌 Handscanner? Geht auch</h4><p>Wer schon einen USB- oder Bluetooth-Scanner hat, scannt am PC direkt in Lager, Angebot oder Rechnung – der Artikel kommt mit Preis als Position dazu.</p></div>
-      </div>
-    </div>
+    <p class="hinweis">Keine Lohnabrechnung: Personal &amp; Urlaub zählt Stunden und Urlaubstage – die Lohnabrechnung bleibt bei Ihrer Steuerberatung oder Ihrem Lohnprogramm.</p>
   </div>
-  </details>
-</section>
-
-<div class="fenster" data-zeige="lager"><span class="schild">Der Bestand: Artikel, Lagerorte, Geräte und Lagerwert auf einen Blick</span></div>
-
-<div class="fenster" data-zeige="lager-auswertung"><span class="schild">Die Lager-Auswertung: Lagerwert, Ladenhüter, Schwund und was bald knapp wird</span></div>
-
-<section id="verleih" class="karte-gross klapp-modul">
-  <details class="modul-klapp">
-    <summary><div class="wrap klapp-kopf">
-      <span class="tag-klein c-verleih">VERLEIH</span>
-      <h2>Geräte vermieten – und im Blick behalten</h2>
-      <p class="lead">Für Werkzeugverleih, Gerüstbau, Event- und Maschinenvermietung: vom Kalender bis zur Mietrechnung in einem Ablauf. Reparaturen, Wartungen und wiederkehrende Prüfungen gleich mit.</p>
-      <span class="mehr-knopf"><span class="zu">Mehr erfahren</span><span class="auf">Weniger anzeigen</span></span>
-    </div></summary>
-  <div class="wrap zwei-spalten">
-    <div>
-      
-      
-      <p class="lead klein"><b>Technik-Sets:</b> Kamera, Objektiv, 2× Akku und Tasche als ein Set – nur das Set anhaken, alles wird reserviert und auf Verfügbarkeit geprüft, auf Wunsch mit eigenem Set-Preis.</p>
-      <p class="lead klein">Läuft auch ohne Lager und ohne Pro – die Geräteverwaltung ist dabei.</p>
-    </div>
-    <ol class="schritte">
-      <li><b>Reservieren</b><span>Im Kalender über vier Wochen – Doppelbuchungen sind ausgeschlossen, defekte Geräte gesperrt.</span></li>
-      <li><b>Ausgeben</b><span>Gerät oder ganzes Set scannen – am PC oder mit dem Handy –, Zustand und Kaution festhalten. Mietvertrag mit Übergabeprotokoll und Packliste zum Abhaken als PDF.</span></li>
-      <li><b>Zurücknehmen</b><span>Zustand prüfen, Zubehör zählen – fehlende Teile werden angezeigt. Auch Teilrückgaben: Was zurück ist, ist sofort wieder frei. Auf Wunsch entsteht gleich ein Reparatur-Auftrag.</span></li>
-      <li><b>Abrechnen</b><span>Der günstigste Preis aus Tagen und Wochen wird automatisch ermittelt, als E-Rechnung wie gewohnt.</span></li>
-    </ol>
   </div>
-  </details>
-</section>
-
-<div class="fenster" data-zeige="verleih"><span class="schild">Der Verleih-Kalender: welches Gerät wann reserviert oder beim Kunden ist</span></div>
-
-<section id="steuer" class="karte-gross klapp-modul">
-  <details class="modul-klapp">
-    <summary><div class="wrap klapp-kopf">
-      <span class="tag-klein c-pro">PRO</span>
-      <h2>Steuer &amp; ELSTER</h2>
-      <p class="lead">GaussPilot ermittelt aus Ihren Belegen die Werte für die Umsatzsteuer-Voranmeldung – monatlich oder vierteljährlich, Soll- oder Ist-Versteuerung.</p>
-      <span class="mehr-knopf"><span class="zu">Mehr erfahren</span><span class="auf">Weniger anzeigen</span></span>
-    </div></summary>
-  <div class="wrap">
-    
-    
-    <ul class="liste">
-      <li>Kennzahlen der Umsatzsteuer-Voranmeldung als PDF und CSV</li>
-      <li>Regelbesteuerung, Kleinunternehmer, Reverse Charge, innergemeinschaftliche Lieferung</li>
-      <li>Ausgabenbuch und Auswertung mit Einnahmen, Ausgaben und Ergebnis</li>
-      <li>EÜR-Übersicht fürs Jahr, gegliedert wie die Anlage EÜR – als PDF und CSV für die Steuerberatung</li>
-      <li>Dauerfristverlängerung und Fälligkeiten im Blick</li>
-      <li>DATEV-Buchungsstapel für die Steuerberatung</li>
-      <li>In Vorbereitung: direkte Übermittlung an ELSTER – wird freigeschaltet, sobald die Zulassung vorliegt</li>
-    </ul>
-    <p class="hinweis">GaussPilot ist eine rechnerische Hilfe und ersetzt keine Steuerberatung. Bitte stimmen Sie den Einsatz vorab mit Ihrer Steuerberatung ab.</p>
+</dialog>
+<dialog class="pop pop-modul m-komplett" id="ineinander" aria-labelledby="ineinander-t">
+  <div class="pop-kopf">
+    <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+    <span class="tag-klein c-komplett">KOMPLETT</span> <span class="pop-preis"><b>299 €</b> im Jahr statt 475 € · 5 Handys inklusive</span>
+    <h2 id="ineinander-t">Alles greift ineinander</h2>
+    <p class="lead">Pro, Lager, Verleih &amp; Service, Kasse sowie Projekte &amp; Planung – Rechnung, Kasse, Lager, Verleih und Projekte wissen voneinander.</p>
   </div>
-  </details>
-</section>
-
-<div class="fenster" data-zeige="steuer"><span class="schild">Der Steuer-Abschluss: Kennzahlen 81, 66, 83 – fertig für Mein ELSTER</span></div>
-
-<section id="ineinander" class="karte-gross">
-  <div class="wrap">
-    <span class="tag-klein c-pro">KOMPLETT</span>
-    <h2>Alles greift ineinander</h2>
-    <p class="lead">Rechnung, Kasse, Lager und Verleih wissen voneinander – nichts wird doppelt gezählt oder vergessen.</p>
+  <div class="pop-inhalt"><div class="wrap">
     <ul class="liste">
       <li><b>Kaution bar oder per Überweisung:</b> steht auf dem Kundenkonto als „hinterlegt“ und zählt nie als Umsatz – und lässt sich mit der Mietrechnung verrechnen.</li>
       <li><b>Rechnung bar kassiert?</b> Ein Klick, und sie steht im Kassenbuch.</li>
       <li><b>Ersatzteile für Reparaturen</b> kommen direkt aus dem Lager.</li>
       <li><b>Barverkauf über die Theke</b> bucht das Lager ab, <b>bar eingekauftes Material</b> geht gleich ins Lager.</li>
+      <li><b>Material zur Baustelle</b> aus dem Lager gebucht zählt im Projekt mit – zum Einkaufspreis, Rückgaben werden abgezogen.</li>
+      <li><b>Stunden, Spesen und Fotos vom Handy</b> landen im richtigen Projekt, Folgerechnungen erben es automatisch.</li>
     </ul>
-  </div>
-</section>
-
-<div class="luecke"></div>
-
-<section id="besonderes" class="karte-gross">
-  <div class="wrap">
-    <h2>Was GaussPilot besonders macht</h2>
-    <p class="lead">Dinge, die Sie bei vielen Programmen vergeblich suchen. Zum Aufklappen:</p>
-    <div class="klapp">
-      <details open><summary>🏠 Ihre Daten bleiben bei Ihnen</summary><p>GaussPilot läuft auf Ihrem eigenen PC unter Windows oder Linux – ohne Cloud und ohne Internetzwang. Anmeldung mit 2-Faktor, verschlüsselte Zugangsdaten, Sicherung per Klick – mit Pro automatisch.</p></details>
-      <details><summary>📱 Eine Handy-App, die ohne Netz funktioniert</summary><p>Erfassen, scannen, Angebote schreiben – komplett offline. Abgeglichen wird verschlüsselt im Firmen-WLAN oder von unterwegs – ganz ohne Portfreigabe, mit einer einzigen App. Für unterwegs gibt es zwei Wege: <b>FRITZ!Box-VPN (WireGuard) ist kostenlos</b>, <b>Tailscale ist die bequemere Variante</b>, kann bei betrieblicher Nutzung aber zusätzliche Kosten verursachen. Den Fernzugang stellen Sie selbst bereit – GaussPilot ist die Software und arbeitet auch ohne Netz.</p></details>
-      <details><summary>🖥️ Können mehrere Büro-PCs gleichzeitig arbeiten?</summary><p><b>Ideal für Betriebe mit einem Büro-PC als Zentrale und beliebig vielen Mitarbeitern per Handy-App</b> – auf der Baustelle, im Lager oder beim Kunden, auch ohne Netz. Auf dem Büro-PC laufen GaussPilot und Ihre Daten. Mehrere Büro-PCs gleichzeitig am selben Datenbestand gehen derzeit nicht.</p></details>
-      <details><summary>🛟 Was passiert, wenn es GaussPilot nicht mehr gibt?</summary><p>Ihre Daten liegen bei Ihnen auf dem PC – nicht bei uns. Das kostenlose Grundprogramm läuft ohne Laufzeit und ohne Internet einfach weiter. Alles, was Sie in Pro und den Modulen erfasst haben, bleibt ansehbar und lässt sich exportieren: DATEV-Export für die Steuerberatung, Listen als CSV, Rechnungen als E-Rechnung (PDF und XML). Ihre festgeschriebenen Rechnungen liegen außerdem jederzeit als PDF und XML in Ihrem Steuerordner. Sie können also jederzeit mit Ihren Daten weiterziehen.</p><p><b>Unser Versprechen:</b> Sollte GaussPilot eingestellt werden, erhalten alle Kunden mit gültiger Lizenz einen Schlüssel ohne Laufzeit – Pro und Module laufen dann dauerhaft weiter.</p></details>
-      <details><summary>🚨 Schutz vor Rechnungsbetrug</summary><p>Ändert ein Lieferant plötzlich seine Bankverbindung, warnt GaussPilot – auf der Übersicht, beim Prüfen der E-Rechnung und vor dem Überweisen. Das ist ein typischer Trick bei gefälschten Rechnungen. Bestätigen Sie die neue IBAN erst nach einem Rückruf beim Lieferanten unter der Ihnen bekannten Nummer. Die Warnung gibt es auch in der kostenlosen Version.</p></details>
-      <details><summary>💶 Kassenbuch schon in der kostenlosen Version</summary><p>Offene Ladenkasse oder Registrierkasse: Abends zählen, Tag abschließen – fortlaufend nummeriert und unveränderbar, mit Kassenbericht als PDF und Zählprotokoll. Bar bezahlte Rechnungen werden automatisch als bezahlt gebucht.</p></details>
-      <details><summary>📷 Das Handy ist der Barcode-Scanner</summary><p>QR-Codes, Code 128 und EAN-13 liest die Handy-App mit der Kamera – auch offline. Die passenden Etiketten erstellt GaussPilot selbst, gedruckt wird auf A4-Bögen oder dem Etikettendrucker. Teure Scanner-Hardware brauchen Sie nicht; ein vorhandener Handscanner funktioniert am PC trotzdem.</p></details>
-      <details><summary>🛡️ Fehlerhafte E-Rechnungen können gar nicht erst raus</summary><p>Geprüft wird gegen das XML-Schema, die offiziellen EN-16931-Regeln (CEN), die XRechnung-Regeln (KoSIT) und die Pflichtangaben nach § 14 UStG. Eingehende E-Rechnungen prüft und zeigt GaussPilot ebenfalls lesbar an.</p></details>
-      <details><summary>🔄 Wechsel von einem anderen Programm – auch mitten im Jahr</summary><p>Kunden und Artikel aus CSV oder Excel übernehmen, zum Beispiel aus lexoffice, sevdesk, WISO MeinBüro oder DATEV. Rechnungs- und Kundennummern zählen nahtlos weiter.</p></details>
-      <details><summary>💾 PC kaputt? Daten schnell zurück</summary><p>In der kostenlosen Version sichern Sie per Klick auf Ihrem PC und kopieren die Sicherung selbst auf einen USB-Stick oder eine Festplatte – das Handbuch zeigt, welcher Ordner es ist. Denken Sie daran: Rechnungen müssen 8–10 Jahre aufbewahrt werden. Nur mit Pro sichert GaussPilot automatisch jeden Tag – zusätzlich auf externe Platte, NAS, Server oder in die Cloud, auf Wunsch verschlüsselt. Auf einem neuen PC spielt ein Assistent alles in einem Schritt zurück. Und ob Ihre Sicherung im Notfall funktioniert, prüfen Sie mit einem Klick: „Neueste Sicherung jetzt prüfen“ öffnet sie zur Probe, ohne etwas zu ändern – GaussPilot erinnert alle 90 Tage daran.</p></details>
-      <details><summary>🧪 Testumgebung zum gefahrlosen Ausprobieren</summary><p>Ein zweites GaussPilot mit Beispieldaten – alle Module freigeschaltet, auch die Handy-App lässt sich ausprobieren. Mit einem Klick zurücksetzen, Ihre echten Daten bleiben unberührt.</p></details>
-      <details><summary>📑 GoBD-Grundlagen eingebaut</summary><p>Lückenlose Nummern erst beim Festschreiben, festgeschriebene Rechnungen gesperrt und mit Prüfsumme archiviert, Storno nur per Gutschrift, jede Aktion im Protokoll – auch Lagerbuchungen werden nur per Gegenbuchung korrigiert.</p></details>
-      <details><summary>🤖 KI-Assistent mit der KI Ihrer Wahl</summary><p>Hilfe bei der Bedienung und beim Formulieren – mit Claude, OpenAI, Mistral, Gemini oder lokal mit Ollama. Der Assistent liest nur; welche Daten er sehen darf, schalten Sie einzeln frei.</p></details>
-    </div>
-  </div>
-</section>
-
-<div class="luecke"></div>
-
-<section id="lizenz" class="karte-gross">
-  <div class="wrap">
-    <span class="tag-klein c-pro">LIZENZ</span>
-    <h2>So funktioniert die Lizenz</h2>
-    <p class="lead"><b>Start ist kostenlos und läuft ohne Laufzeit.</b> Pro und die Module erhalten Sie als <b>Lizenz mit Laufzeit</b> – solange sie läuft, sind alle Programm-Updates dabei. Und was auch passiert: Ihre Daten bleiben immer bei Ihnen.</p>
-    <ol class="laufzeit">
+    <p><a class="knopf" href="#lizenz">Zu den Preisen</a></p>
+  </div></div>
+</dialog>
+<dialog class="pop pop-klein" id="wechsel" aria-labelledby="wechsel-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🔄</div><h3 id="wechsel-t">Wechsel von lexoffice, sevdesk oder WISO</h3>
+  <p>Wechseln geht auch mitten im Jahr: Kunden und Artikel aus CSV oder Excel übernehmen – zum Beispiel aus lexoffice, sevdesk, WISO MeinBüro oder DATEV. Rechnungs- und Kundennummern zählen nahtlos weiter.</p>
+</dialog>
+<dialog class="pop pop-klein" id="nicht-gedacht" aria-labelledby="nicht-gedacht-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🚧</div><h3 id="nicht-gedacht-t">Wofür GaussPilot (noch) nicht gedacht ist</h3>
+  <div class="nicht-gedacht innen"><ul><li>kein Shop-Betrieb und kein Versand (keine Shop-Anbindung, keine Versandetiketten)</li><li>keine Bilanz</li><li>keine Lohnabrechnung</li><li>keine Registrierkasse mit TSE (geplant, sobald das neue Kassengesetz feststeht)</li><li>kein Mac</li><li>nicht mehrere Büro-PCs gleichzeitig – Ihre Mitarbeiter arbeiten über die Handy-App, auch unterwegs</li></ul></div>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-1" aria-labelledby="besonders-1-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🏠</div><h3 id="besonders-1-t">Ihre Daten bleiben bei Ihnen</h3>
+  <p>GaussPilot läuft auf Ihrem eigenen PC unter Windows oder Linux – ohne Cloud und ohne Internetzwang. Anmeldung mit 2-Faktor, verschlüsselte Zugangsdaten, Sicherung per Klick – mit Pro automatisch.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-2" aria-labelledby="besonders-2-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">📱</div><h3 id="besonders-2-t">Eine Handy-App, die ohne Netz funktioniert</h3>
+  <p>Erfassen, scannen, Angebote schreiben – komplett offline. Abgeglichen wird verschlüsselt im Firmen-WLAN oder von unterwegs – ganz ohne Portfreigabe, mit einer einzigen App. Für unterwegs gibt es zwei Wege: <b>FRITZ!Box-VPN (WireGuard) ist kostenlos</b>, <b>Tailscale ist die bequemere Variante</b>, kann bei betrieblicher Nutzung aber zusätzliche Kosten verursachen. Den Fernzugang stellen Sie selbst bereit – GaussPilot ist die Software und arbeitet auch ohne Netz.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-3" aria-labelledby="besonders-3-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🖥️</div><h3 id="besonders-3-t">Können mehrere Büro-PCs gleichzeitig arbeiten?</h3>
+  <p><b>Ideal für Betriebe mit einem Büro-PC als Zentrale und beliebig vielen Mitarbeitern per Handy-App</b> – auf der Baustelle, im Lager oder beim Kunden, auch ohne Netz. Auf dem Büro-PC laufen GaussPilot und Ihre Daten. Mehrere Büro-PCs gleichzeitig am selben Datenbestand gehen derzeit nicht.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-4" aria-labelledby="besonders-4-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🛟</div><h3 id="besonders-4-t">Was passiert, wenn es GaussPilot nicht mehr gibt?</h3>
+  <p>Ihre Daten liegen bei Ihnen auf dem PC – nicht bei uns. Das kostenlose Grundprogramm läuft ohne Laufzeit und ohne Internet einfach weiter. Alles, was Sie in Pro und den Modulen erfasst haben, bleibt ansehbar und lässt sich exportieren: DATEV-Export für die Steuerberatung, Listen als CSV, Rechnungen als E-Rechnung (PDF und XML). Ihre festgeschriebenen Rechnungen liegen außerdem jederzeit als PDF und XML in Ihrem Steuerordner. Sie können also jederzeit mit Ihren Daten weiterziehen.</p><p><b>Unser Versprechen:</b> Sollte GaussPilot eingestellt werden, erhalten alle Kunden mit gültiger Lizenz einen Schlüssel ohne Laufzeit – Pro und Module laufen dann dauerhaft weiter.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-5" aria-labelledby="besonders-5-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🚨</div><h3 id="besonders-5-t">Schutz vor Rechnungsbetrug</h3>
+  <p>Ändert ein Lieferant plötzlich seine Bankverbindung, warnt GaussPilot – auf der Übersicht, beim Prüfen der E-Rechnung und vor dem Überweisen. Das ist ein typischer Trick bei gefälschten Rechnungen. Bestätigen Sie die neue IBAN erst nach einem Rückruf beim Lieferanten unter der Ihnen bekannten Nummer. Die Warnung gibt es auch in der kostenlosen Version.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-6" aria-labelledby="besonders-6-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">💶</div><h3 id="besonders-6-t">Kassenbuch schon in der kostenlosen Version</h3>
+  <p>Offene Ladenkasse oder Registrierkasse: Abends zählen, Tag abschließen – fortlaufend nummeriert und unveränderbar, mit Kassenbericht als PDF und Zählprotokoll. Bar bezahlte Rechnungen werden automatisch als bezahlt gebucht.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-7" aria-labelledby="besonders-7-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">📷</div><h3 id="besonders-7-t">Das Handy ist der Barcode-Scanner</h3>
+  <p>QR-Codes, Code 128 und EAN-13 liest die Handy-App mit der Kamera – auch offline. Die passenden Etiketten erstellt GaussPilot selbst, gedruckt wird auf A4-Bögen oder dem Etikettendrucker. Teure Scanner-Hardware brauchen Sie nicht; ein vorhandener Handscanner funktioniert am PC trotzdem.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-8" aria-labelledby="besonders-8-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🛡️</div><h3 id="besonders-8-t">Fehlerhafte E-Rechnungen können gar nicht erst raus</h3>
+  <p>Geprüft wird gegen das XML-Schema, die offiziellen EN-16931-Regeln (CEN), die XRechnung-Regeln (KoSIT) und die Pflichtangaben nach § 14 UStG. Eingehende E-Rechnungen prüft und zeigt GaussPilot ebenfalls lesbar an.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-10" aria-labelledby="besonders-10-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">💾</div><h3 id="besonders-10-t">PC kaputt? Daten schnell zurück</h3>
+  <p>In der kostenlosen Version sichern Sie per Klick auf Ihrem PC und kopieren die Sicherung selbst auf einen USB-Stick oder eine Festplatte – das Handbuch zeigt, welcher Ordner es ist. Denken Sie daran: Rechnungen müssen 8–10 Jahre aufbewahrt werden. Nur mit Pro sichert GaussPilot automatisch jeden Tag – zusätzlich auf externe Platte, NAS, Server oder in die Cloud, auf Wunsch verschlüsselt. Auf einem neuen PC spielt ein Assistent alles in einem Schritt zurück. Und ob Ihre Sicherung im Notfall funktioniert, prüfen Sie mit einem Klick: „Neueste Sicherung jetzt prüfen“ öffnet sie zur Probe, ohne etwas zu ändern – GaussPilot erinnert alle 90 Tage daran.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-11" aria-labelledby="besonders-11-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🧪</div><h3 id="besonders-11-t">Testumgebung zum gefahrlosen Ausprobieren</h3>
+  <p>Ein zweites GaussPilot mit Beispieldaten – alle Module freigeschaltet, auch die Handy-App lässt sich ausprobieren. Mit einem Klick zurücksetzen, Ihre echten Daten bleiben unberührt.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-12" aria-labelledby="besonders-12-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">📑</div><h3 id="besonders-12-t">GoBD-Grundlagen eingebaut</h3>
+  <p>Lückenlose Nummern erst beim Festschreiben, festgeschriebene Rechnungen gesperrt und mit Prüfsumme archiviert, Storno nur per Gutschrift, jede Aktion im Protokoll – auch Lagerbuchungen werden nur per Gegenbuchung korrigiert.</p>
+</dialog>
+<dialog class="pop pop-klein" id="besonders-13" aria-labelledby="besonders-13-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🤖</div><h3 id="besonders-13-t">KI-Assistent mit der KI Ihrer Wahl</h3>
+  <p>Hilfe bei der Bedienung und beim Formulieren – mit Claude, OpenAI, Mistral, Gemini oder lokal mit Ollama. Der Assistent liest nur; welche Daten er sehen darf, schalten Sie einzeln frei.</p>
+</dialog>
+<dialog class="pop pop-klein" id="support-1" aria-labelledby="support-1-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">✉️</div><h3 id="support-1-t">E-Mail-Support</h3>
+  <p>Schreiben Sie uns Ihre Frage. Sie bekommen zeitnah eine Antwort – mindestens mit dem nächsten Schritt, wie es weitergeht. Schwerwiegende Probleme haben Vorrang.</p>
+</dialog>
+<dialog class="pop pop-klein" id="support-2" aria-labelledby="support-2-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🖥️</div><h3 id="support-2-t">Hilfe aus der Ferne</h3>
+  <p>Bei der Einrichtung oder bei einem Problem schauen wir nach Terminabsprache per <b>RustDesk</b> mit auf Ihren Bildschirm. Sie starten die Sitzung selbst und können sie jederzeit beenden.</p>
+</dialog>
+<dialog class="pop pop-klein" id="support-3" aria-labelledby="support-3-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">📍</div><h3 id="support-3-t">Vor Ort in Brandenburg</h3>
+  <p>Im Umkreis kommen wir nach Absprache auch persönlich vorbei.</p>
+</dialog>
+<dialog class="pop pop-klein" id="support-4" aria-labelledby="support-4-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🤖</div><h3 id="support-4-t">KI-Assistent im Programm</h3>
+  <p>Fragen zur Bedienung rund um die Uhr: mit Ihrer eigenen KI (z. B. Claude, ChatGPT, Gemini; Kosten beim KI-Anbieter) oder kostenlos und ganz lokal auf Ihrem PC mit Ollama. Der Assistent liest nur mit, ändert nichts, und Sie entscheiden, welche Daten er sehen darf. Bei einem Fehler erklärt er auch den Fehlercode.</p>
+</dialog>
+<dialog class="pop pop-klein" id="support-5" aria-labelledby="support-5-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🧾</div><h3 id="support-5-t">Support-Bericht mit einem Klick</h3>
+  <p>Bei einem Fehler zeigt GaussPilot einen Fehlercode. Unter <b>System → Support-Bericht</b> stellt das Programm die technischen Angaben zusammen – ohne Kundendaten, Beträge oder Passwörter. Sie sehen alles vorher und schicken den Bericht per E-Mail oder als Datei.</p>
+</dialog>
+<dialog class="pop pop-klein" id="support-6" aria-labelledby="support-6-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">📘</div><h3 id="support-6-t">Selbst nachlesen</h3>
+  <p>Fast alles ist im <a href="handbuch.html">Handbuch</a> Schritt für Schritt erklärt. Fragen und Erfahrungen anderer Betriebe finden Sie im <a href="https://github.com/hack-guru/gausspilot/discussions">Austausch</a>.</p>
+</dialog>
+<dialog class="pop pop-klein" id="support-7" aria-labelledby="support-7-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🔒</div><h3 id="support-7-t">Ihre Sicherheit</h3>
+  <p><b>Wir rufen nie unaufgefordert an.</b> Fernhilfe gibt es nur, wenn Sie sich bei uns melden und darum bitten. Geben Sie niemals jemandem Zugriff, der sich ungefragt als „GaussPilot-Support“ meldet.</p>
+</dialog>
+<dialog class="pop pop-klein" id="support-8" aria-labelledby="support-8-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">✦</div><h3 id="support-8-t">Für Tester</h3>
+  <p>In der Testphase haben Testbetriebe den direkten Draht: Fragen, Fehler und Wünsche werden bevorzugt bearbeitet.</p>
+</dialog>
+<dialog class="pop pop-klein" id="lizenz-laufzeit" aria-labelledby="lizenz-laufzeit-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">⏳</div><h3 id="lizenz-laufzeit-t">So funktioniert die Lizenz</h3>
+  <ol class="laufzeit pop-lauf">
       <li><b>Während der Laufzeit</b><span>Alles, was Sie gebucht haben, ist freigeschaltet – inklusive aller Updates.</span></li>
       <li><b>30 Tage vorher</b><span>GaussPilot erinnert Sie rechtzeitig an das Ende der Laufzeit.</span></li>
       <li><b>14 Tage Kulanz</b><span>Nach dem Ablauf läuft zwei Wochen lang noch alles wie gewohnt weiter.</span></li>
       <li><b>Danach</b><span>Das kostenlose Grundprogramm läuft weiter. Pro und Module bleiben zum Ansehen und Exportieren – Ihre Daten bleiben vollständig erhalten.</span></li>
-    </ol>
-    <p class="lead klein"><b>Verlängern:</b> Sie erhalten einen neuen Lizenzschlüssel – danach ist sofort wieder alles freigeschaltet, ohne Datenverlust. <a href="lizenzinfo.html">Alles zur Lizenz im Überblick →</a></p>
-    <p class="lead klein"><b>Unser Versprechen:</b> Sollte GaussPilot eingestellt werden, erhalten alle Kunden mit gültiger Lizenz einen Schlüssel ohne Laufzeit – Pro und Module laufen dann dauerhaft weiter.</p>
-    <h3 class="preise-titel">Preise</h3>
-    <table class="lz-tabelle preise">
-<thead><tr><th>Paket</th><th>Preis je Jahr</th><th>Was enthalten ist</th></tr></thead>
-<tbody>
-<tr><td><b>Start</b></td><td><b>0 €</b> · ohne Laufzeit</td><td>Angebote, Rechnungen, E-Rechnung mit Prüfung, Kassenbuch, Sicherung per Klick</td></tr>
-<tr><td><b>Pro</b></td><td><b>99 €</b></td><td>Bank &amp; Zahlungen, Überweisungen (SEPA), Mahnwesen, Steuer-Abschluss, EÜR, Verträge &amp; Fristen, DATEV, automatische Sicherung · <b>1 Handy inklusive</b></td></tr>
-<tr><td><b>Lager</b></td><td><b>99 €</b></td><td>Lager mit Scanner, Etiketten, Inventur, Lieferscheine · <b>1 Handy inklusive</b></td></tr>
-<tr><td><b>Verleih &amp; Service</b></td><td><b>129 €</b></td><td>Verleih mit Kalender, Sets, Reparatur und Prüftermine · <b>1 Handy inklusive</b></td></tr>
-<tr><td><b>Kasse</b><br><small>neu</small></td><td><b>49 €</b></td><td>Kassenbuch mit dem Handy, Verfahrensdokumentation, Prüfer-Paket, Kassennachschau · <b>1 Handy inklusive</b></td></tr>
-<tr class="komplett"><td><b>Komplett</b><br><small>Pro + Lager + Verleih + Kasse</small></td><td><b>259 €</b><br><small>statt 376 €</small></td><td>Alles zusammen · <b>4 Handys inklusive</b></td></tr>
-<tr><td><b>Weiteres Handy</b></td><td><b>29 €</b> je Gerät</td><td>Handy-App für weitere Mitarbeiter</td></tr>
+    </ol><p class="pop-p"><b>Verlängern:</b> Sie erhalten einen neuen Lizenzschlüssel – danach ist sofort wieder alles freigeschaltet, ohne Datenverlust. <a href="lizenzinfo.html">Alles zur Lizenz im Überblick →</a></p>
+</dialog>
+<dialog class="pop pop-klein" id="lizenz-versprechen" aria-labelledby="lizenz-versprechen-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🛟</div><h3 id="lizenz-versprechen-t">Unser Versprechen</h3>
+  <p>Sollte GaussPilot eingestellt werden, erhalten alle Kunden mit gültiger Lizenz einen Schlüssel ohne Laufzeit – Pro und Module laufen dann dauerhaft weiter. Ihre Daten liegen ohnehin bei Ihnen.</p>
+</dialog>
+<dialog class="pop pop-klein" id="dl-windows" aria-labelledby="dl-windows-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🪟</div><h3 id="dl-windows-t">GaussPilot für Windows</h3>
+  <p>Das Setup starten und den Schritten folgen – alles Nötige ist dabei, kein Internet und keine weiteren Programme nötig. Ihre Daten liegen danach in <code>Dokumente&#92;GaussPilot</code>.</p><p class="dl-status"><b>Während der Testphase</b> erhalten Sie den Download auf Anfrage – mit Beispieldaten und allen Modulen zum Ausprobieren.</p><p><a class="knopf" href="#kontakt">Testversion anfragen</a></p>
+</dialog>
+<dialog class="pop pop-klein" id="dl-linux" aria-labelledby="dl-linux-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">🐧</div><h3 id="dl-linux-t">GaussPilot für Linux</h3>
+  <p>Archiv entpacken und <code>./installieren.sh</code> ausführen – ohne sudo und ohne Internet. Läuft auf Distributionen ab glibc 2.28 (z.&nbsp;B. Ubuntu 20.04+, Debian 10+, Mint 20+).</p><p class="dl-status"><b>Während der Testphase</b> erhalten Sie den Download auf Anfrage.</p><p><a class="knopf" href="#kontakt">Testversion anfragen</a> <a class="knopf zwei" href="linux.html">Linux-Anleitung</a></p>
+</dialog>
+<dialog class="pop pop-klein" id="dl-system" aria-labelledby="dl-system-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">💻</div><h3 id="dl-system-t">Systemanforderungen</h3>
+  <table class="lz-tabelle sys"><tbody>
+<tr><th>Betriebssystem</th><td>Windows 10 oder 11 (64 Bit) oder Linux (64 Bit, z.&nbsp;B. Ubuntu 20.04+, Debian 10+, Mint 20+)</td></tr>
+<tr><th>Prozessor</th><td>64 Bit, 2 Kerne (empfohlen 4)</td></tr>
+<tr><th>Arbeitsspeicher</th><td>4 GB (empfohlen 8 GB) – GaussPilot selbst braucht nur rund 70–80 MB</td></tr>
+<tr><th>Speicherplatz</th><td>ca. 300 MB fürs Programm, dazu Ihre Daten und Sicherungen</td></tr>
+<tr><th>Browser</th><td>aktueller Edge, Chrome oder Firefox – GaussPilot läuft darin, aber auf Ihrem PC</td></tr>
+<tr><th>Handy-App</th><td>Android mit Chrome (getestet) – iPhone folgt</td></tr>
+<tr><th>Internet</th><td>nur für Updates, Lizenz, E-Mail-Versand und KI-Assistent – gearbeitet wird offline</td></tr>
 </tbody></table>
-<p class="preis-info"><b>Einführungspreise</b> je Jahr – Endpreise, gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung). Keine automatische Verlängerung, kein Abo-Zwang – Sie verlängern nur, wenn Sie möchten. Mehrjahresrabatt: ab 3 Jahren Laufzeit 10 %, ab 5 Jahren 15 %.</p>
-    <p class="hinweis">Während der Testphase gibt es für die ersten 20 Testbetriebe ein besonderes Dankeschön – <button type="button" class="link-knopf" data-oeffne="testinfo">mehr zur Testphase</button>.</p>
-  </div>
-</section>
-
-<section id="support" class="karte-gross">
-  <div class="wrap">
-    <div class="support-kopf">
-      <div>
-        <span class="tag-klein c-team">SUPPORT</span>
-        <h2>Persönlicher Support – kein Ticketsystem</h2>
-        <p class="lead">Bei GaussPilot schreiben Sie nicht in eine anonyme Warteschlange, sondern direkt an den Menschen, der das Programm baut.</p>
-      </div>
-      <figure class="portrait"><img src="bilder/pierre-zwanziger.webp" width="281" height="403" alt="Pierre Zwanziger" loading="lazy"><figcaption><b>Pierre Zwanziger</b>entwickelt GaussPilot und beantwortet Ihre Fragen</figcaption></figure>
-    </div>
-    <div class="support-raster">
-      <div><h3>✉️ E-Mail-Support</h3><p>Schreiben Sie uns Ihre Frage. Sie bekommen zeitnah eine Antwort – mindestens mit dem nächsten Schritt, wie es weitergeht. Schwerwiegende Probleme haben Vorrang.</p></div>
-      <div><h3>🖥️ Hilfe aus der Ferne</h3><p>Bei der Einrichtung oder bei einem Problem schauen wir nach Terminabsprache per <b>RustDesk</b> mit auf Ihren Bildschirm. Sie starten die Sitzung selbst und können sie jederzeit beenden.</p></div>
-      <div><h3>📍 Vor Ort in Brandenburg</h3><p>Im Umkreis kommen wir nach Absprache auch persönlich vorbei.</p></div>
-      <div><h3>🤖 KI-Assistent im Programm</h3><p>Fragen zur Bedienung rund um die Uhr: mit Ihrer eigenen KI (z. B. Claude, ChatGPT, Gemini; Kosten beim KI-Anbieter) oder kostenlos und ganz lokal auf Ihrem PC mit Ollama. Der Assistent liest nur mit, ändert nichts, und Sie entscheiden, welche Daten er sehen darf. Bei einem Fehler erklärt er auch den Fehlercode.</p></div>
-      <div><h3>🧾 Support-Bericht mit einem Klick</h3><p>Bei einem Fehler zeigt GaussPilot einen Fehlercode. Unter <b>System → Support-Bericht</b> stellt das Programm die technischen Angaben zusammen – ohne Kundendaten, Beträge oder Passwörter. Sie sehen alles vorher und schicken den Bericht per E-Mail oder als Datei.</p></div>
-      <div><h3>📘 Selbst nachlesen</h3><p>Fast alles ist im <a href="handbuch.html">Handbuch</a> Schritt für Schritt erklärt. Fragen und Erfahrungen anderer Betriebe finden Sie im <a href="https://github.com/hack-guru/gausspilot/discussions">Austausch</a>.</p></div>
-      <div><h3>🔒 Ihre Sicherheit</h3><p><b>Wir rufen nie unaufgefordert an.</b> Fernhilfe gibt es nur, wenn Sie sich bei uns melden und darum bitten. Geben Sie niemals jemandem Zugriff, der sich ungefragt als „GaussPilot-Support“ meldet.</p></div>
-      <div class="support-tester"><h3>✦ Für Tester</h3><p>In der Testphase haben Testbetriebe den direkten Draht: Fragen, Fehler und Wünsche werden bevorzugt bearbeitet.</p></div>
-    </div>
-    <p class="hinweis">Für Ihre eigene Technik – Server, Netzwerk, Router oder Firewall – ist Ihr IT-Betreuer der richtige Ansprechpartner. Hinweise, was GaussPilot dafür braucht, geben wir gern. <button type="button" class="link-knopf mail-zeigen" data-m="ed.tolipssuag@ofni">E-Mail-Adresse anzeigen</button></p>
-  </div>
-</section>
-
-<section id="hilfe" class="karte-gross">
-  <div class="wrap">
-    <h2>Handbuch &amp; Erfahrungen</h2>
-    <p class="lead">Alles zum Nachlesen – und ein Ort, an dem Betriebe ihre Erfahrungen mit GaussPilot teilen.</p>
-    <div class="raster">
-      <a class="kachel link" href="handbuch.html"><div class="ic">📘</div><h3>Handbuch &amp; FAQ</h3><p>Installation unter Windows und Linux, Rechnung, Handy-App, Lager und Verleih Schritt für Schritt. Online lesen oder als PDF.</p><p class="mehr">Handbuch öffnen →</p></a>
-      <a class="kachel link" href="https://github.com/hack-guru/gausspilot/discussions"><div class="ic">💬</div><h3>Erfahrungen &amp; Fragen</h3><p>Passt GaussPilot zu meinem Betrieb? Wie läuft es bei anderen? Fragen zur Einrichtung. Lesen geht ohne Anmeldung – Fragen gern auch einfach per E-Mail.</p><p class="mehr">Zum Austausch →</p></a>
-    </div>
-  </div>
-</section>
-
-<div class="luecke"></div>
-
-<section id="kontakt" class="karte-gross dunkel">
-  <div class="wrap">
-    <h2>Neugierig geworden?</h2>
-    <p class="lead">Sie möchten GaussPilot ausprobieren oder haben Fragen? Schreiben Sie uns – Sie bekommen eine Testversion mit Beispieldaten – alle Module und die Handy-App zum Ausprobieren.</p>
-    <p class="lead" style="font-size:16px;margin-top:-4px">Läuft unter Windows 10/11 und Linux · <a href="technik.html" style="color:#d4a24c">Technik &amp; Systemvoraussetzungen</a> · <a href="linux.html" style="color:#d4a24c">Installation unter Linux</a></p>
-    <form class="anfrage" id="anfrage" data-m="ed.tolipssuag@ofni">
-      <h3>In 2 Minuten zur Testversion</h3>
-      <label>Ihr Name und Betrieb<input name="name" required autocomplete="organization" placeholder="z. B. Malerbetrieb Muster, Anna Muster"></label>
-      <fieldset><legend>Betriebssystem im Büro</legend><label class="wahl"><input type="radio" name="os" value="Windows" checked> Windows</label><label class="wahl"><input type="radio" name="os" value="Linux"> Linux</label></fieldset>
-      <fieldset><legend>Was interessiert Sie besonders?</legend><label class="wahl"><input type="checkbox" name="int" value="E-Rechnung / Kassenbuch"> E-Rechnung / Kassenbuch</label><label class="wahl"><input type="checkbox" name="int" value="Lager & Scannen"> Lager &amp; Scannen</label><label class="wahl"><input type="checkbox" name="int" value="Verleih & Service"> Verleih &amp; Service</label><label class="wahl"><input type="checkbox" name="int" value="Handy-App für Mitarbeiter"> Handy-App für Mitarbeiter</label></fieldset>
-      <label class="wahl tester"><input type="checkbox" name="tester" id="als-tester"> Ich möchte Testbetrieb werden (2–4 Wochen testen und Rückmeldung geben)</label>
-      <label>Ihre Nachricht (freiwillig)<textarea name="text" rows="3" placeholder="z. B. Gewerk, Anzahl Mitarbeiter, Fragen …"></textarea></label>
-      <button type="submit" class="knopf">Testversion per E-Mail anfragen</button>
-      <p class="anfrage-info">Öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht – Sie prüfen sie und senden selbst. Über diese Webseite wird nichts übertragen. Kein E-Mail-Programm? <button type="button" class="link-knopf mail-zeigen" data-m="ed.tolipssuag@ofni">E-Mail-Adresse anzeigen</button></p>
-    </form>
-    <noscript><p class="lead" style="margin-top:12px">info [at] gausspilot [Punkt] de</p></noscript>
-  </div>
-  <footer><div class="wrap">
-    <span>© 2026 Pierre Zwanziger · GaussPilot – das Betriebsleitwerk</span>
-    <span><a href="handbuch.html">Handbuch</a><a href="https://github.com/hack-guru/gausspilot/discussions">Austausch</a><a href="#support">Support</a><a href="lizenzinfo.html">Lizenz</a><a href="technik.html">Technik</a><a href="linux.html">Linux</a><a href="impressum.html">Impressum</a><a href="impressum.html#barrierefreiheit">Barrierefreiheit</a><a href="datenschutz.html">Datenschutz</a></span>
-  </div></footer>
-</section>
-
-</main>
+<p class="pop-p">Kein Mac. <a href="technik.html">Alle technischen Details →</a></p>
+</dialog>
+<dialog class="pop pop-klein" id="dl-app" aria-labelledby="dl-app-t">
+  <button type="button" class="pop-zu" aria-label="Schließen">×</button>
+  <div class="pop-klein-ic">📱</div><h3 id="dl-app-t">Handy-App</h3>
+  <p>Die Handy-App kommt direkt von Ihrem GaussPilot – kein App-Store, kein Konto. Im Firmen-WLAN scannt der Mitarbeiter den QR-Code aus GaussPilot, die Einrichtung führt in drei Schritten durch. Die App aktualisiert sich danach selbst.</p><p>Getestet auf Android – iPhone folgt. Von unterwegs braucht die App einen Fernzugang: <a href="technik.html#unterwegs">FRITZ!Box-VPN oder Tailscale</a>.</p>
+</dialog>
     <dialog class="testinfo" id="testinfo" aria-labelledby="testinfo-titel">
       <button type="button" class="ti-zu" id="test-zu" aria-label="Schließen">×</button>
       <span class="ti-marke">✦ Testphase</span>
       <h3 id="testinfo-titel">Die Testphase hat begonnen</h3>
-      <p>Mit <b>Version 0.25.0</b> startet die Testphase von GaussPilot. Aktuell ist <b>0.30.0</b>. Wir suchen Betriebe, die GaussPilot im Alltag ausprobieren und uns sagen, was gut läuft und was fehlt.</p>
+      <p>Mit <b>Version 0.25.0</b> startet die Testphase von GaussPilot. Aktuell ist <b>0.31.0</b>. Wir suchen Betriebe, die GaussPilot im Alltag ausprobieren und uns sagen, was gut läuft und was fehlt.</p>
       <div class="ti-dank">
         <b>Ihr Dankeschön: 3 Jahre Komplettpaket kostenlos</b>
-        <p>Die <b>ersten 20 Betriebe</b>, die GaussPilot 2–4 Wochen testen und uns eine Rückmeldung geben, erhalten <b>Pro und alle Module</b> (Team, Lager, Verleih &amp; Service) für 3 Jahre kostenlos.</p>
+        <p>Die <b>ersten 20 Betriebe</b>, die GaussPilot 2–4 Wochen testen und uns eine Rückmeldung geben, erhalten <b>Pro und alle Module</b> (Team, Lager, Verleih &amp; Service, Kasse, Projekte &amp; Planung) für 3 Jahre kostenlos.</p>
         <a class="knopf" href="#kontakt" data-tester>Als Tester melden</a>
         <p class="ti-check"><a href="GaussPilot_Tester-Checkliste.pdf">📋 Die Tester-Checkliste für 2 Wochen (PDF)</a></p>
       </div>
       <p class="ti-hinweis">Zum Ausprobieren gibt es eine eigene Testumgebung mit Beispieldaten – dort kann nichts kaputtgehen. Für den Echtbetrieb gilt in der Testphase: regelmäßig sichern und das alte System 2–3 Wochen mitlaufen lassen. Fehler und Wünsche gern per E-Mail oder im <a href="https://github.com/hack-guru/gausspilot/discussions">Erfahrungsaustausch</a>.</p>
       <h4>Bisheriger Verlauf</h4>
       <ol class="ti-verlauf">
+        <li><span>0.31</span><div>Modul Projekte &amp; Planung: Projektakte mit Nachkalkulation, Plantafel, Personal &amp; Urlaub, Kalkulation im Angebot, § 35a · Fertigung im Lager · Übersicht mit Kacheln</div></li>
         <li><span>0.30</span><div>Paket Kasse, Kaution bar oder per Überweisung ohne Umsatz, Rechnung „bar kassiert“, Lager und Verleih greifen ineinander, neuer Leitspruch</div></li>
         <li><span>0.29</span><div>Support-Bericht mit Fehlercode, je bezahltem Modul ein Handy inklusive, ELSTER-Übermittlung vorbereitet</div></li>
         <li><span>0.28</span><div>Überweisungen per SEPA-Datei, Warnung bei IBAN-Wechsel, EÜR-Übersicht, Verträge &amp; Fristen</div></li>
@@ -680,6 +862,7 @@ d.querySelectorAll('a[href^="#"]').forEach(function(l){l.addEventListener('click
   var bild = d.querySelector('img'), text = d.querySelector('p');
   function auf(src, alt){ bild.src = src; bild.alt = alt || ''; text.textContent = alt || ''; if (d.showModal) d.showModal(); else d.setAttribute('open', ''); }
   function zu(){ if (d.close) d.close(); else d.removeAttribute('open'); }
+  window.gpLupe = auf;
   d.addEventListener('click', function(e){ if (e.target !== bild) zu(); });
   document.querySelectorAll('.fenster').forEach(function(f){
     var b = document.querySelector('.blick img[data-bild="' + f.dataset.zeige + '"]'); if (!b) return;
@@ -717,16 +900,26 @@ d.querySelectorAll('a[href^="#"]').forEach(function(l){l.addEventListener('click
 })();
 </script>
 <script>
-// Modul-Klappboxen: per Link (#kasse usw.) automatisch aufklappen
+// Kacheln mit Popup: Klick öffnet die Erklärung, × / Klick daneben / Esc schließt. Links wie #kasse öffnen das passende Popup.
 (function(){
-  function oeffne(){
-    var id=location.hash.slice(1); if(!id) return;
-    var el=document.getElementById(id); if(!el) return;
-    var d=el.matches('details')?el:(el.querySelector('details.modul-klapp')||el.closest('details'));
-    if(d && !d.open){ d.open=true; setTimeout(function(){ el.scrollIntoView({block:'start'}); },30); }
+  function zu(d){ if(d.close) d.close(); else d.removeAttribute('open'); }
+  function auf(d){ if(!d) return; document.querySelectorAll('dialog.pop[open]').forEach(zu); if(d.showModal) d.showModal(); else d.setAttribute('open',''); var s=d.querySelector('.pop-zu'); if(s) s.focus({preventScroll:true}); }
+  document.querySelectorAll('[data-pop]').forEach(function(k){ k.addEventListener('click',function(){ auf(document.getElementById(k.dataset.pop)); }); });
+  document.querySelectorAll('dialog.pop').forEach(function(d){
+    d.addEventListener('click',function(e){ if(e.target===d) zu(d); });
+    d.querySelectorAll('.pop-zu').forEach(function(b){ b.addEventListener('click',function(){ zu(d); }); });
+    d.querySelectorAll('a[href^="#"]').forEach(function(a){ a.addEventListener('click',function(){ zu(d); }); });
+    d.querySelectorAll('.pop-bild').forEach(function(b){ b.addEventListener('click',function(){ var i=document.querySelector('.blick img[data-bild="'+b.dataset.bild+'"]'); if(i && window.gpLupe) window.gpLupe(i.src,i.alt); }); });
+  });
+  function popZuHash(id, push){
+    var d=id && document.getElementById(id);
+    if(!d || !d.matches('dialog.pop')) return false;
+    var k=document.querySelector('[data-pop="'+id+'"]'); if(k) k.scrollIntoView({block:'center'});
+    setTimeout(function(){ auf(d); }, 60); return true;
   }
-  window.addEventListener('hashchange',oeffne); oeffne();
-  document.querySelectorAll('a[href^="#"]').forEach(function(a){ a.addEventListener('click',function(){ setTimeout(oeffne,0); }); });
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){ a.addEventListener('click',function(e){ if(popZuHash(a.getAttribute('href').slice(1))) e.preventDefault(); }); });
+  window.addEventListener('hashchange',function(){ popZuHash(location.hash.slice(1)); });
+  popZuHash(location.hash.slice(1));
 })();
 </script>
 </body>

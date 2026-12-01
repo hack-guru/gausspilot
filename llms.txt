@@ -2,12 +2,12 @@
 
 Rechnung · Kasse · Lager · Verleih – auf Ihrem PC
 
-> GaussPilot ist ein Programm für kleine Betriebe in Deutschland (Handwerk, Service, Verleih): Angebote und Rechnungen, E-Rechnung (ZUGFeRD und XRechnung, geprüft nach EN 16931), Kassenbuch, Handy-App für Mitarbeiter, Lager und Geräteverleih in einem. Es läuft lokal auf dem eigenen PC (Windows oder Linux), ohne Cloud – die Daten bleiben im Betrieb. Entwickelt von Pierre Zwanziger, Brandenburg. Derzeit in der Testphase.
+> GaussPilot ist ein Programm für kleine Betriebe in Deutschland (Handwerk, Service, Verleih): Angebote und Rechnungen, E-Rechnung (ZUGFeRD und XRechnung, geprüft nach EN 16931), Kassenbuch, Handy-App für Mitarbeiter, Lager, Geräteverleih sowie Projekte mit Plantafel in einem. Es läuft lokal auf dem eigenen PC (Windows oder Linux), ohne Cloud – die Daten bleiben im Betrieb. Entwickelt von Pierre Zwanziger, Brandenburg. Derzeit in der Testphase.
 
 ## Wichtige Seiten
 
 - [Startseite mit allen Modulen](https://gausspilot.de/): Überblick, Zielgruppe („Passt GaussPilot zu mir?“), Support, Lizenz und Preise
-- [Lizenz und Preise](https://gausspilot.de/lizenzinfo.html): kostenlose Start-Version ohne Laufzeit; Pro, Lager, Verleih & Service, Kasse als Jahreslizenz ohne automatische Verlängerung
+- [Lizenz und Preise](https://gausspilot.de/lizenzinfo.html): kostenlose Start-Version ohne Laufzeit; Pro, Lager, Verleih & Service, Kasse, Projekte & Planung als Jahreslizenz ohne automatische Verlängerung
 - [Handbuch](https://gausspilot.de/handbuch.html): vollständige Anleitung (auch als [PDF](https://gausspilot.de/Handbuch_GaussPilot.pdf))
 - [Technik & Systemvoraussetzungen](https://gausspilot.de/technik.html): PC-Anforderungen, Fernzugang für die Handy-App, Sicherheit, Datensicherung, E-Rechnung-Standards
 - [Installation unter Linux](https://gausspilot.de/linux.html)
@@ -17,10 +17,11 @@ Rechnung · Kasse · Lager · Verleih – auf Ihrem PC
 - Start (kostenlos): Angebote, Rechnungen, E-Rechnung mit Prüfung, Kassenbuch, Sicherung per Klick
 - Pro: Bankabgleich, Überweisungen per SEPA-Datei, Mahnwesen, Werte für die Umsatzsteuer-Voranmeldung, EÜR-Übersicht, Verträge & Fristen, DATEV-Export, automatische Sicherung
 - Für alle: Warnung bei IBAN-Wechsel eines Lieferanten (Schutz vor Rechnungsbetrug), Support-Bericht mit Fehlercode
-- Lager: Lagerorte und Fahrzeuge, Etiketten, Scannen mit dem Handy, Inventur, Lieferscheine
+- Lager: Lagerorte und Fahrzeuge, Etiketten, Scannen mit dem Handy, Inventur, Lieferscheine, Fertigung mit Stücklisten
 - Verleih & Service: Mietkalender, Sets mit Zubehör, Mietvertrag, Kaution, Reparatur- und Prüftermine
 - Kasse: Kassenbuch mit dem Handy, Verfahrensdokumentation, Prüfer-Paket, Hilfe für die Kassennachschau (das Kassenbuch am PC ist kostenlos)
-- Preise je Jahr (Einführungspreise): Start 0 €, Pro 99 €, Lager 99 €, Verleih & Service 129 €, Kasse 49 € (je 1 Handy inklusive), Komplett 259 € (4 Handys), weiteres Handy 29 €
+- Projekte & Planung: Projektakte (Baustellen-Akte) mit Nachkalkulation, Plantafel, Personal & Urlaub, Kalkulation im Angebot, Arbeitskosten nach § 35a auf Rechnungen
+- Preise je Jahr (Einführungspreise): Start 0 €, Pro 99 €, Lager 99 €, Verleih & Service 129 €, Kasse 49 €, Projekte & Planung 99 € (je 1 Handy inklusive), Komplett 299 € (5 Handys), weiteres Handy 29 €
 - Handy-App: Stundenzettel, Material, Spesen, Aufmaß, Angebote unterwegs – auch offline
 - Nicht gedacht für: Shop-Betrieb und Versand, Bilanz, Lohnabrechnung, Registrierkasse mit TSE, Mac
 

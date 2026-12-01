@@ -391,12 +391,6 @@ dialog.lupe p{color:#e9edf6;margin:.8em 0 0;text-align:center;font-size:.95rem}
 /* Sprungziele nicht unter der festen Kopfleiste verstecken */
 
 [id]{scroll-margin-top:84px}
-/* Handy: Bildschirmfotos kleiner und ganz zeigen (per Klick vergrößerbar), Fenster kürzer */
-@media (max-width:760px){
-  .blick img{width:auto;max-width:84vw;height:auto;max-height:44vh;object-fit:contain}
-  .blick img.hoch{max-width:70vw;max-height:48vh}
-  .fenster{height:calc(100vh + 320px)}
-}
 /* Unterseiten am Handy: lange Überschriften umbrechen, Tabellen kompakter */
 @media (max-width:600px){
   .text h1{font-size:28px;line-height:1.2;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}

@@ -355,3 +355,19 @@ dialog.lupe p{color:#e9edf6;margin:.8em 0 0;text-align:center;font-size:.95rem}
 .lz-tabelle.preise tr.komplett td{background:#d4a24c1f}
 .preis-info{font-size:14.5px;color:#5b6475;margin:4px 0 14px}
 .modul .preis b{font-size:1.15em}
+
+/* Paket Kasse */
+:root{--m-kasse:#2a8077}
+.c-kasse{--f:#48b0a5}
+.modul.m-kasse{--f:var(--m-kasse)}
+.tag-klein.c-kasse{background:var(--m-kasse)}
+.module{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.module{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.module{grid-template-columns:minmax(0,1fr)}}
+.paket-kasse{margin-top:26px;padding-top:22px;border-top:1px solid rgba(29,52,97,.12)}
+.paket-kasse h3{margin:10px 0 8px;color:#1d3461}
+
+/* Leitspruch + Systemvoraussetzungen */
+.h1-unter{display:block;font-size:.5em;font-weight:600;letter-spacing:.01em;margin-top:.4em;color:#d4a24c}
+.lz-tabelle.system td:first-child{white-space:nowrap}
+@media (max-width:700px){.lz-tabelle.system td:first-child{white-space:normal}}

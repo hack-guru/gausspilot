@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GaussPilot – Rechnung, Lager und Verleih für kleine Betriebe</title>
-<meta name="description" content="Bürosoftware für Handwerk und kleine Betriebe: E-Rechnung kostenlos, dazu Finanzen, Handy-App, Lager und Verleih. Lokal unter Windows und Linux, ohne Cloud.">
+<title>GaussPilot – das Betriebsleitwerk: Rechnung, Kasse, Lager, Verleih</title>
+<meta name="description" content="Das Betriebsleitwerk für Handwerk und kleine Betriebe: E-Rechnung kostenlos, dazu Finanzen, Kasse, Handy-App, Lager und Verleih. Lokal, ohne Cloud.">
 <meta name="theme-color" content="#1d3461">
 <link rel="canonical" href="https://gausspilot.de/">
 <meta name="author" content="Pierre Zwanziger">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gausspilot.de/">
 <meta property="og:locale" content="de_DE">
-<meta property="og:title" content="GaussPilot – Rechnung, Lager und Verleih">
+<meta property="og:title" content="GaussPilot – das Betriebsleitwerk">
 <meta property="og:description" content="Ein Programm für Ihren Betrieb: E-Rechnung kostenlos, dazu Pro, Handy-App, Lager und Verleih &amp; Service.">
 <meta property="og:image" content="https://gausspilot.de/bilder/uebersicht.webp">
 <link rel="stylesheet" href="style.css">
@@ -46,10 +46,13 @@
   {
    "@type": "SoftwareApplication",
    "name": "GaussPilot",
+   "alternateName": "GaussPilot – das Betriebsleitwerk",
    "url": "https://gausspilot.de/",
    "applicationCategory": "BusinessApplication",
-   "operatingSystem": "Windows, Linux",
-   "description": "Rechnung, E-Rechnung (ZUGFeRD, XRechnung), Kassenbuch, Handy-App, Lager und Verleih in einem Programm – läuft lokal auf dem eigenen PC, ohne Cloud.",
+   "operatingSystem": "Windows 10, Windows 11, Linux (64 Bit)",
+   "memoryRequirements": "4 GB",
+   "storageRequirements": "300 MB",
+   "description": "Das Betriebsleitwerk: Rechnung, E-Rechnung (ZUGFeRD, XRechnung), Kasse, Handy-App, Lager und Verleih in einem Programm – läuft lokal auf dem eigenen PC, ohne Cloud.",
    "publisher": {
     "@id": "https://gausspilot.de/#org"
    },
@@ -81,8 +84,14 @@
     },
     {
      "@type": "Offer",
+     "name": "Kasse (1 Jahr)",
+     "price": "49",
+     "priceCurrency": "EUR"
+    },
+    {
+     "@type": "Offer",
      "name": "Komplett (1 Jahr)",
-     "price": "249",
+     "price": "259",
      "priceCurrency": "EUR"
     }
    ]
@@ -145,11 +154,11 @@
 <section class="karte-gross held">
   <div class="wrap">
     <img class="held-bild" src="bilder/uebersicht.webp" width="1600" height="1000" alt="GaussPilot-Übersicht mit Umsatz, offenen Rechnungen und Verleih" fetchpriority="high">
-    <button type="button" class="status status-knopf" id="test-auf" aria-haspopup="dialog">Version 0.29 · Testphase läuft <span aria-hidden="true">›</span></button>
-    <h1>Rechnung, Lager und Verleih – ein Programm für Ihren Betrieb.</h1>
+    <button type="button" class="status status-knopf" id="test-auf" aria-haspopup="dialog">Version 0.30 · Testphase läuft <span aria-hidden="true">›</span></button>
+    <h1>GaussPilot – das Betriebsleitwerk<span class="h1-unter">Rechnung · Kasse · Lager · Verleih – auf Ihrem PC</span></h1>
     <p class="gross">GaussPilot ist die Bürosoftware für das Handwerk und kleine und mittlere Betriebe. Die geprüfte E&#8209;Rechnung ist kostenlos – dazu nehmen Sie nur die Module, die Ihr Betrieb braucht. Alles läuft auf Ihrem eigenen PC, ohne Cloud.</p>
     <div class="chips" aria-label="Module">
-      <a href="#familie" class="chip c-start">Start · kostenlos</a><a href="#rechnung" class="chip c-pro">Pro</a><a href="#app" class="chip c-team">Team</a><a href="#lager" class="chip c-lager">Lager</a><a href="#verleih" class="chip c-verleih">Verleih &amp; Service</a>
+      <a href="#familie" class="chip c-start">Start · kostenlos</a><a href="#rechnung" class="chip c-pro">Pro</a><a href="#app" class="chip c-team">Team</a><a href="#lager" class="chip c-lager">Lager</a><a href="#verleih" class="chip c-verleih">Verleih &amp; Service</a><a href="#kasse" class="chip c-kasse">Kasse</a>
     </div>
     <a class="knopf" href="#kontakt">Testversion anfragen</a><a class="knopf zwei" href="#familie">Module ansehen</a>
     <p class="scroll-hinweis">Weiterscrollen ↓</p>
@@ -184,6 +193,10 @@
         <span class="tag">VERLEIH</span><h3>Verleih &amp; Service</h3><p class="preis"><b>129 €</b> im Jahr · 1 Handy inklusive</p>
         <ul><li>Kalender ohne Doppelbuchungen</li><li>Ausgabe und Rücknahme per Scan – am PC oder mit dem Handy</li><li>Technik-Sets mit Zubehör und Packliste</li><li>Mietvertrag, Kaution, Mietrechnung</li><li>Reparaturen und Prüftermine (z.&nbsp;B. DGUV V3)</li></ul>
       </article>
+      <article class="modul m-kasse">
+        <span class="tag">KASSE</span><h3>Kasse mit dem Handy</h3><p class="preis"><b>49 €</b> im Jahr · 1 Handy inklusive</p>
+        <ul><li>Ausgaben und Entnahmen mit Belegfoto</li><li>Abends zählen und den Tag abschließen – am Handy</li><li>Verfahrensdokumentation auf Knopfdruck</li><li>Prüfer-Paket und Hilfe für die Kassennachschau</li></ul>
+      </article>
     </div>
     <div class="hinweis-blau"><b>Nur Lager? Nur Verleih?</b> Geht auch. Unter „Arbeitsbereiche“ blenden Sie aus, was Sie nicht nutzen – ein reiner Lager- oder Verleihbetrieb sieht nur sein Modul. Ausgeblendetes wird nicht gelöscht.</div>
   </div>
@@ -202,7 +215,7 @@
       <div class="beispiel"><h3>✂️ Friseursalon mit Barkasse</h3><p>Kassenbuch jeden Abend, Rechnungen für Firmenkunden – auch als Kleinunternehmer nach § 19 UStG. Alles in der kostenlosen Version.</p><div class="mini"><span class="c-start">Start</span></div></div>
     </div>
     <div class="hinweis-blau wechsel"><b>🔄 Sie nutzen schon lexoffice, sevdesk oder WISO MeinBüro?</b> Wechseln geht auch mitten im Jahr: Kunden und Artikel aus CSV oder Excel übernehmen – Rechnungs- und Kundennummern zählen nahtlos weiter.</div>
-    <div class="nicht-gedacht"><h3>Wofür GaussPilot (noch) nicht gedacht ist</h3><ul><li>kein Shop-Betrieb und kein Versand (keine Shop-Anbindung, keine Versandetiketten)</li><li>keine Bilanz</li><li>keine Lohnabrechnung</li><li>keine Registrierkasse mit TSE</li><li>kein Mac</li><li>nicht mehrere Büro-PCs gleichzeitig – Ihre Mitarbeiter arbeiten über die Handy-App, auch unterwegs</li></ul></div>
+    <div class="nicht-gedacht"><h3>Wofür GaussPilot (noch) nicht gedacht ist</h3><ul><li>kein Shop-Betrieb und kein Versand (keine Shop-Anbindung, keine Versandetiketten)</li><li>keine Bilanz</li><li>keine Lohnabrechnung</li><li>keine Registrierkasse mit TSE (geplant, sobald das neue Kassengesetz feststeht)</li><li>kein Mac</li><li>nicht mehrere Büro-PCs gleichzeitig – Ihre Mitarbeiter arbeiten über die Handy-App, auch unterwegs</li></ul></div>
     <p class="weiter">Unsicher? Im <a href="https://github.com/hack-guru/gausspilot/discussions">Erfahrungsaustausch</a> erzählen Betriebe, wie sie GaussPilot einsetzen – oder schreiben Sie uns. Der Austausch läuft auf GitHub und ist auf Englisch beschriftet; lesen geht ohne Anmeldung.</p>
   </div>
 </section>
@@ -251,6 +264,18 @@
       <li><b>Tag abschließen</b><span>Fortlaufende Nummer, danach unveränderbar mit Prüfsumme – der Kassenbericht ist fertig.</span></li>
     </ol>
   </div>
+  <div class="wrap paket-kasse">
+    <span class="tag-klein c-kasse">PAKET KASSE · 49 € IM JAHR</span>
+    <h3>Mehr Sicherheit an der Kasse – mit dem Handy und für die Prüfung</h3>
+    <ul class="liste">
+      <li><b>Kassenbuch mit dem Handy:</b> Ausgaben und Entnahmen mit Foto vom Beleg erfassen, abends Scheine und Münzen zählen, Tag abschließen – alles landet im Kassenbuch am PC. Auch ohne Netz.</li>
+      <li><b>Mitarbeiter dürfen erfassen,</b> den Tag abschließen nur der Chef.</li>
+      <li><b>Verfahrensdokumentation auf Knopfdruck:</b> Sie beantworten ein paar Fragen, GaussPilot schreibt den Rest. Jede Änderung wird eine neue Fassung.</li>
+      <li><b>Prüfer-Paket:</b> Kassenbuch, Tagesberichte, Belegfotos und Verfahrensdoku als ZIP mit Prüfsummen – GaussPilot prüft vorher, ob alle Tage unverändert und die Nummern lückenlos sind.</li>
+      <li><b>Hilfe für die Kassennachschau:</b> Bestand laut Kassenbuch und eine Checkliste, wenn das Finanzamt unangemeldet kommt.</li>
+    </ul>
+    <p class="hinweis">Das Kassenbuch am PC bleibt kostenlos. Die Verfahrensdokumentation ist eine Vorlage – stimmen Sie sie mit Ihrer Steuerberatung ab. Eine Registrierkasse mit TSE ist für später geplant, sobald das neue Kassengesetz feststeht.</p>
+  </div>
   <div class="wrap"><p class="hinweis">GaussPilot ist keine Registrierkasse: kein Verkauf, kein Bon, keine TSE. Das Kassenbuch ist Teil Ihrer Buchhaltung. Wer eine elektronische Kasse nutzt, braucht dafür weiterhin eine zertifizierte Kasse – GaussPilot übernimmt deren Tageswerte.</p></div>
 </section>
 
@@ -262,7 +287,7 @@
   <div class="wrap">
     <span class="tag-klein c-team">TEAM</span>
     <h2>Die Handy-App für Ihre Leute</h2>
-    <p class="lead">Ihre Mitarbeiter erfassen auf der Baustelle, im Lager oder beim Kunden – auch ohne Netz. Im Firmen-WLAN gleicht die App verschlüsselt mit dem Büro-PC ab, von unterwegs per VPN über die FRITZ!Box.</p>
+    <p class="lead">Ihre Mitarbeiter erfassen auf der Baustelle, im Lager oder beim Kunden – auch ohne Netz. Im Firmen-WLAN gleicht die App verschlüsselt mit dem Büro-PC ab, von unterwegs über einen Fernzugang: kostenlos per FRITZ!Box-VPN (WireGuard) oder bequemer per Tailscale. Es ist eine App – sie findet den Weg selbst.</p>
     <div class="handys">
       <figure><img src="bilder/app-start.webp" width="390" height="844" alt="Handy-App: Startseite mit Stundenzettel, Angebot, Stunden, Material, Spesen, Aufmaß, Lager und Verleih" loading="lazy"><figcaption>Alles erfassen</figcaption></figure>
       <figure><img src="bilder/app-zeit.webp" width="390" height="844" alt="Handy-App: Stundenzettel mit Kommen und Gehen" loading="lazy"><figcaption>Stundenzettel</figcaption></figure>
@@ -357,13 +382,29 @@
 
 <div class="fenster" data-zeige="steuer"><span class="schild">Der Steuer-Abschluss: Kennzahlen 81, 66, 83 – fertig für Mein ELSTER</span></div>
 
+<section id="ineinander" class="karte-gross">
+  <div class="wrap">
+    <span class="tag-klein c-pro">KOMPLETT</span>
+    <h2>Alles greift ineinander</h2>
+    <p class="lead">Rechnung, Kasse, Lager und Verleih wissen voneinander – nichts wird doppelt gezählt oder vergessen.</p>
+    <ul class="liste">
+      <li><b>Kaution bar oder per Überweisung:</b> steht auf dem Kundenkonto als „hinterlegt“ und zählt nie als Umsatz – und lässt sich mit der Mietrechnung verrechnen.</li>
+      <li><b>Rechnung bar kassiert?</b> Ein Klick, und sie steht im Kassenbuch.</li>
+      <li><b>Ersatzteile für Reparaturen</b> kommen direkt aus dem Lager.</li>
+      <li><b>Barverkauf über die Theke</b> bucht das Lager ab, <b>bar eingekauftes Material</b> geht gleich ins Lager.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="luecke"></div>
+
 <section id="besonderes" class="karte-gross">
   <div class="wrap">
     <h2>Was GaussPilot besonders macht</h2>
     <p class="lead">Dinge, die Sie bei vielen Programmen vergeblich suchen. Zum Aufklappen:</p>
     <div class="klapp">
       <details open><summary>🏠 Ihre Daten bleiben bei Ihnen</summary><p>GaussPilot läuft auf Ihrem eigenen PC unter Windows oder Linux – ohne Cloud und ohne Internetzwang. Anmeldung mit 2-Faktor, verschlüsselte Zugangsdaten, Sicherung per Klick – mit Pro automatisch.</p></details>
-      <details><summary>📱 Eine Handy-App, die ohne Netz funktioniert</summary><p>Erfassen, scannen, Angebote schreiben – komplett offline. Abgeglichen wird verschlüsselt im Firmen-WLAN oder per VPN über die FRITZ!Box, ganz ohne Portfreigabe.</p></details>
+      <details><summary>📱 Eine Handy-App, die ohne Netz funktioniert</summary><p>Erfassen, scannen, Angebote schreiben – komplett offline. Abgeglichen wird verschlüsselt im Firmen-WLAN oder von unterwegs – ganz ohne Portfreigabe, mit einer einzigen App. Für unterwegs gibt es zwei Wege: <b>FRITZ!Box-VPN (WireGuard) ist kostenlos</b>, <b>Tailscale ist die bequemere Variante</b>, kann bei betrieblicher Nutzung aber zusätzliche Kosten verursachen. Den Fernzugang stellen Sie selbst bereit – GaussPilot ist die Software und arbeitet auch ohne Netz.</p></details>
       <details><summary>🖥️ Können mehrere Büro-PCs gleichzeitig arbeiten?</summary><p><b>Ideal für Betriebe mit einem Büro-PC als Zentrale und beliebig vielen Mitarbeitern per Handy-App</b> – auf der Baustelle, im Lager oder beim Kunden, auch ohne Netz. Auf dem Büro-PC laufen GaussPilot und Ihre Daten. Mehrere Büro-PCs gleichzeitig am selben Datenbestand gehen derzeit nicht.</p></details>
       <details><summary>🛟 Was passiert, wenn es GaussPilot nicht mehr gibt?</summary><p>Ihre Daten liegen bei Ihnen auf dem PC – nicht bei uns. Das kostenlose Grundprogramm läuft ohne Laufzeit und ohne Internet einfach weiter. Alles, was Sie in Pro und den Modulen erfasst haben, bleibt ansehbar und lässt sich exportieren: DATEV-Export für die Steuerberatung, Listen als CSV, Rechnungen als E-Rechnung (PDF und XML). Ihre festgeschriebenen Rechnungen liegen außerdem jederzeit als PDF und XML in Ihrem Steuerordner. Sie können also jederzeit mit Ihren Daten weiterziehen.</p><p><b>Unser Versprechen:</b> Sollte GaussPilot eingestellt werden, erhalten alle Kunden mit gültiger Lizenz einen Schlüssel ohne Laufzeit – Pro und Module laufen dann dauerhaft weiter.</p></details>
       <details><summary>🚨 Schutz vor Rechnungsbetrug</summary><p>Ändert ein Lieferant plötzlich seine Bankverbindung, warnt GaussPilot – auf der Übersicht, beim Prüfen der E-Rechnung und vor dem Überweisen. Das ist ein typischer Trick bei gefälschten Rechnungen. Bestätigen Sie die neue IBAN erst nach einem Rückruf beim Lieferanten unter der Ihnen bekannten Nummer. Die Warnung gibt es auch in der kostenlosen Version.</p></details>
@@ -402,7 +443,8 @@
 <tr><td><b>Pro</b></td><td><b>99 €</b></td><td>Bank &amp; Zahlungen, Überweisungen (SEPA), Mahnwesen, Steuer-Abschluss, EÜR, Verträge &amp; Fristen, DATEV, automatische Sicherung · <b>1 Handy inklusive</b></td></tr>
 <tr><td><b>Lager</b></td><td><b>99 €</b></td><td>Lager mit Scanner, Etiketten, Inventur, Lieferscheine · <b>1 Handy inklusive</b></td></tr>
 <tr><td><b>Verleih &amp; Service</b></td><td><b>129 €</b></td><td>Verleih mit Kalender, Sets, Reparatur und Prüftermine · <b>1 Handy inklusive</b></td></tr>
-<tr class="komplett"><td><b>Komplett</b><br><small>Pro + Lager + Verleih</small></td><td><b>249 €</b><br><small>statt 327 €</small></td><td>Alles zusammen · <b>3 Handys inklusive</b></td></tr>
+<tr><td><b>Kasse</b><br><small>neu</small></td><td><b>49 €</b></td><td>Kassenbuch mit dem Handy, Verfahrensdokumentation, Prüfer-Paket, Kassennachschau · <b>1 Handy inklusive</b></td></tr>
+<tr class="komplett"><td><b>Komplett</b><br><small>Pro + Lager + Verleih + Kasse</small></td><td><b>259 €</b><br><small>statt 376 €</small></td><td>Alles zusammen · <b>4 Handys inklusive</b></td></tr>
 <tr><td><b>Weiteres Handy</b></td><td><b>29 €</b> je Gerät</td><td>Handy-App für weitere Mitarbeiter</td></tr>
 </tbody></table>
 <p class="preis-info"><b>Einführungspreise</b> je Jahr – Endpreise, gemäß § 19 UStG wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung). Keine automatische Verlängerung, kein Abo-Zwang – Sie verlängern nur, wenn Sie möchten. Mehrjahresrabatt: ab 3 Jahren Laufzeit 10 %, ab 5 Jahren 15 %.</p>
@@ -447,6 +489,29 @@
 
 <div class="luecke"></div>
 
+<section id="system" class="karte-gross">
+  <div class="wrap">
+    <h2>Was Ihr PC braucht</h2>
+    <p class="lead">GaussPilot ist sparsam: Das Programm selbst braucht unter 100 MB Arbeitsspeicher. Die Empfehlungen gelten für Ihren PC mit Windows und Browser.</p>
+    <table class="lz-tabelle system">
+      <thead><tr><th></th><th>Mindestens</th><th>Empfohlen</th></tr></thead>
+      <tbody>
+        <tr><td><b>Betriebssystem</b></td><td>Windows 10 (64 Bit) oder Linux (64 Bit, z.&nbsp;B. Ubuntu 20.04+, Debian 10+, Linux Mint 20+)</td><td>Windows 11 oder ein aktuelles Linux</td></tr>
+        <tr><td><b>Prozessor</b></td><td>64-Bit, 2 Kerne</td><td>4 Kerne</td></tr>
+        <tr><td><b>Arbeitsspeicher</b></td><td>4 GB</td><td>8 GB</td></tr>
+        <tr><td><b>Speicherplatz</b></td><td>ca. 300 MB fürs Programm, dazu Platz für Ihre Daten und Sicherungen</td><td>SSD</td></tr>
+        <tr><td><b>Bildschirm</b></td><td>1366 × 768</td><td>Full HD</td></tr>
+        <tr><td><b>Browser</b></td><td colspan="2">ein aktueller Edge, Chrome oder Firefox – GaussPilot läuft darin, aber auf Ihrem PC</td></tr>
+        <tr><td><b>Handy-App</b></td><td colspan="2">Android mit Chrome (getestet) – iPhone folgt</td></tr>
+        <tr><td><b>Internet</b></td><td colspan="2">nur für Updates, Lizenzverlängerung, E-Mail-Versand und den KI-Assistenten – gearbeitet wird offline</td></tr>
+      </tbody>
+    </table>
+    <p class="hinweis">Download ca. 65 MB. Kein Mac. Ein Betriebssystem ohne Sicherheitsupdates (z.&nbsp;B. Windows 10 ohne erweiterten Support) funktioniert, wir empfehlen aber ein aktuelles System.</p>
+  </div>
+</section>
+
+<div class="luecke"></div>
+
 <section id="kontakt" class="karte-gross dunkel">
   <div class="wrap">
     <h2>Neugierig geworden?</h2>
@@ -465,7 +530,7 @@
     <noscript><p class="lead" style="margin-top:12px">info [at] gausspilot [Punkt] de</p></noscript>
   </div>
   <footer><div class="wrap">
-    <span>© 2026 Pierre Zwanziger · GaussPilot</span>
+    <span>© 2026 Pierre Zwanziger · GaussPilot – das Betriebsleitwerk</span>
     <span><a href="handbuch.html">Handbuch</a><a href="https://github.com/hack-guru/gausspilot/discussions">Austausch</a><a href="#support">Support</a><a href="lizenzinfo.html">Lizenz</a><a href="linux.html">Linux</a><a href="impressum.html">Impressum</a><a href="impressum.html#barrierefreiheit">Barrierefreiheit</a><a href="datenschutz.html">Datenschutz</a></span>
   </div></footer>
 </section>
@@ -475,7 +540,7 @@
       <button type="button" class="ti-zu" id="test-zu" aria-label="Schließen">×</button>
       <span class="ti-marke">✦ Testphase</span>
       <h3 id="testinfo-titel">Die Testphase hat begonnen</h3>
-      <p>Mit <b>Version 0.25.0</b> startet die Testphase von GaussPilot. Aktuell ist <b>0.29.0</b>. Wir suchen Betriebe, die GaussPilot im Alltag ausprobieren und uns sagen, was gut läuft und was fehlt.</p>
+      <p>Mit <b>Version 0.25.0</b> startet die Testphase von GaussPilot. Aktuell ist <b>0.30.0</b>. Wir suchen Betriebe, die GaussPilot im Alltag ausprobieren und uns sagen, was gut läuft und was fehlt.</p>
       <div class="ti-dank">
         <b>Ihr Dankeschön: 3 Jahre Komplettpaket kostenlos</b>
         <p>Die <b>ersten 20 Betriebe</b>, die GaussPilot 2–4 Wochen testen und uns eine Rückmeldung geben, erhalten <b>Pro und alle Module</b> (Team, Lager, Verleih &amp; Service) für 3 Jahre kostenlos.</p>
@@ -485,6 +550,7 @@
       <p class="ti-hinweis">Zum Ausprobieren gibt es eine eigene Testumgebung mit Beispieldaten – dort kann nichts kaputtgehen. Für den Echtbetrieb gilt in der Testphase: regelmäßig sichern und das alte System 2–3 Wochen mitlaufen lassen. Fehler und Wünsche gern per E-Mail oder im <a href="https://github.com/hack-guru/gausspilot/discussions">Erfahrungsaustausch</a>.</p>
       <h4>Bisheriger Verlauf</h4>
       <ol class="ti-verlauf">
+        <li><span>0.30</span><div>Paket Kasse, Kaution bar oder per Überweisung ohne Umsatz, Rechnung „bar kassiert“, Lager und Verleih greifen ineinander, neuer Leitspruch</div></li>
         <li><span>0.29</span><div>Support-Bericht mit Fehlercode, je bezahltem Modul ein Handy inklusive, ELSTER-Übermittlung vorbereitet</div></li>
         <li><span>0.28</span><div>Überweisungen per SEPA-Datei, Warnung bei IBAN-Wechsel, EÜR-Übersicht, Verträge &amp; Fristen</div></li>
         <li><span>0.27</span><div>Neue Lizenzschlüssel (stellen sich mit Internet automatisch um), übersichtlichere Seitenleiste, „Artikel wählen“ in der Handy-App, neue PDF-Schrift „Sora“</div></li>

@@ -1,11 +1,13 @@
-# GaussPilot
+# GaussPilot – das Betriebsleitwerk
+
+Rechnung · Kasse · Lager · Verleih – auf Ihrem PC
 
 > GaussPilot ist ein Programm für kleine Betriebe in Deutschland (Handwerk, Service, Verleih): Angebote und Rechnungen, E-Rechnung (ZUGFeRD und XRechnung, geprüft nach EN 16931), Kassenbuch, Handy-App für Mitarbeiter, Lager und Geräteverleih in einem. Es läuft lokal auf dem eigenen PC (Windows oder Linux), ohne Cloud – die Daten bleiben im Betrieb. Entwickelt von Pierre Zwanziger, Brandenburg. Derzeit in der Testphase.
 
 ## Wichtige Seiten
 
 - [Startseite mit allen Modulen](https://gausspilot.de/): Überblick, Zielgruppe („Passt GaussPilot zu mir?“), Support, Lizenz und Preise
-- [Lizenz und Preise](https://gausspilot.de/lizenzinfo.html): kostenlose Start-Version ohne Laufzeit; Pro, Lager, Verleih & Service als Jahreslizenz ohne automatische Verlängerung
+- [Lizenz und Preise](https://gausspilot.de/lizenzinfo.html): kostenlose Start-Version ohne Laufzeit; Pro, Lager, Verleih & Service, Kasse als Jahreslizenz ohne automatische Verlängerung
 - [Handbuch](https://gausspilot.de/handbuch.html): vollständige Anleitung (auch als [PDF](https://gausspilot.de/Handbuch_GaussPilot.pdf))
 - [Installation unter Linux](https://gausspilot.de/linux.html)
 
@@ -16,8 +18,17 @@
 - Für alle: Warnung bei IBAN-Wechsel eines Lieferanten (Schutz vor Rechnungsbetrug), Support-Bericht mit Fehlercode
 - Lager: Lagerorte und Fahrzeuge, Etiketten, Scannen mit dem Handy, Inventur, Lieferscheine
 - Verleih & Service: Mietkalender, Sets mit Zubehör, Mietvertrag, Kaution, Reparatur- und Prüftermine
+- Kasse: Kassenbuch mit dem Handy, Verfahrensdokumentation, Prüfer-Paket, Hilfe für die Kassennachschau (das Kassenbuch am PC ist kostenlos)
+- Preise je Jahr (Einführungspreise): Start 0 €, Pro 99 €, Lager 99 €, Verleih & Service 129 €, Kasse 49 € (je 1 Handy inklusive), Komplett 259 € (4 Handys), weiteres Handy 29 €
 - Handy-App: Stundenzettel, Material, Spesen, Aufmaß, Angebote unterwegs – auch offline
 - Nicht gedacht für: Shop-Betrieb und Versand, Bilanz, Lohnabrechnung, Registrierkasse mit TSE, Mac
+
+## Systemvoraussetzungen
+
+- Windows 10 oder 11 (64 Bit) oder Linux (64 Bit, z. B. Ubuntu 20.04+, Debian 10+, Mint 20+); kein Mac
+- 64-Bit-Prozessor mit 2 Kernen (4 empfohlen), 4 GB Arbeitsspeicher (8 empfohlen) – GaussPilot selbst braucht unter 100 MB
+- ca. 300 MB Speicherplatz, Download ca. 65 MB; Handy-App: Android mit Chrome (iPhone folgt)
+- Unterwegs: FRITZ!Box-VPN (WireGuard, kostenlos) oder Tailscale (bequemer, betrieblich ggf. kostenpflichtig) – vom Kunden bereitgestellt
 
 ## Kontakt
 

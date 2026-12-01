@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Technik &amp; Systemvoraussetzungen · GaussPilot</title><link rel="stylesheet" href="style.css">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="description" content="Was Ihr PC für GaussPilot braucht: Windows 10/11 oder Linux, 4 GB RAM, 300 MB. Dazu Fernzugang für die Handy-App, Sicherheit, Datensicherung und E-Rechnung-Standards."><style>.kopier-zeile{position:relative}.kopier{margin-left:.5em;padding:.15em .6em;border:1px solid #d4a24c;border-radius:8px;background:#fff8ea;color:#1d3461;font:inherit;font-size:.8em;cursor:pointer;vertical-align:middle}.kopier.ok{background:#d4a24c}pre .kopier{position:absolute;top:6px;right:6px}pre{position:relative;padding-right:5.5em}</style><style>.text table.lz-tabelle{width:100%;table-layout:fixed;font-size:15px}.text table.lz-tabelle td,.text table.lz-tabelle th{white-space:normal!important;word-wrap:break-word;vertical-align:top}.text table.system th:first-child,.text table.system td:first-child{width:24%}.text table.system th:nth-child(3),.text table.system td:nth-child(3){width:26%}</style></head>
+<body class="seite">
+<header class="top"><div class="wrap"><a class="marke" href="./"><span class="zeichen"><svg viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#1d3461"/><g transform="translate(14.0 14.0) scale(0.72)"><path d="M80 28 A34 34 0 1 0 84 56 L60 56" fill="none" stroke="#e9edf6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 42 H46 M8 58 H40" stroke="#d4a24c" stroke-width="6" stroke-linecap="round"/></g></svg></span><span>Gauss<span class="pilot">Pilot</span></span></a><nav><a href="./">Startseite</a><a href="handbuch.html">Handbuch</a></nav></div></header>
+<main><div class="karte-gross" style="padding:0"><div class="wrap text">
+<h1>Technik &amp; Systemvoraussetzungen</h1>
+<p>Hier steht, was Ihr PC für GaussPilot braucht, wie die Handy-App von unterwegs ins Büro kommt, wie Ihre Daten geschützt und gesichert werden und welche E-Rechnungs-Standards GaussPilot beherrscht.</p>
+
+<h2 id="system">Was Ihr PC braucht</h2>
+<p>GaussPilot ist sparsam: Das Programm selbst braucht nur rund 70–80 MB Arbeitsspeicher. Die Empfehlungen gelten für Ihren PC mit Windows und Browser.</p>
+<table class="lz-tabelle system">
+<thead><tr><th></th><th>Mindestens</th><th>Empfohlen</th></tr></thead>
+<tbody>
+<tr><td><b>Betriebssystem</b></td><td>Windows 10 (64 Bit) oder Linux (64 Bit, z.&nbsp;B. Ubuntu 20.04+, Debian 10+, Linux Mint 20+, Fedora, openSUSE, Arch)</td><td>Windows 11 oder ein aktuelles Linux</td></tr>
+<tr><td><b>Prozessor</b></td><td>64-Bit, 2 Kerne</td><td>4 Kerne</td></tr>
+<tr><td><b>Arbeitsspeicher</b></td><td>4 GB</td><td>8 GB</td></tr>
+<tr><td><b>Speicherplatz</b></td><td>ca. 300 MB fürs Programm, dazu Platz für Ihre Daten und Sicherungen</td><td>SSD</td></tr>
+<tr><td><b>Bildschirm</b></td><td>1366 × 768</td><td>Full HD</td></tr>
+<tr><td><b>Browser</b></td><td colspan="2">ein aktueller Edge, Chrome oder Firefox – GaussPilot läuft darin, aber auf Ihrem PC</td></tr>
+<tr><td><b>Handy-App</b></td><td colspan="2">Android mit Chrome (getestet) – iPhone folgt</td></tr>
+<tr><td><b>Internet</b></td><td colspan="2">nur für Updates, Lizenzverlängerung, E-Mail-Versand und den KI-Assistenten – gearbeitet wird offline</td></tr>
+</tbody>
+</table>
+<p>Download ca. 65 MB. Einen Mac unterstützt GaussPilot nicht. Ein Betriebssystem ohne Sicherheitsupdates (z.&nbsp;B. Windows 10 ohne erweiterten Support) funktioniert, wir empfehlen aber ein aktuelles System.</p>
+
+<h2 id="installation">Installation</h2>
+<ul>
+<li><b>Windows:</b> Das Setup <code>GaussPilot_Setup_….exe</code> starten und den Schritten folgen. Alles Nötige ist dabei – kein Internet und keine weiteren Programme nötig. Ihre Daten liegen danach in <b>Dokumente\GaussPilot</b>.</li>
+<li><b>Linux:</b> Archiv entpacken und <code>./installieren.sh</code> ausführen – ohne <code>sudo</code> und ohne Internet. <a href="linux.html">Zur Linux-Anleitung</a></li>
+<li>GaussPilot läuft im Hintergrund mit einem Symbol neben der Uhr und öffnet sich im Browser. Updates installieren Sie einfach über die alte Version, Ihre Daten bleiben erhalten.</li>
+</ul>
+
+<h2 id="unterwegs">Handy-App von unterwegs</h2>
+<p>Im Firmen-WLAN gleicht die Handy-App verschlüsselt mit dem Büro-PC ab. Ohne Netz wird auf dem Handy gespeichert und später abgeglichen. Damit die App auch von unterwegs ins Büro kommt, braucht es einen <b>Fernzugang</b>. Es ist eine App – sie findet selbst, ob sie das WLAN oder den Fernzugang nimmt.</p>
+<table class="lz-tabelle">
+<thead><tr><th>Weg</th><th>Kosten</th><th>Gut zu wissen</th></tr></thead>
+<tbody>
+<tr><td><b>FRITZ!Box-VPN (WireGuard)</b></td><td>kostenlos</td><td>Wenn Sie eine FRITZ!Box haben: einmal einrichten, Anleitung im Programm. Keine Portfreigabe nötig.</td></tr>
+<tr><td><b>Tailscale</b></td><td>kann Kosten verursachen</td><td>Die bequemere Variante: App auf PC und Handy, anmelden, fertig. Der kostenlose Tarif ist nur für private Zwecke gedacht – für die betriebliche Nutzung fallen beim Anbieter Kosten an.</td></tr>
+</tbody>
+</table>
+<p>GaussPilot ist die Software und arbeitet auch ohne Netz. Den Fernzugang stellen Sie selbst bereit. Ausführliche Anleitungen stehen im <a href="handbuch.html">Handbuch</a> und im Programm unter Einstellungen → Handy-App.</p>
+
+<h2 id="sicherheit">Sicherheit</h2>
+<ul>
+<li><b>Ihre Daten bleiben bei Ihnen:</b> GaussPilot läuft auf Ihrem PC, ohne Cloud. Nur die Handy-App verbindet sich – verschlüsselt – mit Ihrem Büro-PC.</li>
+<li><b>Anmeldung mit 2-Faktor-Code</b> (Authenticator-App), Sperre nach mehreren Fehlversuchen, automatische Abmeldung bei längerer Pause.</li>
+<li><b>Eigene Zugänge je Mitarbeiter</b> mit Rechten vom Azubi bis zum Admin; Handys lassen sich einzeln sperren.</li>
+<li><b>Gespeicherte Zugangsdaten</b> (E-Mail, Online-Speicher, KI) liegen verschlüsselt auf Ihrem PC.</li>
+<li><b>Geschütztes Programm:</b> GaussPilot startet nicht, wenn Programmdateien verändert wurden.</li>
+<li><b>Schutz vor Rechnungsbetrug:</b> Warnung, wenn ein Lieferant plötzlich seine Bankverbindung ändert.</li>
+</ul>
+
+<h2 id="datensicherung">Datensicherung</h2>
+<ul>
+<li><b>Sicherung per Klick</b> in jeder Version, mit Pro zusätzlich <b>automatisch jeden Tag</b>.</li>
+<li><b>Mehrere Ziele:</b> zweite Festplatte, USB-Stick, Netzlaufwerk/NAS, Cloud-Ordner (z.&nbsp;B. OneDrive) oder direkt per WebDAV in einen Online-Speicher.</li>
+<li><b>Auf Wunsch verschlüsselt</b> (AES-256 mit eigenem Passwort) – empfohlen für Cloud und USB-Sticks.</li>
+<li>Der <b>Steuerordner</b> mit allen festgeschriebenen Rechnungen, Belegen und Listen für die Steuerberatung wird mitgesichert.</li>
+</ul>
+
+<h2 id="e-rechnung">E-Rechnung: Standards und Prüfung</h2>
+<ul>
+<li><b>ZUGFeRD / Factur-X</b> (PDF/A-3 mit eingebetteter XML, Profil EN 16931) und <b>XRechnung 3.0</b> – aus einem Datensatz, PDF und XML können nicht voneinander abweichen.</li>
+<li><b>Prüfung vor dem Festschreiben:</b> XML-Schema, die offiziellen EN-16931-Regeln (CEN), die XRechnung-Regeln (KoSIT) und die Pflichtangaben nach § 14 UStG. Nicht konforme Rechnungen lassen sich nicht festschreiben.</li>
+<li><b>E-Rechnungen empfangen:</b> XRechnung, ZUGFeRD und UBL einlesen, prüfen und lesbar anzeigen.</li>
+<li><b>GoBD-Grundlagen:</b> lückenlose Nummern, festgeschriebene Rechnungen gesperrt, Archiv mit Prüfprotokoll und Prüfsumme, Storno nur per Gutschrift.</li>
+<li>Die Prüfregeln ändern sich etwa zweimal im Jahr – GaussPilot bringt sie mit den Updates aktuell mit.</li>
+</ul>
+
+<p style="margin-top:36px"><a class="knopf" href="./#kontakt">Testversion anfragen</a></p>
+</div></div></main>
+<style>
+.text code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:#1d346112;padding:1px 6px;border-radius:5px}
+.text pre{font-family:ui-monospace,Consolas,monospace;background:#1d3461;color:#e9edf6;padding:12px 16px;border-radius:10px;overflow-x:auto;margin:10px 0}
+.text li{margin:6px 0}
+.text .tab{border-collapse:collapse;margin:10px 0;font-size:15px}
+.text .tab td{padding:5px 14px 5px 0;vertical-align:top}
+</style>
+<footer><div class="wrap"><span>© 2026 Pierre Zwanziger · GaussPilot</span><span><a href="handbuch.html">Handbuch</a><a href="https://github.com/hack-guru/gausspilot/discussions">Austausch</a><a href="linux.html">Linux</a><a href="lizenzinfo.html">Lizenz</a><a href="impressum.html">Impressum</a><a href="impressum.html#barrierefreiheit">Barrierefreiheit</a><a href="datenschutz.html">Datenschutz</a></span></div></footer>
+<script>
+/* E-Mail-Adresse steht nicht im Klartext im Quelltext: erst ein Klick setzt sie zusammen (Schutz vor Adress-Sammlern) */
+document.querySelectorAll('.mail-zeigen').forEach(function(b){
+  b.addEventListener('click', function(){
+    var m = b.dataset.m.split('').reverse().join('');
+    var a = document.createElement('a'); a.href = 'mai' + 'lto:' + m + (b.classList.contains('knopf') ? '?subject=GaussPilot%20Testversion' : '');
+    a.textContent = m; a.className = b.className.replace('mail-zeigen','').trim(); b.replaceWith(a);
+  });
+});
+</script>
+<script>
+// „Kopieren“-Knöpfe an allen Befehlen
+document.querySelectorAll('pre, td code').forEach(function(el){
+  var b=document.createElement('button'); b.type='button'; b.className='kopier'; b.textContent='Kopieren';
+  b.addEventListener('click',function(){
+    var t=(el.firstChild&&el.firstChild.nodeType===3?el.firstChild.textContent:el.textContent).trim();
+    var fertig=function(){b.textContent='✓ Kopiert';b.classList.add('ok');setTimeout(function(){b.textContent='Kopieren';b.classList.remove('ok')},1600)};
+    if(navigator.clipboard) navigator.clipboard.writeText(t).then(fertig,function(){}); 
+  });
+  if(el.tagName==='PRE') el.appendChild(b); else el.insertAdjacentElement('afterend',b);
+});
+</script>
+</body></html>

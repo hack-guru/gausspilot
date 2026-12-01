@@ -18,17 +18,11 @@
 
 <h2>Was das Installationsskript macht</h2>
 <ul>
-<li>Es installiert nur für Ihren eigenen Benutzer, ohne Root-Rechte oder <code>sudo</code>.</li>
+<li>Es installiert nur für Ihren eigenen Benutzer, ohne Root-Rechte oder <code>sudo</code>. Das Programm liegt in <code>~/.local/share/gausspilot</code>.</li>
+<li><b>Alles Nötige ist im Paket enthalten, auch Python.</b> Sie müssen nichts nachinstallieren, eine Internetverbindung ist nicht nötig.</li>
 <li>Ihre Daten landen in <strong>Dokumente/GaussPilot</strong>, wie unter Windows.</li>
-<li>Es prüft, ob Python 3.10 oder neuer vorhanden ist. Fehlt etwas, nennt es den passenden Befehl:
-<table class="tab">
-<tr><td>Ubuntu, Debian, Mint</td><td><code>sudo apt install python3 python3-venv</code></td></tr>
-<tr><td>Fedora</td><td><code>sudo dnf install python3</code></td></tr>
-<tr><td>openSUSE</td><td><code>sudo zypper install python3</code></td></tr>
-<tr><td>Arch, Manjaro</td><td><code>sudo pacman -S python</code></td></tr>
-</table></li>
-<li>Beim ersten Mal lädt es die Programmbausteine aus dem Internet. Das dauert 1 bis 3 Minuten.</li>
-<li>Es fragt, ob GaussPilot beim Anmelden automatisch starten soll.</li>
+<li>Es fragt beim ersten Mal, ob GaussPilot beim Anmelden automatisch starten soll.</li>
+<li>Eine ältere GaussPilot-Version wird ersetzt, Ihre Daten bleiben erhalten.</li>
 </ul>
 
 <h2>Update</h2>
@@ -42,7 +36,7 @@
 <p><strong>Symbol in der Leiste:</strong> Unter KDE und Ubuntu erscheint es von selbst. Bei einem reinen GNOME braucht es die Erweiterung „AppIndicator and KStatusNotifierItem Support“. Ohne Symbol läuft GaussPilot trotzdem: erneut im Menü starten öffnet den Browser.</p>
 <p><strong>Handy-App und Firewall:</strong> Ist eine Firewall wie <code>ufw</code> aktiv, für die Handy-App die Ports 8766 und 8767 im Heim- oder Firmennetz freigeben:</p>
 <pre>sudo ufw allow from 192.168.0.0/16 to any port 8766,8767 proto tcp</pre>
-<p><strong>Voraussetzungen:</strong> 64-Bit-PC (x86_64), Python 3.10 oder neuer, eine gängige Distribution. Internet brauchen Sie bei der Installation sowie für E-Mail-Versand und Updates.</p>
+<p><strong>Voraussetzungen:</strong> 64-Bit-PC (x86_64) mit einer gängigen Distribution ab glibc 2.28 – z.&nbsp;B. Ubuntu 20.04+, Debian 10+, Linux Mint 20+, Fedora, openSUSE, Arch. Python bringt GaussPilot selbst mit. Internet brauchen Sie nur für E-Mail-Versand, Updates und den KI-Assistenten. Alle Werte: <a href="technik.html">Technik &amp; Systemvoraussetzungen</a>.</p>
 
 <p style="margin-top:36px"><a class="knopf" href="./#kontakt">Testversion anfragen</a></p>
 </div></div></main>
@@ -53,7 +47,7 @@
 .text .tab{border-collapse:collapse;margin:10px 0;font-size:15px}
 .text .tab td{padding:5px 14px 5px 0;vertical-align:top}
 </style>
-<footer><div class="wrap"><span>© 2026 Pierre Zwanziger · GaussPilot</span><span><a href="handbuch.html">Handbuch</a><a href="https://github.com/hack-guru/gausspilot/discussions">Austausch</a><a href="linux.html">Linux</a><a href="lizenzinfo.html">Lizenz</a><a href="impressum.html">Impressum</a><a href="impressum.html#barrierefreiheit">Barrierefreiheit</a><a href="datenschutz.html">Datenschutz</a></span></div></footer>
+<footer><div class="wrap"><span>© 2026 Pierre Zwanziger · GaussPilot</span><span><a href="handbuch.html">Handbuch</a><a href="https://github.com/hack-guru/gausspilot/discussions">Austausch</a><a href="technik.html">Technik</a><a href="linux.html">Linux</a><a href="lizenzinfo.html">Lizenz</a><a href="impressum.html">Impressum</a><a href="impressum.html#barrierefreiheit">Barrierefreiheit</a><a href="datenschutz.html">Datenschutz</a></span></div></footer>
 <script>
 /* E-Mail-Adresse steht nicht im Klartext im Quelltext: erst ein Klick setzt sie zusammen (Schutz vor Adress-Sammlern) */
 document.querySelectorAll('.mail-zeigen').forEach(function(b){

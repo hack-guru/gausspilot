@@ -9,6 +9,7 @@ Rechnung · Kasse · Lager · Verleih – auf Ihrem PC
 - [Startseite mit allen Modulen](https://gausspilot.de/): Überblick, Zielgruppe („Passt GaussPilot zu mir?“), Support, Lizenz und Preise
 - [Lizenz und Preise](https://gausspilot.de/lizenzinfo.html): kostenlose Start-Version ohne Laufzeit; Pro, Lager, Verleih & Service, Kasse als Jahreslizenz ohne automatische Verlängerung
 - [Handbuch](https://gausspilot.de/handbuch.html): vollständige Anleitung (auch als [PDF](https://gausspilot.de/Handbuch_GaussPilot.pdf))
+- [Technik & Systemvoraussetzungen](https://gausspilot.de/technik.html): PC-Anforderungen, Fernzugang für die Handy-App, Sicherheit, Datensicherung, E-Rechnung-Standards
 - [Installation unter Linux](https://gausspilot.de/linux.html)
 
 ## Kurz zusammengefasst

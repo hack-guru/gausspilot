@@ -371,3 +371,19 @@ dialog.lupe p{color:#e9edf6;margin:.8em 0 0;text-align:center;font-size:.95rem}
 .h1-unter{display:block;font-size:.5em;font-weight:600;letter-spacing:.01em;margin-top:.4em;color:#d4a24c}
 .lz-tabelle.system td:first-child{white-space:nowrap}
 @media (max-width:700px){.lz-tabelle.system td:first-child{white-space:normal}}
+
+/* Modul-Klappboxen */
+.modul-klapp>summary{list-style:none;cursor:pointer}
+.modul-klapp>summary::-webkit-details-marker{display:none}
+.modul-klapp>summary .klapp-kopf h2{margin-top:10px}
+.modul-klapp>summary .klapp-kopf .lead{margin-bottom:14px}
+.mehr-knopf{display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;border:1px solid #d4a24c;background:#fff8ea;color:#1d3461;font-weight:600;font-size:15px}
+.mehr-knopf::after{content:"▾";transition:transform .2s}
+.modul-klapp[open] .mehr-knopf::after{transform:rotate(180deg)}
+.mehr-knopf .auf,.modul-klapp[open] .mehr-knopf .zu{display:none}
+.modul-klapp[open] .mehr-knopf .auf{display:inline}
+.modul-klapp>summary:hover .mehr-knopf{background:#d4a24c}
+.modul-klapp>summary:focus-visible{outline:3px solid #d4a24c;outline-offset:4px;border-radius:12px}
+.modul-klapp[open]>summary{margin-bottom:18px}
+
+@media (max-width:480px){.lz-tabelle.preise{font-size:14px}.lz-tabelle.preise td,.lz-tabelle.preise th{padding:8px 6px}}

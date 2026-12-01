@@ -26,7 +26,7 @@ Rechnung · Kasse · Lager · Verleih – auf Ihrem PC
 ## Systemvoraussetzungen
 
 - Windows 10 oder 11 (64 Bit) oder Linux (64 Bit, z. B. Ubuntu 20.04+, Debian 10+, Mint 20+); kein Mac
-- 64-Bit-Prozessor mit 2 Kernen (4 empfohlen), 4 GB Arbeitsspeicher (8 empfohlen) – GaussPilot selbst braucht unter 100 MB
+- 64-Bit-Prozessor mit 2 Kernen (4 empfohlen), 4 GB Arbeitsspeicher (8 empfohlen) – GaussPilot selbst braucht rund 70–80 MB
 - ca. 300 MB Speicherplatz, Download ca. 65 MB; Handy-App: Android mit Chrome (iPhone folgt)
 - Unterwegs: FRITZ!Box-VPN (WireGuard, kostenlos) oder Tailscale (bequemer, betrieblich ggf. kostenpflichtig) – vom Kunden bereitgestellt
 

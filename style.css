@@ -159,7 +159,9 @@ footer .wrap > span:last-child a{margin-left:0}
   .held .wrap{position:relative}
   .held h1{max-width:600px}.held .gross{max-width:560px}
   .held-bild{display:block;position:absolute;right:-250px;top:40px;width:640px;max-width:none;border-radius:12px;
-    box-shadow:0 40px 80px -30px #000a,0 0 0 1px #ffffff22;transform:perspective(1600px) rotateY(-16deg) rotateX(4deg);transform-origin:left center}
+    box-shadow:0 40px 80px -30px #000a,0 0 0 1px #ffffff22;transform:perspective(1600px) rotateY(-16deg) rotateX(4deg);transform-origin:left center;pointer-events:none;cursor:default;z-index:0}
+  .held .chips,.held .knopf,.held .gross,.held h1,.held .status{position:relative;z-index:2}
+  .held .chips{max-width:600px}
 }
 
 /* Scanner-Hervorhebung im Lager */

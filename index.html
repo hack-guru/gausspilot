@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GaussPilot – das Betriebsleitwerk: Rechnung, Kasse, Lager, Verleih, Projekte</title>
-<meta name="description" content="Das Betriebsleitwerk für kleine, mittlere Betriebe und das Handwerk: E-Rechnung kostenlos, Kasse, Handy-App, Lager, Verleih und Projekte. Lokal, ohne Cloud.">
+<meta name="description" content="Das Betriebsleitwerk für Handwerk, kleine und mittlere Betriebe: E-Rechnung kostenlos, Kasse, Handy-App, Lager, Verleih und Projekte. Lokal, ohne Cloud.">
 <meta name="theme-color" content="#1d3461">
 <link rel="canonical" href="https://gausspilot.de/">
 <meta name="author" content="Pierre Zwanziger">
@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://gausspilot.de/">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="GaussPilot – das Betriebsleitwerk">
-<meta property="og:description" content="Für kleine, mittlere Betriebe und das Handwerk: E-Rechnung kostenlos, dazu Pro, Handy-App, Lager, Verleih &amp; Service, Kasse und Projekte.">
+<meta property="og:description" content="Für Handwerk, kleine und mittlere Betriebe: E-Rechnung kostenlos, dazu Pro, Handy-App, Lager, Verleih &amp; Service, Kasse und Projekte.">
 <meta property="og:image" content="https://gausspilot.de/bilder/uebersicht.webp">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add("js")</script>
@@ -52,7 +52,7 @@
    "operatingSystem": "Windows 10, Windows 11, Linux (64 Bit)",
    "memoryRequirements": "4 GB",
    "storageRequirements": "300 MB",
-   "description": "Das Betriebsleitwerk für kleine, mittlere Betriebe und das Handwerk: Rechnung, E-Rechnung (ZUGFeRD, XRechnung), Kasse, Handy-App, Lager, Verleih und Projekte mit Plantafel in einem Programm – läuft lokal auf dem eigenen PC, ohne Cloud.",
+   "description": "Das Betriebsleitwerk für Handwerk, kleine und mittlere Betriebe: Rechnung, E-Rechnung (ZUGFeRD, XRechnung), Kasse, Handy-App, Lager, Verleih und Projekte mit Plantafel in einem Programm – läuft lokal auf dem eigenen PC, ohne Cloud.",
    "publisher": {
     "@id": "https://gausspilot.de/#org"
    },
@@ -876,7 +876,7 @@ d.querySelectorAll('a[href^="#"]').forEach(function(l){l.addEventListener('click
     f.addEventListener('click', o);
     f.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); o(); } });
   });
-  document.querySelectorAll('.held-bild, main figure:not(.portrait) img').forEach(function(i){
+  document.querySelectorAll('main figure:not(.portrait) img').forEach(function(i){
     i.classList.add('lupe-ziel'); i.title = 'Klicken zum Vergrößern';
     i.addEventListener('click', function(){ auf(i.currentSrc || i.src, i.alt); });
   });

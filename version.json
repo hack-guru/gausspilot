@@ -1,8 +1,8 @@
 {
-  "version": "0.31.0",
-  "datum": "2026-12-02",
+  "version": "0.34.0",
+  "datum": "2026-12-06",
   "download": "https://gausspilot.de/#kontakt",
-  "hinweis": "Testphase: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Modul Projekte & Planung (Projektakte mit Nachkalkulation, Plantafel, Personal & Urlaub, Kalkulation im Angebot, § 35a auf Rechnungen), Fertigung im Lager, Übersicht mit Kacheln, bar bezahlte Rechnung sofort bezahlt.",
+  "hinweis": "Testphase: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Suche in allen Auswahllisten, Vermietungen nachtragen und ändern, Packliste aus der Vermietung mit Auswertung (Defekte, Verluste, nachbestellen), Inventur mit Zählliste – Schwund fällt auf, Stempeluhr-Tablet mit QR-Ausweis, Aufgaben-Board, Einsätze bestätigen, Fuhrpark & Geräte mit HU/TÜV- und UVV-Erinnerung, übersichtlichere Seitenleiste und Handy-App mit Reitern.",
   "gesperrte_lizenzen": [
     "GP-2026-0003"
   ]

@@ -1,8 +1,8 @@
 {
-  "version": "0.34.0",
-  "datum": "2026-12-06",
+  "version": "0.35.0",
+  "datum": "2026-12-10",
   "download": "https://gausspilot.de/#kontakt",
-  "hinweis": "Testphase: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Suche in allen Auswahllisten, Vermietungen nachtragen und ändern, Packliste aus der Vermietung mit Auswertung (Defekte, Verluste, nachbestellen), Inventur mit Zählliste – Schwund fällt auf, Stempeluhr-Tablet mit QR-Ausweis, Aufgaben-Board, Einsätze bestätigen, Fuhrpark & Geräte mit HU/TÜV- und UVV-Erinnerung, übersichtlichere Seitenleiste und Handy-App mit Reitern.",
+  "hinweis": "Testphase: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Beleg-Eingang für alle Eingangsrechnungen (E-Rechnung, PDF, Foto – lesen, prüfen, mit einem Klick buchen), Suche über alles (Strg+K), Benachrichtigungs-Glocke, Schnellzugriff, neue Übersicht mit Kennzahlen und Aufgaben; mit Pro: Freigabe von Eingangsrechnungen (Vier-Augen-Prinzip), Lieferanten mit Zahlungssperre, Liquiditätsvorschau und Raten-Abgleich bei Verträgen. Zwei-Faktor-Geheimnis jetzt verschlüsselt gespeichert.",
   "gesperrte_lizenzen": [
     "GP-2026-0003"
   ]

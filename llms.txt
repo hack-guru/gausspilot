@@ -21,6 +21,7 @@ Rechnung · Kasse · Lager · Verleih · Projekte – auf Ihrem PC
 - Verleih & Service: Mietkalender, Sets mit Zubehör, Mietvertrag, Kaution, Ladelisten für Produktionen (Fahrzeuge packen, Rücklauf), Reparatur- und Prüftermine
 - Kasse: Kassenbuch mit dem Handy, Verfahrensdokumentation, Prüfer-Paket, Hilfe für die Kassennachschau (das Kassenbuch am PC ist kostenlos)
 - Projekte & Planung: Projektakte (Baustellen-Akte) mit Nachkalkulation, Plantafel, Personal & Urlaub, Kalkulation im Angebot, Arbeitskosten nach § 35a auf Rechnungen, Einsätze am Handy bestätigen und als Kalender, Aufgaben-Board, Stempeluhr-Tablet mit QR-Ausweis
+- Neu in 0.35: neue Oberfläche (Suche über alles, Benachrichtigungen, Schnellzugriff), Beleg-Eingang für Eingangsrechnungen (kostenlos: E-Rechnungen prüfen, PDFs auslesen, Dubletten erkennen), mit Pro Freigabe von Eingangsrechnungen (Vier-Augen-Prinzip), Liquiditätsvorschau 30/90 Tage, Lieferanten mit Zahlungssperre, Raten-Abgleich bei Verträgen
 - Neu in 0.34: Suche in allen Auswahllisten (mit Preis und Bestand), Vermietungen nachtragen/ändern, Packliste aus der Vermietung mit Auswertung, Inventur mit Zählliste, übersichtliche Seitenleiste
 - Eine Lizenz gilt für eine Installation (einen PC)
 - Fuhrpark & Geräte (HU/TÜV, UVV, Inspektion mit Erinnerung) bei Pro und jedem Modul

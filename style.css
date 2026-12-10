@@ -529,3 +529,9 @@ button.modul{position:relative}
 .plakette{position:absolute;top:14px;right:14px;background:#3f8f5a;color:#fff;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:4px 10px}
 .modul.m-start{box-shadow:0 0 0 2px #3f8f5a55,0 14px 30px -18px rgba(15,26,51,.45)}
 @media (max-width:600px){.vertrauen{justify-content:flex-start;gap:8px;font-size:13px}.held-marke{font-size:15px}}
+.held-test{position:relative;z-index:2;max-width:640px;margin:22px 0 4px;padding:14px 16px;border:1px solid #d4a24c88;border-radius:16px;background:#ffffff12;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;color:#e8ebf2;font-size:15px;line-height:1.5}
+.held-test b{color:#fff}
+.held-test>div:first-child>b:first-child{color:#d4a24c}
+.held-test-knoepfe{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.held-test .knopf.gold{margin:0;background:#d4a24c;color:#1d3461;padding:9px 16px;font-size:15px}
+.held-test .link-knopf{background:none;border:0;color:#d4a24c;font:inherit;font-weight:700;cursor:pointer;padding:0}

@@ -147,6 +147,12 @@
     <img fetchpriority="low" decoding="async" data-bild="lager-auswertung" src="bilder/lager-auswertung.webp" width="1600" height="1000" alt="Die Lager-Auswertung: Lagerwert, Ladenhüter, Schwund und was bald knapp wird">
     <img fetchpriority="low" decoding="async" data-bild="verleih" src="bilder/verleih-kalender.webp" width="1600" height="1000" alt="Der Verleih-Kalender: welches Gerät wann reserviert oder beim Kunden ist">
     <img fetchpriority="low" decoding="async" data-bild="steuer" src="bilder/steuer-abschluss.webp" width="1600" height="1000" alt="Der Steuer-Abschluss: Kennzahlen 81, 66, 83 – fertig für Mein ELSTER">
+    <img fetchpriority="low" decoding="async" data-bild="beleg-eingang" src="bilder/beleg-eingang.webp" width="1600" height="1000" alt="Beleg-Eingang: Eingangsrechnungen hineinziehen, prüfen und buchen">
+    <img fetchpriority="low" decoding="async" data-bild="beleg-pruefen" src="bilder/beleg-pruefen.webp" width="1600" height="1000" alt="Beleg prüfen: links der Beleg, rechts die erkannten Angaben">
+    <img fetchpriority="low" decoding="async" data-bild="freigaben" src="bilder/freigaben.webp" width="1600" height="1000" alt="Freigaben: Eingangsrechnungen vor der Zahlung freigeben">
+    <img fetchpriority="low" decoding="async" data-bild="liquiditaet" src="bilder/liquiditaet.webp" width="1600" height="1000" alt="Liquiditätsvorschau für 30 und 90 Tage">
+    <img fetchpriority="low" decoding="async" data-bild="suche" src="bilder/suche.webp" width="1400" height="900" alt="Suche über alles: Rechnungen, Kunden, Projekte und Vermietungen">
+    <img fetchpriority="low" decoding="async" data-bild="glocke" src="bilder/glocke.webp" width="1400" height="900" alt="Benachrichtigungen: was heute wichtig ist">
     <img fetchpriority="low" decoding="async" data-bild="fuhrpark" src="bilder/fuhrpark.webp" width="1400" height="900" alt="Fuhrpark &amp; Geräte: HU/TÜV, UVV und Inspektion mit Erinnerung">
     <img fetchpriority="low" decoding="async" data-bild="aufgaben" src="bilder/aufgaben.webp" width="1400" height="900" alt="Aufgaben-Board: offen, in Arbeit, erledigt">
     <img fetchpriority="low" decoding="async" data-bild="stempeluhr" src="bilder/stempeluhr.webp" width="1280" height="800" alt="Stempeluhr-Tablet: Ausweis vor die Kamera halten">
@@ -169,7 +175,7 @@
 <section class="karte-gross held">
   <div class="wrap">
     <img class="held-bild" src="bilder/uebersicht.webp" width="1400" height="900" alt="GaussPilot-Übersicht mit Umsatz, offenen Rechnungen und Verleih" fetchpriority="high">
-    <button type="button" class="status status-knopf" id="test-auf" aria-haspopup="dialog">Version 0.34 · Testphase läuft <span aria-hidden="true">›</span></button>
+    <button type="button" class="status status-knopf" id="test-auf" aria-haspopup="dialog">Version 0.35 · Testphase läuft <span aria-hidden="true">›</span></button>
     <p class="held-marke">GaussPilot – das Betriebsleitwerk</p>
     <h1>E&#8209;Rechnung kostenlos – geprüft, bevor sie rausgeht.<span class="h1-unter">Die Software für Ihren Betrieb: Module dazubuchen und wieder abbestellen, wie Sie sie brauchen.</span></h1>
     <p class="gross">XRechnung und ZUGFeRD schreiben, empfangen und nach EN&nbsp;16931 prüfen – <b>dauerhaft kostenlos, ohne Laufzeit</b>. Viele Anbieter nehmen dafür monatliche Gebühren, auch für ihre Server – GaussPilot läuft auf Ihrem eigenen PC, deshalb bleibt das Grundprogramm frei.</p>
@@ -177,6 +183,7 @@
       <a href="#rechnung" class="chip c-start">Start · kostenlos</a><a href="#steuer" class="chip c-pro">Pro</a><a href="#app" class="chip c-team">Team</a><a href="#lager" class="chip c-lager">Lager</a><a href="#verleih" class="chip c-verleih">Verleih &amp; Service</a><a href="#kasse" class="chip c-kasse">Kasse</a><a href="#projekte" class="chip c-projekte">Projekte &amp; Planung</a>
     </div>
     <a class="knopf" href="#kontakt">Kostenlos testen</a><a class="knopf zwei" href="#erechnung">So funktioniert die E&#8209;Rechnung</a>
+    <div class="held-test"><div><b>✦ Zwei Wege, ein Programm:</b> <span>Start ist <b>dauerhaft kostenlos</b>. Für Testbetriebe gibt es <b>Pro und alle Module 3 Jahre kostenlos</b> – für die ersten 20 Betriebe, die 2–4 Wochen testen und uns Rückmeldung geben.</span></div><div class="held-test-knoepfe"><a class="knopf gold" href="#kontakt" data-tester>Als Testbetrieb bewerben</a><button type="button" class="link-knopf" data-oeffne="testinfo">Bedingungen ›</button></div></div>
     <p class="scroll-hinweis">Weiterscrollen ↓</p>
   </div>
 </section>
@@ -189,16 +196,16 @@
   <div class="wrap">
     <span class="tag-klein c-start">KOSTENLOS · OHNE LAUFZEIT</span>
     <h2>So einfach geht die E&#8209;Rechnung</h2>
-    <p class="lead">Pflicht beim Empfang seit 2025, beim Ausstellen ab 2027/2028. Mit GaussPilot ist beides schon heute erledigt – in der kostenlosen Version.</p>
+    <p class="lead">E&#8209;Rechnungen schreiben <b>und</b> empfangen – kostenlos. Pflicht beim Empfang seit 2025, beim Ausstellen ab 2027/2028. Mit GaussPilot ist beides schon heute erledigt.</p>
     <div class="ablauf-zwei">
       <div class="ablauf"><h3>Rechnung ausstellen</h3>
         <ol><li><b>Schreiben</b><span>Angebot oder Rechnung im eigenen Design – mit Logo, Farben und QR-Code zum Bezahlen.</span></li>
         <li><b>Prüfen lassen</b><span>GaussPilot prüft automatisch Pflichtangaben und EN&nbsp;16931. Fehlerhafte Rechnungen gehen nicht raus.</span></li>
         <li><b>Senden</b><span>Als PDF mit eingebetteter E&#8209;Rechnung (ZUGFeRD) oder als XRechnung für Behörden – direkt per E&#8209;Mail.</span></li></ol></div>
       <div class="ablauf"><h3>E&#8209;Rechnung empfangen</h3>
-        <ol><li><b>Hochladen</b><span>XML oder PDF mit eingebetteter E&#8209;Rechnung vom Lieferanten.</span></li>
-        <li><b>Lesbar prüfen</b><span>GaussPilot zeigt die Rechnung lesbar an und prüft sie – warnt bei Dubletten und neuer Bankverbindung.</span></li>
-        <li><b>Buchen</b><span>Mit einem Klick als Ausgabe – mit Modul Lager auch als Wareneingang.</span></li></ol></div>
+        <ol><li><b>In den Beleg-Eingang ziehen</b><span>Mehrere auf einmal: E&#8209;Rechnung (XRechnung, ZUGFeRD), PDF oder Foto.</span></li>
+        <li><b>Prüfen</b><span>E&#8209;Rechnungen werden gelesen und geprüft, bei PDFs liest GaussPilot Lieferant, Betrag, Fälligkeit und IBAN aus. Warnung bei Dubletten und neuer Bankverbindung.</span></li>
+        <li><b>Buchen</b><span>Mit einem Klick als Ausgabe, dann kommt der nächste Beleg – mit Modul Lager auch als Wareneingang, mit Pro auf Wunsch erst nach Freigabe.</span></li></ol></div>
     </div>
     <div class="zahlen"><div><b>2</b><span>Formate: XRechnung &amp; ZUGFeRD</span></div><div><b>3</b><span>Prüfstufen vor dem Versand</span></div><div><b>0 €</b><span>für Start – ohne Laufzeit</span></div><div><b>1 PC</b><span>Ihre Daten bleiben bei Ihnen</span></div></div>
     <p class="weiter"><a href="#familie">Und wenn Sie mehr brauchen: die Module ansehen →</a></p>
@@ -215,11 +222,11 @@
       <button type="button" class="modul m-start" data-pop="rechnung" aria-haspopup="dialog">
         <span class="plakette">kostenlos</span>
         <span class="tag">START</span><h3>E-Rechnung</h3><p class="preis">kostenlos</p>
-        <p class="satz">Angebote, Rechnungen und die geprüfte E-Rechnung – dazu Kassenbuch und Sicherung per Klick.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
+        <p class="satz">Angebote, Rechnungen und die geprüfte E-Rechnung – dazu Beleg-Eingang, Kassenbuch und Sicherung per Klick.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
       </button>
       <button type="button" class="modul m-pro" data-pop="steuer" aria-haspopup="dialog">
         <span class="tag">PRO</span><h3>Finanzen</h3><p class="preis"><b>99 €</b> im Jahr · 1 Handy inklusive</p>
-        <p class="satz">Bank und Zahlungen, Mahnwesen, Umsatzsteuer, EÜR, DATEV und automatische Sicherung.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
+        <p class="satz">Bank und Zahlungen, Freigaben, Liquiditätsvorschau, Mahnwesen, Umsatzsteuer, EÜR, DATEV und automatische Sicherung.</p><span class="mehr">Mehr erfahren <span aria-hidden="true">›</span></span>
       </button>
       <button type="button" class="modul m-team" data-pop="app" aria-haspopup="dialog">
         <span class="tag">TEAM</span><h3>Handy-App</h3><p class="preis"><b>29 €</b> je weiteres Gerät im Jahr</p>
@@ -296,8 +303,8 @@
 <table class="lz-tabelle preise">
 <thead><tr><th>Edition / Modul</th><th>Preis je Jahr</th><th>Was enthalten ist</th></tr></thead>
 <tbody>
-<tr><td><b>Start</b></td><td><b>0 €</b> · ohne Laufzeit</td><td>Angebote, Rechnungen, E-Rechnung mit Prüfung, Kassenbuch, Sicherung per Klick</td></tr>
-<tr><td><b>Pro</b></td><td><b>99 €</b></td><td>Bank &amp; Zahlungen, Überweisungen (SEPA), Mahnwesen, Steuer-Abschluss, EÜR, Verträge &amp; Fristen, DATEV, automatische Sicherung · <b>1 Handy inklusive</b></td></tr>
+<tr><td><b>Start</b></td><td><b>0 €</b> · ohne Laufzeit</td><td>Angebote, Rechnungen, E-Rechnung mit Prüfung, Beleg-Eingang, Kassenbuch, Sicherung per Klick</td></tr>
+<tr><td><b>Pro</b></td><td><b>99 €</b></td><td>Bank &amp; Zahlungen, Freigaben, Liquiditätsvorschau, Überweisungen (SEPA), Mahnwesen, Steuer-Abschluss, EÜR, Verträge &amp; Fristen, DATEV, automatische Sicherung · <b>1 Handy inklusive</b></td></tr>
 <tr><td><b>Lager</b></td><td><b>99 €</b></td><td>Lager mit Scanner, Etiketten, Inventur, Lieferscheine · <b>1 Handy inklusive</b></td></tr>
 <tr><td><b>Verleih &amp; Service</b></td><td><b>129 €</b></td><td>Verleih mit Kalender, Sets, Ladelisten, Reparatur und Prüftermine · <b>1 Handy inklusive</b></td></tr>
 <tr><td><b>Kasse</b></td><td><b>49 €</b></td><td>Kassenbuch mit dem Handy, Verfahrensdokumentation, Prüfer-Paket, Kassennachschau · <b>1 Handy inklusive</b></td></tr>
@@ -382,8 +389,8 @@
     <h2 id="rechnung-t">Schreiben, prüfen, versenden – ohne Programmwechsel</h2>
     <p class="lead">Jede Rechnung wird vor dem Festschreiben nach EN 16931 geprüft. Fehler stehen auf Deutsch da, mit „So beheben Sie das“. Was nicht stimmt, geht gar nicht erst raus.</p>
     <ul class="pop-kurz"><li>Angebote und Rechnungen im eigenen Design</li><li>ZUGFeRD und XRechnung, geprüft nach EN 16931</li><li>Versand per E-Mail aus dem Programm</li><li>Kassenbuch für Bargeld – abends zählen, abschließen</li>
-          <li>Kunden, Artikel, Ausgaben, Sicherung per Klick auf dem PC</li><li>Schnelle Suche in jeder Liste – auch bei tausenden Artikeln, mit Preis und Bestand</li><li>Übersichtliche Seitenleiste: Tagesgeschäft vorne, Jahresabschluss dezent dahinter</li></ul>
-    <div class="pop-bilder"><button type="button" class="pop-bild" data-bild="uebersicht">📷 Übersicht ansehen</button><button type="button" class="pop-bild" data-bild="rechnung">📷 Rechnung beim Kunden</button><button type="button" class="pop-bild" data-bild="festgeschrieben">📷 Festgeschriebene Rechnung</button></div>
+          <li>Kunden, Artikel, Ausgaben, Sicherung per Klick auf dem PC</li><li>Beleg-Eingang: Eingangsrechnungen hineinziehen – E-Rechnungen geprüft, PDFs ausgelesen, Dubletten erkannt</li><li>Suche über alles (Strg&nbsp;+&nbsp;K), Benachrichtigungen und Schnellzugriff je Bereich</li><li>Schnelle Suche in jeder Liste – auch bei tausenden Artikeln, mit Preis und Bestand</li><li>Übersichtliche Seitenleiste: Tagesgeschäft vorne, Jahresabschluss dezent dahinter</li></ul>
+    <div class="pop-bilder"><button type="button" class="pop-bild" data-bild="uebersicht">📷 Übersicht ansehen</button><button type="button" class="pop-bild" data-bild="beleg-eingang">📷 Beleg-Eingang</button><button type="button" class="pop-bild" data-bild="beleg-pruefen">📷 Beleg prüfen</button><button type="button" class="pop-bild" data-bild="suche">📷 Suche über alles</button><button type="button" class="pop-bild" data-bild="rechnung">📷 Rechnung beim Kunden</button><button type="button" class="pop-bild" data-bild="festgeschrieben">📷 Festgeschriebene Rechnung</button></div>
   </div>
   <div class="pop-inhalt">
   <div class="wrap zwei-spalten">
@@ -408,8 +415,8 @@
     <span class="tag-klein c-pro">PRO</span> <span class="pop-preis"><b>99 €</b> im Jahr · 1 Handy inklusive</span>
     <h2 id="steuer-t">Steuer &amp; ELSTER</h2>
     <p class="lead">GaussPilot ermittelt aus Ihren Belegen die Werte für die Umsatzsteuer-Voranmeldung – monatlich oder vierteljährlich, Soll- oder Ist-Versteuerung.</p>
-    <ul class="pop-kurz"><li>Kontoauszug einlesen, Zahlungen zuordnen</li><li>Mahnwesen mit Verzugszinsen</li><li>Werte für die Umsatzsteuer-Voranmeldung</li><li>Überweisungen per SEPA-Datei, EÜR-Übersicht</li><li>Verträge &amp; Kündigungsfristen im Blick – die Rate mit einem Klick als Ausgabe</li><li>DATEV-Export, Abschlags- und Schlussrechnungen</li><li>Automatische tägliche Sicherung, auch auf NAS, Server oder Cloud</li><li>Fuhrpark &amp; Geräte: HU/TÜV, UVV und Inspektion mit Erinnerung – bei Pro und jedem Modul dabei</li></ul>
-    <div class="pop-bilder"><button type="button" class="pop-bild" data-bild="steuer">📷 Steuer-Abschluss ansehen</button><button type="button" class="pop-bild" data-bild="fuhrpark">📷 Fuhrpark &amp; Geräte</button></div>
+    <ul class="pop-kurz"><li>Kontoauszug einlesen, Zahlungen zuordnen</li><li>Mahnwesen mit Verzugszinsen</li><li>Werte für die Umsatzsteuer-Voranmeldung</li><li>Überweisungen per SEPA-Datei, EÜR-Übersicht</li><li>Freigabe von Eingangsrechnungen: Vier-Augen-Prinzip, 1 oder 2 Stufen, Frist und Vertretung – auch am Handy</li><li>Liquiditätsvorschau 30/90 Tage mit Warnung bei niedrigem Kontostand</li><li>Lieferanten auf einer Seite, Zahlungssperre bei strittigen Lieferungen</li><li>Verträge &amp; Kündigungsfristen im Blick – Raten-Abgleich und Rate mit einem Klick als Ausgabe</li><li>DATEV-Export, Abschlags- und Schlussrechnungen</li><li>Automatische tägliche Sicherung, auch auf NAS, Server oder Cloud</li><li>Fuhrpark &amp; Geräte: HU/TÜV, UVV und Inspektion mit Erinnerung – bei Pro und jedem Modul dabei</li></ul>
+    <div class="pop-bilder"><button type="button" class="pop-bild" data-bild="steuer">📷 Steuer-Abschluss ansehen</button><button type="button" class="pop-bild" data-bild="freigaben">📷 Freigaben</button><button type="button" class="pop-bild" data-bild="liquiditaet">📷 Liquiditätsvorschau</button><button type="button" class="pop-bild" data-bild="fuhrpark">📷 Fuhrpark &amp; Geräte</button></div>
   </div>
   <div class="pop-inhalt">
   <div class="wrap">
@@ -775,7 +782,7 @@
       <button type="button" class="ti-zu" id="test-zu" aria-label="Schließen">×</button>
       <span class="ti-marke">✦ Testphase</span>
       <h3 id="testinfo-titel">Die Testphase hat begonnen</h3>
-      <p>Mit <b>Version 0.25.0</b> startet die Testphase von GaussPilot. Aktuell ist <b>0.34.0</b>. Wir suchen Betriebe, die GaussPilot im Alltag ausprobieren und uns sagen, was gut läuft und was fehlt.</p>
+      <p>Mit <b>Version 0.25.0</b> startet die Testphase von GaussPilot. Aktuell ist <b>0.35.0</b>. Wir suchen Betriebe, die GaussPilot im Alltag ausprobieren und uns sagen, was gut läuft und was fehlt.</p>
       <div class="ti-dank">
         <b>Ihr Dankeschön: 3 Jahre Komplettpaket kostenlos</b>
         <p>Die <b>ersten 20 Betriebe</b>, die GaussPilot 2–4 Wochen testen und uns eine Rückmeldung geben, erhalten <b>Pro und alle Module</b> (Team, Lager, Verleih &amp; Service, Kasse, Projekte &amp; Planung) für 3 Jahre kostenlos.</p>
@@ -785,6 +792,7 @@
       <p class="ti-hinweis">Zum Ausprobieren gibt es eine eigene Testumgebung mit Beispieldaten – dort kann nichts kaputtgehen. Für den Echtbetrieb gilt in der Testphase: regelmäßig sichern und das alte System 2–3 Wochen mitlaufen lassen. Fehler und Wünsche gern per E-Mail oder im <a href="https://github.com/hack-guru/gausspilot/discussions">Erfahrungsaustausch</a>.</p>
       <h4>Bisheriger Verlauf</h4>
       <ol class="ti-verlauf">
+        <li><span>0.35</span><div>Neue, übersichtlichere Oberfläche: Suche über alles, Benachrichtigungen, Schnellzugriff · Beleg-Eingang (kostenlos) · Pro: Freigaben, Liquiditätsvorschau, Lieferanten, Raten-Abgleich</div></li>
         <li><span>0.34</span><div>Suche in allen Auswahllisten, Vermietungen nachtragen und ändern, Packliste mit Auswertung, Inventur mit Zählliste, übersichtliche Seitenleiste, Handy-App mit Reitern</div></li>
         <li><span>0.33</span><div>Stempeluhr-Tablet mit QR-Ausweis, Aufgaben-Board, Einsätze bestätigen und als Kalender übernehmen, Fuhrpark &amp; Geräte mit HU/TÜV- und UVV-Erinnerung, Artikel-Import mit Lagerbestand</div></li>
         <li><span>0.32</span><div>Ladelisten im Verleih: Fahrzeuge packen, PDF an die Crew, Rücklauf mit defekt und verloren, Abhaken per Handy</div></li>

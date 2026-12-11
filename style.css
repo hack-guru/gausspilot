@@ -536,8 +536,13 @@ button.modul{position:relative}
 .held-test .knopf.gold{margin:0;background:#d4a24c;color:#1d3461;padding:9px 16px;font-size:15px}
 .held-test .link-knopf{background:none;border:0;color:#d4a24c;font:inherit;font-weight:700;cursor:pointer;padding:0}
 
-/* ERP-Fussnote */
-.held h1 .fn{color:inherit;text-decoration:none;font-size:.75em;vertical-align:super;line-height:0;margin-left:1px}
+/* ERP-Fussnote (Klappbox) */
+.held h1 .fn{color:inherit;text-decoration:none;font-size:.75em;vertical-align:super;line-height:0;margin-left:1px;cursor:pointer}
 .held h1 .fn:hover{text-decoration:underline}
-.held .fussnote{max-width:760px;margin:14px 0 0;font-size:13px;line-height:1.5;opacity:.82}
-.held .fussnote:target{opacity:1;outline:1px solid #d4a24c;outline-offset:6px;border-radius:6px}
+.held .fussnote{max-width:760px;margin:14px 0 0;font-size:13px;line-height:1.5}
+.held .fussnote summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;opacity:.85;font-weight:600;padding:4px 0}
+.held .fussnote summary::-webkit-details-marker{display:none}
+.held .fussnote summary::after{content:"›";display:inline-block;transition:transform .2s}
+.held .fussnote[open] summary::after{transform:rotate(90deg)}
+.held .fussnote summary:hover{opacity:1;text-decoration:underline}
+.held .fussnote p{margin:6px 0 0;opacity:.85}

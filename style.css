@@ -535,3 +535,9 @@ button.modul{position:relative}
 .held-test-knoepfe{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
 .held-test .knopf.gold{margin:0;background:#d4a24c;color:#1d3461;padding:9px 16px;font-size:15px}
 .held-test .link-knopf{background:none;border:0;color:#d4a24c;font:inherit;font-weight:700;cursor:pointer;padding:0}
+
+/* ERP-Fussnote */
+.held h1 .fn{color:inherit;text-decoration:none;font-size:.75em;vertical-align:super;line-height:0;margin-left:1px}
+.held h1 .fn:hover{text-decoration:underline}
+.held .fussnote{max-width:760px;margin:14px 0 0;font-size:13px;line-height:1.5;opacity:.82}
+.held .fussnote:target{opacity:1;outline:1px solid #d4a24c;outline-offset:6px;border-radius:6px}

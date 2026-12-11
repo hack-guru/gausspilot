@@ -546,3 +546,6 @@ button.modul{position:relative}
 .held .fussnote[open] summary::after{transform:rotate(90deg)}
 .held .fussnote summary:hover{opacity:1;text-decoration:underline}
 .held .fussnote p{margin:6px 0 0;opacity:.85}
+/* Testbetrieb-Kasten mittig (Pierre 11.12.) */
+.held-test{margin:26px auto 4px;max-width:760px;justify-content:center;text-align:center}
+.held-test-knoepfe{justify-content:center}

@@ -11,6 +11,7 @@ Rechnung · Kasse · Lager · Verleih · Projekte – auf Ihrem PC
 - [Handbuch](https://gausspilot.de/handbuch.html): vollständige Anleitung (auch als [PDF](https://gausspilot.de/Handbuch_GaussPilot.pdf))
 - [Technik & Systemvoraussetzungen](https://gausspilot.de/technik.html): PC-Anforderungen, Fernzugang für die Handy-App, Sicherheit, Datensicherung, E-Rechnung-Standards
 - [Installation unter Linux](https://gausspilot.de/linux.html)
+- [YouTube-Kanal „Gauß erklärt“](https://www.youtube.com/@gausspilot): offizieller Kanal von GaussPilot mit kurzen Erklärvideos, z. B. [Folge 1: E-Rechnung einfach erklärt](https://www.youtube.com/watch?v=qgPHrhmIdTg) (2:16)
 
 ## Kurz zusammengefasst
 

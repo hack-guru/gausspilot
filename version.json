@@ -1,9 +1,19 @@
 {
-  "version": "0.35.0",
-  "datum": "2026-12-10",
+  "version": "0.36.0",
+  "datum": "2026-12-24",
   "download": "https://gausspilot.de/#kontakt",
-  "hinweis": "Testphase: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Beleg-Eingang für alle Eingangsrechnungen (E-Rechnung, PDF, Foto – lesen, prüfen, mit einem Klick buchen), Suche über alles (Strg+K), Benachrichtigungs-Glocke, Schnellzugriff, neue Übersicht mit Kennzahlen und Aufgaben; mit Pro: Freigabe von Eingangsrechnungen (Vier-Augen-Prinzip), Lieferanten mit Zahlungssperre, Liquiditätsvorschau und Raten-Abgleich bei Verträgen. Zwei-Faktor-Geheimnis jetzt verschlüsselt gespeichert.",
+  "hinweis": "Beta: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Sicherung mit Passwort verschlüsseln, Kundendaten ausgeben und löschen, Archiv prüfen, Rechnungsvorlage „Modern“, wiederkehrende Rechnungen (Pro), Turnus-Einsätze (Projekte & Planung). Schneller, Sicherheit und Stabilität verbessert.",
   "gesperrte_lizenzen": [
     "GP-2026-0003"
-  ]
+  ],
+  "pruefsummen": {
+    "windows": {
+      "datei": "GaussPilot_Setup_0.36.0.exe",
+      "sha256": "aec77057a0b7b61e40ff282fbbc8a84d46ecd052428509d61e467716e347a390"
+    },
+    "linux": {
+      "datei": "GaussPilot_Linux_0.36.0.tar.xz",
+      "sha256": "e352a9ee953c7d484f1cc5ac6c046e13a23bca7776a175632dc6e25d82c09c95"
+    }
+  }
 }

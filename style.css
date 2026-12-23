@@ -590,3 +590,7 @@ button.modul{position:relative}
 /* Lizenzseite: lange Zelle umbrechen (23.12.) */
 .lz-tabelle td.umbruch{white-space:normal;min-width:190px;max-width:260px}
 .lz-tabelle td.umbruch small{display:block;margin-top:2px;font-size:13px;line-height:1.35;color:#5b5b55}
+
+/* Prüfsummen im Download (0.36) */
+.dl-pruef{font-size:13.5px;line-height:1.5;background:#f1efe9;border:1px solid #dcdad2;border-radius:12px;padding:10px 12px;margin-top:12px}
+.dl-pruef .hash{display:inline-block;max-width:100%;word-break:break-all;font-size:12.5px}

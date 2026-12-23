@@ -1,7 +1,8 @@
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-var.woff2) format("woff2")}
 :root{--gruen:#1d3461;--gruen2:#2b4c8c;--dunkel:#0f1a33;--gold:#d4a24c;--gold2:#e6bb6a;--hell:#f1efe9;--text:#1c1c1a;--grau:#5b5b55;--linie:#dcdad2;--radius:28px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--hell);line-height:1.6;font-size:17px}
+body{margin:0;font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--text);background:var(--hell);line-height:1.6;font-size:17px}
 a{color:var(--gruen2)}
 img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
@@ -571,3 +572,17 @@ button.modul{position:relative}
 .frist.im-text .frist-siegel{flex:0 0 76px;width:76px;height:76px;transform:rotate(-6deg)}
 .frist.im-text .frist-karte,.frist.im-text .frist-karte[hidden]{display:block;position:static;width:auto;flex:1;box-shadow:none;padding:10px 12px;font-size:13.5px}
 .frist.im-text .frist-karte a{display:none}
+
+/* Wortmarke kräftig wie in den Videos (Pierre 23.12.) */
+.marke{font-weight:800;color:#1d3461;letter-spacing:-.02em}
+.marke .pilot{font-weight:800}
+/* Beta: Fortschrittsleiste im Testinfo-Fenster */
+.ti-weg{list-style:none;display:flex;gap:6px;margin:16px 0 18px;padding:0;counter-reset:w}
+.ti-weg li{flex:1;position:relative;padding:10px 10px 8px;border-radius:12px;background:#f1efe9;border:1px solid #dcdad2;font-size:13px;line-height:1.3}
+.ti-weg li b{display:block;font-size:14px;color:#1d3461}
+.ti-weg li span{color:#5b5b55}
+.ti-weg li.erledigt b::before{content:"✓ ";color:#1f7a45}
+.ti-weg li.jetzt{background:#1d3461;border-color:#1d3461}
+.ti-weg li.jetzt b{color:#fff}.ti-weg li.jetzt b::before{content:"● ";color:#d4a24c}
+.ti-weg li.jetzt span{color:#e6bb6a}
+.ti-weg li:last-child b::before{content:"○ ";color:#5b5b55}

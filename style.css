@@ -586,3 +586,7 @@ button.modul{position:relative}
 .ti-weg li.jetzt b{color:#fff}.ti-weg li.jetzt b::before{content:"● ";color:#d4a24c}
 .ti-weg li.jetzt span{color:#e6bb6a}
 .ti-weg li:last-child b::before{content:"○ ";color:#5b5b55}
+
+/* Lizenzseite: lange Zelle umbrechen (23.12.) */
+.lz-tabelle td.umbruch{white-space:normal;min-width:190px;max-width:260px}
+.lz-tabelle td.umbruch small{display:block;margin-top:2px;font-size:13px;line-height:1.35;color:#5b5b55}

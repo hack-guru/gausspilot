@@ -1,19 +1,19 @@
 {
-  "version": "0.36.0",
-  "datum": "2026-12-24",
+  "version": "0.36.1",
+  "datum": "2026-12-25",
   "download": "https://gausspilot.de/#kontakt",
-  "hinweis": "Beta: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Sicherung mit Passwort verschlüsseln, Kundendaten ausgeben und löschen, Archiv prüfen, Rechnungsvorlage „Modern“, wiederkehrende Rechnungen (Pro), Turnus-Einsätze (Projekte & Planung). Schneller, Sicherheit und Stabilität verbessert.",
+  "hinweis": "Beta: Das Update bekommen Sie per E-Mail von GaussPilot. Neu: Handy-App mit schiebbarer Leiste unten, Abgleich unterwegs über Tailscale schneller und zuverlässiger, „Verbindung prüfen“, Hinweis bei 0 % USt, Beleg-Eingang erkennt Lieferanten besser. Sicherheit und Stabilität verbessert.",
   "gesperrte_lizenzen": [
     "GP-2026-0003"
   ],
   "pruefsummen": {
     "windows": {
-      "datei": "GaussPilot_Setup_0.36.0.exe",
-      "sha256": "aec77057a0b7b61e40ff282fbbc8a84d46ecd052428509d61e467716e347a390"
+      "datei": "GaussPilot_Setup_0.36.1.exe",
+      "sha256": "e51d3fb98e6ef87d4f4636f41a91a8c538d23055feb2e881325a03cda71ef68b"
     },
     "linux": {
-      "datei": "GaussPilot_Linux_0.36.0.tar.xz",
-      "sha256": "e352a9ee953c7d484f1cc5ac6c046e13a23bca7776a175632dc6e25d82c09c95"
+      "datei": "GaussPilot_Linux_0.36.1.tar.xz",
+      "sha256": "72e1ec1b3c31e2288632a275dc3f6c745430789965c29cd29aee3532c06b7af2"
     }
   }
 }
